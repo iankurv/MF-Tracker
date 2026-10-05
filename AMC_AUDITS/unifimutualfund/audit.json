@@ -1,0 +1,366 @@
+{
+  "amc": "Unifi Mutual Fund",
+  "as_of": "2026-10-03T04:08:01.050783Z",
+  "summary": {
+    "records": 6,
+    "active": 4,
+    "inactive": 2,
+    "segments": {
+      "Hybrid": 2,
+      "Equity": 2
+    },
+    "nav_present": 4,
+    "nav_recent": 4,
+    "portfolio_present": 2,
+    "portfolio_valid": 2,
+    "factsheet_present": 0,
+    "ter_present": 4,
+    "scored": 0,
+    "gap_counts": {
+      "Portfolio older than 60 days": 2,
+      "Official factsheet metadata not loaded": 4,
+      "Official scheme benchmark return series not verified": 4,
+      "Portfolio not loaded": 2
+    }
+  },
+  "funds": [
+    {
+      "code": "153376",
+      "name": "UNIFI DYNAMIC ASSET ALLOCATION FUND",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage)",
+      "segment": "Hybrid",
+      "plan": "Direct Plan",
+      "option": "GROWTH",
+      "nav_count": 381,
+      "nav_start": "2025-03-17",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 1,
+      "portfolio_date": "2025-04-30",
+      "portfolio_total": 0.9999999999999999,
+      "portfolio_source": "https://unifimf.com/wp-content/uploads/fund-sheets/Monthly-Portfolio-April-25.xlsx",
+      "ter_date": "2026-10-04",
+      "ter": 0.013999999999999999,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: allocation_stability",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio older than 60 days",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 21,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-04-30"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153377",
+      "name": "UNIFI DYNAMIC ASSET ALLOCATION FUND",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage)",
+      "segment": "Hybrid",
+      "plan": "Regular Plan",
+      "option": "GROWTH",
+      "nav_count": 381,
+      "nav_start": "2025-03-17",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 1,
+      "portfolio_date": "2025-04-30",
+      "portfolio_total": 0.9999999999999999,
+      "portfolio_source": "https://unifimf.com/wp-content/uploads/fund-sheets/Monthly-Portfolio-April-25.xlsx",
+      "ter_date": "2026-10-04",
+      "ter": 0.0199,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: allocation_stability",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio older than 60 days",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 21,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-04-30"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153542",
+      "name": "UNIFI FLEXI CAP FUND",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Scheme - Flexi Cap Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "GROWTH",
+      "nav_count": 325,
+      "nav_start": "2025-06-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-04",
+      "ter": 0.027000000000000003,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: benchmark_adjusted",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153543",
+      "name": "UNIFI FLEXI CAP FUND",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Scheme - Flexi Cap Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "GROWTH",
+      "nav_count": 325,
+      "nav_start": "2025-06-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-04",
+      "ter": 0.014199999999999999,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: benchmark_adjusted",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153570",
+      "name": "UNIFI LIQUID FUND",
+      "active": false,
+      "category": "Open Ended Schemes(Debt Scheme - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "GROWTH",
+      "nav_count": 412,
+      "nav_start": "2025-06-12",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-04",
+      "ter": 0.0009,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: downside_stability",
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: cost",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153571",
+      "name": "UNIFI LIQUID FUND",
+      "active": false,
+      "category": "Open Ended Schemes(Debt Scheme - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "GROWTH",
+      "nav_count": 412,
+      "nav_start": "2025-06-12",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-04",
+      "ter": 0.0015,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: downside_stability",
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: cost",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    }
+  ],
+  "limitations": [
+    "Category references remain provisional; official scheme benchmark verification is not inferred from data presence.",
+    "Debt credit quality, duration and liquidity; passive AUM/liquidity; hybrid allocation stability still have unimplemented score components.",
+    "Short inception histories and small peer groups cannot be fixed by fabricating observations.",
+    "IDCW requires distributions for total-return scoring.",
+    "Holdings HHI is per security; consolidated issuer groups still require issuer identity data."
+  ],
+  "before": {
+    "records": 6,
+    "active": 6,
+    "inactive": 0,
+    "segments": {
+      "Hybrid": 2,
+      "Equity": 2,
+      "Debt": 2
+    },
+    "nav_present": 6,
+    "nav_recent": 6,
+    "portfolio_present": 0,
+    "portfolio_valid": 0,
+    "ter_present": 6,
+    "scored": 0,
+    "gap_counts": {
+      "Portfolio not loaded": 6,
+      "Official factsheet metadata not loaded": 6,
+      "Official scheme benchmark return series not verified": 6
+    }
+  },
+  "operations": {
+    "metadata_corrected": 0,
+    "nav_deferred": [],
+    "portfolios": {
+      "scope": "all",
+      "months": 12,
+      "sources_checked": 1,
+      "sources_discovered": 1,
+      "documents": 1,
+      "funds_loaded": 2,
+      "unmatched": 0,
+      "errors": 0,
+      "market_caps": 5427
+    },
+    "ter": {
+      "month": "10-2026",
+      "requested_months": [
+        "10-2026",
+        "09-2026"
+      ],
+      "eligible": 6,
+      "loaded": 6,
+      "missing": 0
+    },
+    "factsheets": {
+      "status": "adapter_required"
+    },
+    "scores": {
+      "version": "fund-universe-1.0-category-reference",
+      "as_of": "2026-10-02",
+      "candidates": 6,
+      "scored": 0
+    }
+  },
+  "sync_errors": [],
+  "last_sync_audit_at": "2026-10-02T15:51:18.138586Z"
+}

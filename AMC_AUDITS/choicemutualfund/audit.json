@@ -1,0 +1,524 @@
+{
+  "amc": "Choice Mutual Fund",
+  "as_of": "2026-10-03T18:40:13.690313Z",
+  "summary": {
+    "records": 10,
+    "active": 5,
+    "inactive": 5,
+    "segments": {
+      "Others": 5
+    },
+    "nav_present": 5,
+    "nav_recent": 5,
+    "portfolio_present": 0,
+    "portfolio_valid": 0,
+    "factsheet_present": 0,
+    "ter_present": 5,
+    "scored": 0,
+    "gap_counts": {
+      "Portfolio not loaded": 5,
+      "Official factsheet metadata not loaded": 5,
+      "Official scheme benchmark return series not verified": 5
+    }
+  },
+  "funds": [
+    {
+      "code": "153933",
+      "name": "Choice Gold ETF",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Gold ETF)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth",
+      "nav_count": 223,
+      "nav_start": "2025-11-07",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-04",
+      "ter": 0.0051,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Fewer than 10 comparable peers",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154301",
+      "name": "Choice Nifty 50 Index Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Index Funds)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth",
+      "nav_count": 119,
+      "nav_start": "2026-04-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-04",
+      "ter": 0.0068000000000000005,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154302",
+      "name": "Choice Nifty 50 Index Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Index Funds)",
+      "segment": "Others",
+      "plan": "Regular Plan",
+      "option": "Growth",
+      "nav_count": 119,
+      "nav_start": "2026-04-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-04",
+      "ter": 0.0098,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154303",
+      "name": "Choice Nifty Next 50 Index Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Index Funds)",
+      "segment": "Others",
+      "plan": "Regular Plan",
+      "option": "Growth",
+      "nav_count": 119,
+      "nav_start": "2026-04-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-04",
+      "ter": 0.011200000000000002,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154304",
+      "name": "Choice Nifty Next 50 Index Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Index Funds)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth",
+      "nav_count": 119,
+      "nav_start": "2026-04-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-04",
+      "ter": 0.0072,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154413",
+      "name": "Choice Overnight Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "Growth",
+      "nav_count": 77,
+      "nav_start": "2026-07-06",
+      "nav_end": "2026-10-02",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-02",
+      "ter": 0.0011,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: downside_stability",
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: cost",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154414",
+      "name": "Choice Overnight Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "Daily IDCW",
+      "nav_count": 77,
+      "nav_start": "2026-07-06",
+      "nav_end": "2026-10-02",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-02",
+      "ter": 0.0022,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 1,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154415",
+      "name": "Choice Overnight Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "Growth",
+      "nav_count": 77,
+      "nav_start": "2026-07-06",
+      "nav_end": "2026-10-02",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-02",
+      "ter": 0.0022,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: downside_stability",
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: cost",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154416",
+      "name": "Choice Overnight Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "Daily IDCW",
+      "nav_count": 77,
+      "nav_start": "2026-07-06",
+      "nav_end": "2026-10-02",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-02",
+      "ter": 0.0011,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 1,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154624",
+      "name": "Choice Overnight Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "Unclaimed Less than 3 years Redemption",
+      "nav_count": 44,
+      "nav_start": "2026-08-13",
+      "nav_end": "2026-10-02",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-02",
+      "ter": 0.0011,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 1,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    }
+  ],
+  "limitations": [
+    "Category references remain provisional; official scheme benchmark verification is not inferred from data presence.",
+    "Debt credit quality, duration and liquidity; passive AUM/liquidity; hybrid allocation stability still have unimplemented score components.",
+    "Short inception histories and small peer groups cannot be fixed by fabricating observations.",
+    "IDCW requires distributions for total-return scoring.",
+    "Holdings HHI is per security; consolidated issuer groups still require issuer identity data."
+  ],
+  "before": {
+    "records": 10,
+    "active": 5,
+    "inactive": 5,
+    "segments": {
+      "Others": 5
+    },
+    "nav_present": 5,
+    "nav_recent": 5,
+    "portfolio_present": 0,
+    "portfolio_valid": 0,
+    "factsheet_present": 0,
+    "ter_present": 5,
+    "scored": 0,
+    "gap_counts": {
+      "Portfolio not loaded": 5,
+      "Official factsheet metadata not loaded": 5,
+      "Official scheme benchmark return series not verified": 5
+    }
+  },
+  "operations": {
+    "metadata_corrected": 0,
+    "nav_deferred": [],
+    "portfolios": {
+      "scope": "all",
+      "months": 2,
+      "sources_checked": 1,
+      "sources_discovered": 0,
+      "documents": 0,
+      "funds_loaded": 0,
+      "unmatched": 0,
+      "errors": 1,
+      "market_caps": 5427
+    },
+    "ter": {
+      "month": "10-2026",
+      "requested_months": [
+        "10-2026",
+        "09-2026"
+      ],
+      "eligible": 5,
+      "loaded": 5,
+      "missing": 0
+    },
+    "factsheets": {
+      "status": "adapter_required"
+    },
+    "scores": {
+      "version": "fund-universe-1.0-category-reference",
+      "as_of": "2026-10-02",
+      "candidates": 5,
+      "scored": 0
+    }
+  },
+  "sync_errors": [
+    "portfolios: 1 source errors (see portfolio source job)"
+  ]
+}

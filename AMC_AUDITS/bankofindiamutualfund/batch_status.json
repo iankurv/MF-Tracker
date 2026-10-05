@@ -1,0 +1,16 @@
+{
+  "status": "finished",
+  "current_amc": null,
+  "house_index": null,
+  "house_count": 1,
+  "completed": [
+    {
+      "amc": "Bank of India Mutual Fund",
+      "sync_errors": [
+        "portfolios: 3 source errors (see portfolio source job)"
+      ]
+    }
+  ],
+  "failed": [],
+  "updated_at": "2026-10-03T04:02:29.118928Z"
+}

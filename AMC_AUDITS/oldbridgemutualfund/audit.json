@@ -1,0 +1,360 @@
+{
+  "amc": "Old Bridge Mutual Fund",
+  "as_of": "2026-10-03T04:07:53.254856Z",
+  "summary": {
+    "records": 6,
+    "active": 6,
+    "inactive": 0,
+    "segments": {
+      "Equity": 4,
+      "Hybrid": 2
+    },
+    "nav_present": 6,
+    "nav_recent": 6,
+    "portfolio_present": 0,
+    "portfolio_valid": 0,
+    "factsheet_present": 0,
+    "ter_present": 6,
+    "scored": 0,
+    "gap_counts": {
+      "Portfolio not loaded": 6,
+      "Official factsheet metadata not loaded": 6,
+      "Official scheme benchmark return series not verified": 6
+    }
+  },
+  "funds": [
+    {
+      "code": "152358",
+      "name": "Old Bridge Focused Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Scheme - Focused Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "Direct Growth",
+      "nav_count": 662,
+      "nav_start": "2024-01-25",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0102,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: benchmark_adjusted",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "152361",
+      "name": "Old Bridge Focused Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Scheme - Focused Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "Regular Growth",
+      "nav_count": 662,
+      "nav_start": "2024-01-25",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0208,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: benchmark_adjusted",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153977",
+      "name": "Old Bridge Arbitrage Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Scheme - Arbitrage Fund)",
+      "segment": "Hybrid",
+      "plan": "Regular Plan",
+      "option": "Regular Growth",
+      "nav_count": 217,
+      "nav_start": "2025-11-14",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0194,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: allocation_stability",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153979",
+      "name": "Old Bridge Arbitrage Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Scheme - Arbitrage Fund)",
+      "segment": "Hybrid",
+      "plan": "Direct Plan",
+      "option": "Direct Growth",
+      "nav_count": 217,
+      "nav_start": "2025-11-14",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0109,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: allocation_stability",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154225",
+      "name": "Old Bridge Flexi Cap Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Scheme - Flexi Cap Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "Direct Growth",
+      "nav_count": 143,
+      "nav_start": "2026-03-04",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.015600000000000001,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: benchmark_adjusted",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154226",
+      "name": "Old Bridge Flexi Cap Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Scheme - Flexi Cap Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "Regular Growth",
+      "nav_count": 143,
+      "nav_start": "2026-03-04",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.030600000000000002,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: benchmark_adjusted",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    }
+  ],
+  "limitations": [
+    "Category references remain provisional; official scheme benchmark verification is not inferred from data presence.",
+    "Debt credit quality, duration and liquidity; passive AUM/liquidity; hybrid allocation stability still have unimplemented score components.",
+    "Short inception histories and small peer groups cannot be fixed by fabricating observations.",
+    "IDCW requires distributions for total-return scoring.",
+    "Holdings HHI is per security; consolidated issuer groups still require issuer identity data."
+  ],
+  "before": {
+    "records": 6,
+    "active": 6,
+    "inactive": 0,
+    "segments": {
+      "Equity": 4,
+      "Hybrid": 2
+    },
+    "nav_present": 6,
+    "nav_recent": 6,
+    "portfolio_present": 0,
+    "portfolio_valid": 0,
+    "ter_present": 6,
+    "scored": 0,
+    "gap_counts": {
+      "Portfolio not loaded": 6,
+      "Official factsheet metadata not loaded": 6,
+      "Official scheme benchmark return series not verified": 6
+    }
+  },
+  "operations": {
+    "metadata_corrected": 0,
+    "nav_deferred": [],
+    "portfolios": {
+      "scope": "all",
+      "months": 12,
+      "sources_checked": 1,
+      "sources_discovered": 1,
+      "documents": 7,
+      "funds_loaded": 0,
+      "unmatched": 1,
+      "errors": 0,
+      "market_caps": 5427
+    },
+    "ter": {
+      "month": "10-2026",
+      "requested_months": [
+        "10-2026",
+        "09-2026"
+      ],
+      "eligible": 6,
+      "loaded": 6,
+      "missing": 0
+    },
+    "factsheets": {
+      "status": "adapter_required"
+    },
+    "scores": {
+      "version": "fund-universe-1.0-category-reference",
+      "as_of": "2026-10-02",
+      "candidates": 6,
+      "scored": 0
+    }
+  },
+  "sync_errors": [],
+  "last_sync_audit_at": "2026-10-02T12:05:15.590882Z"
+}

@@ -1,7 +1,7 @@
 // Compare only observed dates shared by every selected fund. Never forward-fill.
 export function compareSeries(funds, period='all') {
   if (funds.length < 2 || funds.length > 4) return {error:'Select two to four funds.'};
-  if (funds.some(f => !/growth/i.test(f.option || ''))) return {error:'Performance comparison requires Growth options. IDCW needs distribution-adjusted history.'};
+  if (funds.some(f => !/\b(growth|cumulative)\b/i.test(f.option || '') || /\b(idcw|dividend)\b/i.test(f.option || ''))) return {error:'Performance comparison requires Growth/Cumulative options. IDCW needs distribution-adjusted history.'};
   const maps=funds.map(f=>new Map(f.nav.map(n=>[n.date,n.value])));
   let dates=[...maps[0].keys()].filter(d=>maps.every(m=>m.has(d))).sort();
   if(dates.length<2) return {error:'Not enough shared NAV dates yet. Try again after more history has downloaded.'};

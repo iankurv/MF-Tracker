@@ -1,0 +1,814 @@
+{
+  "amc": "IL&FS Mutual Fund (IDF)",
+  "as_of": "2026-10-03T19:14:38.962316Z",
+  "summary": {
+    "records": 14,
+    "active": 12,
+    "inactive": 2,
+    "segments": {
+      "Others": 12
+    },
+    "nav_present": 12,
+    "nav_recent": 3,
+    "portfolio_present": 5,
+    "portfolio_valid": 0,
+    "factsheet_present": 0,
+    "ter_present": 0,
+    "scored": 0,
+    "gap_counts": {
+      "Source NAV is stale; verify whether option still publishes NAV": 9,
+      "Portfolio not loaded": 7,
+      "TER not loaded": 12,
+      "Official factsheet metadata not loaded": 12,
+      "Official scheme benchmark return series not verified": 12,
+      "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns": 12,
+      "Net holdings total outside 95\u2013105% of NAV": 5,
+      "Portfolio older than 60 days": 5,
+      "Invalid historical portfolios excluded: 2020-04-30, 2020-05-31, 2020-06-30, 2020-07-31, 2020-08-31, 2020-09-30": 5
+    }
+  },
+  "funds": [
+    {
+      "code": "129286",
+      "name": "IL&FS Infrastructure Fund Series 1B",
+      "active": true,
+      "category": "Close Ended Schemes(Income)",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 1,
+      "nav_start": "2021-03-31",
+      "nav_end": "2021-03-31",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "129287",
+      "name": "IL&FS Infrastructure Debt Fund Series 1A",
+      "active": true,
+      "category": "Close Ended Schemes(Income)",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 1,
+      "nav_start": "2018-12-31",
+      "nav_end": "2018-12-31",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "129288",
+      "name": "IL&FS Infrastructure Debt Fund Series 1C",
+      "active": true,
+      "category": "Close Ended Schemes(Income)",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 11,
+      "nav_start": "2021-09-30",
+      "nav_end": "2024-03-31",
+      "portfolio_months": 6,
+      "portfolio_date": "2020-09-30",
+      "portfolio_total": 100.0,
+      "portfolio_source": "https://www.ilfsinfrafund.com/otherfile/September 2020 - Monthly Portfolio, Half yearly Portfolio, DashBoard, AAUM, Transaction Report.xls",
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Net holdings total outside 95\u2013105% of NAV",
+        "Portfolio older than 60 days",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns",
+        "Invalid historical portfolios excluded: 2020-04-30, 2020-05-31, 2020-06-30, 2020-07-31, 2020-08-31, 2020-09-30"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 9,
+        "ter_observations": 0,
+        "portfolio_dates": [
+          "2020-04-30",
+          "2020-05-31",
+          "2020-06-30",
+          "2020-07-31",
+          "2020-08-31",
+          "2020-09-30"
+        ],
+        "invalid_portfolio_dates": [
+          "2020-04-30",
+          "2020-05-31",
+          "2020-06-30",
+          "2020-07-31",
+          "2020-08-31",
+          "2020-09-30"
+        ]
+      }
+    },
+    {
+      "code": "130565",
+      "name": "IL&FS Infrastructure Debt Fund Series 1A",
+      "active": true,
+      "category": "Close Ended Schemes(Income)",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 1,
+      "nav_start": "2018-12-31",
+      "nav_end": "2018-12-31",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "130566",
+      "name": "IL&FS Infrastructure Fund Series 1B",
+      "active": true,
+      "category": "Close Ended Schemes(Income)",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 1,
+      "nav_start": "2021-03-31",
+      "nav_end": "2021-03-31",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "130567",
+      "name": "IL&FS Infrastructure Debt Fund Series 1C",
+      "active": true,
+      "category": "Close Ended Schemes(Income)",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 11,
+      "nav_start": "2021-09-30",
+      "nav_end": "2024-03-31",
+      "portfolio_months": 6,
+      "portfolio_date": "2020-09-30",
+      "portfolio_total": 100.0,
+      "portfolio_source": "https://www.ilfsinfrafund.com/otherfile/September 2020 - Monthly Portfolio, Half yearly Portfolio, DashBoard, AAUM, Transaction Report.xls",
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Net holdings total outside 95\u2013105% of NAV",
+        "Portfolio older than 60 days",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns",
+        "Invalid historical portfolios excluded: 2020-04-30, 2020-05-31, 2020-06-30, 2020-07-31, 2020-08-31, 2020-09-30"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 9,
+        "ter_observations": 0,
+        "portfolio_dates": [
+          "2020-04-30",
+          "2020-05-31",
+          "2020-06-30",
+          "2020-07-31",
+          "2020-08-31",
+          "2020-09-30"
+        ],
+        "invalid_portfolio_dates": [
+          "2020-04-30",
+          "2020-05-31",
+          "2020-06-30",
+          "2020-07-31",
+          "2020-08-31",
+          "2020-09-30"
+        ]
+      }
+    },
+    {
+      "code": "142700",
+      "name": "IL&FS Infrastructure Debt Fund-3, Series 3-A",
+      "active": true,
+      "category": "Close Ended Schemes(Income)",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 6,
+      "nav_start": "2021-09-30",
+      "nav_end": "2022-12-31",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "142701",
+      "name": "IL&FS Infrastructure Debt Fund-3, Series 3-A",
+      "active": true,
+      "category": "Close Ended Schemes(Income)",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 6,
+      "nav_start": "2021-09-30",
+      "nav_end": "2022-12-31",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "142702",
+      "name": "IL&FS Infrastructure Debt Fund-3, Series 3-A",
+      "active": true,
+      "category": "Close Ended Schemes(Income)",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 6,
+      "nav_start": "2021-09-30",
+      "nav_end": "2022-12-31",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "143396",
+      "name": "IL&FS Infrastructure Debt Fund Series 3B - Growth - Direct",
+      "active": false,
+      "category": "Close Ended Schemes ( Growth )",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 2,
+      "nav_start": "2021-09-30",
+      "nav_end": "2021-12-31",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": null,
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Category-reference benchmark unavailable",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "143397",
+      "name": "IL&FS Infrastructure Debt Fund Series 3B - Dividend payout option",
+      "active": false,
+      "category": "Close Ended Schemes ( Growth )",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 2,
+      "nav_start": "2021-09-30",
+      "nav_end": "2021-12-31",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": null,
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Category-reference benchmark unavailable",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "148397",
+      "name": "IL&FS Infrastructure Debt Fund Series 2A",
+      "active": true,
+      "category": "Close Ended Schemes(Income)",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 21,
+      "nav_start": "2021-09-30",
+      "nav_end": "2026-09-30",
+      "portfolio_months": 6,
+      "portfolio_date": "2020-09-30",
+      "portfolio_total": 100.0,
+      "portfolio_source": "https://www.ilfsinfrafund.com/otherfile/September 2020 - Monthly Portfolio, Half yearly Portfolio, DashBoard, AAUM, Transaction Report.xls",
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Net holdings total outside 95\u2013105% of NAV",
+        "Portfolio older than 60 days",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns",
+        "Invalid historical portfolios excluded: 2020-04-30, 2020-05-31, 2020-06-30, 2020-07-31, 2020-08-31, 2020-09-30"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 9,
+        "ter_observations": 0,
+        "portfolio_dates": [
+          "2020-04-30",
+          "2020-05-31",
+          "2020-06-30",
+          "2020-07-31",
+          "2020-08-31",
+          "2020-09-30"
+        ],
+        "invalid_portfolio_dates": [
+          "2020-04-30",
+          "2020-05-31",
+          "2020-06-30",
+          "2020-07-31",
+          "2020-08-31",
+          "2020-09-30"
+        ]
+      }
+    },
+    {
+      "code": "148398",
+      "name": "IL&FS Infrastructure Debt Fund Series 2B",
+      "active": true,
+      "category": "Close Ended Schemes(Income)",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 21,
+      "nav_start": "2021-09-30",
+      "nav_end": "2026-09-30",
+      "portfolio_months": 6,
+      "portfolio_date": "2020-09-30",
+      "portfolio_total": 100.00005124485533,
+      "portfolio_source": "https://www.ilfsinfrafund.com/otherfile/September 2020 - Monthly Portfolio, Half yearly Portfolio, DashBoard, AAUM, Transaction Report.xls",
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Net holdings total outside 95\u2013105% of NAV",
+        "Portfolio older than 60 days",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns",
+        "Invalid historical portfolios excluded: 2020-04-30, 2020-05-31, 2020-06-30, 2020-07-31, 2020-08-31, 2020-09-30"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 10,
+        "ter_observations": 0,
+        "portfolio_dates": [
+          "2020-04-30",
+          "2020-05-31",
+          "2020-06-30",
+          "2020-07-31",
+          "2020-08-31",
+          "2020-09-30"
+        ],
+        "invalid_portfolio_dates": [
+          "2020-04-30",
+          "2020-05-31",
+          "2020-06-30",
+          "2020-07-31",
+          "2020-08-31",
+          "2020-09-30"
+        ]
+      }
+    },
+    {
+      "code": "148399",
+      "name": "IL&FS Infrastructure Debt Fund Series 2C",
+      "active": true,
+      "category": "Close Ended Schemes(Income)",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 21,
+      "nav_start": "2021-09-30",
+      "nav_end": "2026-09-30",
+      "portfolio_months": 6,
+      "portfolio_date": "2020-09-30",
+      "portfolio_total": 100.00723751883,
+      "portfolio_source": "https://www.ilfsinfrafund.com/otherfile/September 2020 - Monthly Portfolio, Half yearly Portfolio, DashBoard, AAUM, Transaction Report.xls",
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Net holdings total outside 95\u2013105% of NAV",
+        "Portfolio older than 60 days",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns",
+        "Invalid historical portfolios excluded: 2020-04-30, 2020-05-31, 2020-06-30, 2020-07-31, 2020-08-31, 2020-09-30"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 8,
+        "ter_observations": 0,
+        "portfolio_dates": [
+          "2020-04-30",
+          "2020-05-31",
+          "2020-06-30",
+          "2020-07-31",
+          "2020-08-31",
+          "2020-09-30"
+        ],
+        "invalid_portfolio_dates": [
+          "2020-04-30",
+          "2020-05-31",
+          "2020-06-30",
+          "2020-07-31",
+          "2020-08-31",
+          "2020-09-30"
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "Category references remain provisional; official scheme benchmark verification is not inferred from data presence.",
+    "Debt credit quality, duration and liquidity; passive AUM/liquidity; hybrid allocation stability still have unimplemented score components.",
+    "Short inception histories and small peer groups cannot be fixed by fabricating observations.",
+    "IDCW requires distributions for total-return scoring.",
+    "Holdings HHI is per security; consolidated issuer groups still require issuer identity data."
+  ],
+  "before": {
+    "records": 14,
+    "active": 12,
+    "inactive": 2,
+    "segments": {
+      "Others": 12
+    },
+    "nav_present": 12,
+    "nav_recent": 3,
+    "portfolio_present": 5,
+    "portfolio_valid": 0,
+    "factsheet_present": 0,
+    "ter_present": 0,
+    "scored": 0,
+    "gap_counts": {
+      "Source NAV is stale; verify whether option still publishes NAV": 9,
+      "Portfolio not loaded": 7,
+      "TER not loaded": 12,
+      "Official factsheet metadata not loaded": 12,
+      "Official scheme benchmark return series not verified": 12,
+      "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns": 12,
+      "Net holdings total outside 95\u2013105% of NAV": 5,
+      "Portfolio older than 60 days": 5,
+      "Invalid historical portfolios excluded: 2020-04-30, 2020-05-31, 2020-06-30, 2020-07-31, 2020-08-31, 2020-09-30": 5
+    }
+  },
+  "operations": {
+    "metadata_corrected": 0,
+    "nav_deferred": [
+      "142700",
+      "142701",
+      "142702",
+      "129288"
+    ],
+    "nav_rechecks": [
+      {
+        "code": "130567",
+        "observations": 11,
+        "source_end": "2024-03-31"
+      }
+    ],
+    "nav_unavailable": [
+      {
+        "code": "129286",
+        "reason": "No historical NAVs in requested date range"
+      },
+      {
+        "code": "129287",
+        "reason": "No historical NAVs in requested date range"
+      },
+      {
+        "code": "130565",
+        "reason": "No historical NAVs in requested date range"
+      },
+      {
+        "code": "130566",
+        "reason": "No historical NAVs in requested date range"
+      }
+    ],
+    "portfolios": {
+      "scope": "all",
+      "months": 2,
+      "sources_checked": 1,
+      "sources_discovered": 1,
+      "documents": 2,
+      "funds_loaded": 0,
+      "unmatched": 1,
+      "errors": 1,
+      "market_caps": 5427
+    },
+    "ter": {
+      "month": "10-2026",
+      "requested_months": [
+        "10-2026",
+        "09-2026"
+      ],
+      "eligible": 0,
+      "loaded": 0,
+      "missing": 0
+    },
+    "factsheets": {
+      "status": "adapter_required"
+    },
+    "scores": {
+      "version": "fund-universe-1.0-category-reference",
+      "as_of": "2026-10-02",
+      "candidates": 0,
+      "scored": 0
+    }
+  },
+  "sync_errors": [
+    "NAV source checks queued: 4 records; daily retry rotates oldest checked first",
+    "portfolios: 1 source errors (see portfolio source job)"
+  ]
+}

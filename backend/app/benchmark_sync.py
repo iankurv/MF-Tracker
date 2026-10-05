@@ -5,6 +5,7 @@ from sqlalchemy import select
 from sqlalchemy.dialects.postgresql import insert
 from app.db import Session
 from app.models import Benchmark, BenchmarkMapping, BenchmarkNav, Fund, Job
+from app.sync_policy import history_cutoff
 
 SOURCE = 'https://www.niftyindices.com/reports/historical-data'
 TRI_URL = 'https://www.niftyindices.com/BackPage/getTotalReturnIndexString'
@@ -75,7 +76,7 @@ def hybrid_rows(equity, debt):
     return result
 
 def sync_benchmarks(today=None):
-    today = today or date.today(); cutoff = today.replace(year=today.year-5); start = cutoff-timedelta(days=10)
+    today = today or date.today(); start = history_cutoff(today); cutoff = start+timedelta(days=10)
     with httpx.Client(timeout=90, follow_redirects=True) as client:
         series = {NAMES[name]:fetch_tri(client, name, start, today) for name in EQUITY}
         series[NAMES['debt']] = fetch_debt(client, start, today)

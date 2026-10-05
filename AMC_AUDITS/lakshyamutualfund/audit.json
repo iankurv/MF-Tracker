@@ -1,0 +1,176 @@
+{
+  "amc": "Lakshya Mutual Fund",
+  "as_of": "2026-10-02T11:07:07.944019Z",
+  "summary": {
+    "records": 2,
+    "active": 2,
+    "inactive": 0,
+    "segments": {
+      "Debt": 2
+    },
+    "nav_present": 2,
+    "nav_recent": 2,
+    "portfolio_present": 0,
+    "portfolio_valid": 0,
+    "ter_present": 2,
+    "scored": 0,
+    "gap_counts": {
+      "Portfolio not loaded": 2,
+      "Official factsheet metadata not loaded": 2,
+      "Official scheme benchmark return series not verified": 2
+    }
+  },
+  "funds": [
+    {
+      "code": "154736",
+      "name": "LAKSHYA OVERNIGHT FUND",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "GROWTH",
+      "nav_count": 5,
+      "nav_start": "2026-09-24",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-04",
+      "ter": 0.002,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: downside_stability",
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: cost",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154737",
+      "name": "LAKSHYA OVERNIGHT FUND",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "GROWTH",
+      "nav_count": 5,
+      "nav_start": "2026-09-24",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-04",
+      "ter": 0.0031,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: downside_stability",
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: cost",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    }
+  ],
+  "limitations": [
+    "Category references remain provisional; official scheme benchmark verification is not inferred from data presence.",
+    "Debt credit quality, duration and liquidity; passive AUM/liquidity; hybrid allocation stability still have unimplemented score components.",
+    "Short inception histories and small peer groups cannot be fixed by fabricating observations.",
+    "IDCW requires distributions for total-return scoring."
+  ],
+  "before": {
+    "records": 2,
+    "active": 2,
+    "inactive": 0,
+    "segments": {
+      "Debt": 2
+    },
+    "nav_present": 2,
+    "nav_recent": 2,
+    "portfolio_present": 0,
+    "portfolio_valid": 0,
+    "ter_present": 2,
+    "scored": 0,
+    "gap_counts": {
+      "Portfolio not loaded": 2,
+      "Official factsheet metadata not loaded": 2,
+      "Official scheme benchmark return series not verified": 2
+    }
+  },
+  "operations": {
+    "metadata_corrected": 0,
+    "nav_deferred": [],
+    "portfolios": {
+      "scope": "all",
+      "months": 12,
+      "sources_checked": 0,
+      "sources_discovered": 0,
+      "documents": 0,
+      "funds_loaded": 0,
+      "unmatched": 0,
+      "errors": 0,
+      "market_caps": 5427
+    },
+    "ter": {
+      "month": "10-2026",
+      "requested_months": [
+        "10-2026",
+        "09-2026"
+      ],
+      "eligible": 2,
+      "loaded": 2,
+      "missing": 0
+    },
+    "factsheets": {
+      "status": "adapter_required"
+    },
+    "scores": {
+      "version": "fund-universe-1.0-category-reference",
+      "as_of": "2026-10-02",
+      "candidates": 2,
+      "scored": 0
+    }
+  },
+  "sync_errors": [],
+  "raw_id": 4571
+}

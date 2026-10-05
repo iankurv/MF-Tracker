@@ -1,0 +1,2353 @@
+{
+  "amc": "360 ONE Mutual Fund",
+  "as_of": "2026-10-03T04:07:28.497715Z",
+  "summary": {
+    "records": 28,
+    "active": 18,
+    "inactive": 10,
+    "segments": {
+      "Debt": 3,
+      "Equity": 8,
+      "Hybrid": 4,
+      "Others": 3
+    },
+    "nav_present": 18,
+    "nav_recent": 18,
+    "portfolio_present": 18,
+    "portfolio_valid": 18,
+    "factsheet_present": 18,
+    "ter_present": 18,
+    "scored": 8,
+    "gap_counts": {
+      "Official scheme benchmark return series not verified": 18
+    }
+  },
+  "funds": [
+    {
+      "code": "122612",
+      "name": "360 ONE Dynamic Term Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Dynamic Term Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "GROWTH Option",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 1,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.0059,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE DYNAMIC TERM FUND",
+        "source_pages": [
+          15
+        ],
+        "official_benchmark": "CRISIL Dynamic Bond A-III Index",
+        "as_of": "2026-08-31",
+        "aum_inr": 5596200000.0,
+        "average_aum_inr": 5644500000.0,
+        "growth_nav_by_plan": {
+          "Regular": 24.1872,
+          "Direct": 25.5922
+        },
+        "ber_by_plan": {
+          "Regular": 0.005,
+          "Direct": 0.0029
+        },
+        "ytm": 0.07519999999999999,
+        "macaulay_duration": {
+          "value": 4.39,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 5.83,
+          "unit": "years"
+        },
+        "fund_managers": [
+          "Mr. Milan Mody"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "CRISIL Dynamic Bond A-III Index",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 29,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "122711",
+      "name": "360 ONE Dynamic Term Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Dynamic Term Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "GROWTH Option",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 1,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.0059,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE DYNAMIC TERM FUND",
+        "source_pages": [
+          15
+        ],
+        "official_benchmark": "CRISIL Dynamic Bond A-III Index",
+        "as_of": "2026-08-31",
+        "aum_inr": 5596200000.0,
+        "average_aum_inr": 5644500000.0,
+        "growth_nav_by_plan": {
+          "Regular": 24.1872,
+          "Direct": 25.5922
+        },
+        "ber_by_plan": {
+          "Regular": 0.005,
+          "Direct": 0.0029
+        },
+        "ytm": 0.07519999999999999,
+        "macaulay_duration": {
+          "value": 4.39,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 5.83,
+          "unit": "years"
+        },
+        "fund_managers": [
+          "Mr. Milan Mody"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "CRISIL Dynamic Bond A-III Index",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 29,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "122715",
+      "name": "360 ONE Dynamic Term Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Dynamic Term Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "GROWTH Option",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 1,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.0034000000000000002,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE DYNAMIC TERM FUND",
+        "source_pages": [
+          15
+        ],
+        "official_benchmark": "CRISIL Dynamic Bond A-III Index",
+        "as_of": "2026-08-31",
+        "aum_inr": 5596200000.0,
+        "average_aum_inr": 5644500000.0,
+        "growth_nav_by_plan": {
+          "Regular": 24.1872,
+          "Direct": 25.5922
+        },
+        "ber_by_plan": {
+          "Regular": 0.005,
+          "Direct": 0.0029
+        },
+        "ytm": 0.07519999999999999,
+        "macaulay_duration": {
+          "value": 4.39,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 5.83,
+          "unit": "years"
+        },
+        "fund_managers": [
+          "Mr. Milan Mody"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "CRISIL Dynamic Bond A-III Index",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 29,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "125259",
+      "name": "360 ONE Liquid Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "GROWTH Option",
+      "nav_count": 1381,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-09-30",
+      "ter": 0.0034999999999999996,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE LIQUID FUND",
+        "source_pages": [
+          16
+        ],
+        "official_benchmark": "CRISIL Liquid Debt A-I Index",
+        "as_of": "2026-08-31",
+        "aum_inr": 6281100000.0,
+        "average_aum_inr": 6918500000.0,
+        "growth_nav_by_plan": {
+          "Regular": 2153.1316,
+          "Direct": 2169.2356
+        },
+        "ber_by_plan": {
+          "Regular": 0.003,
+          "Direct": 0.002
+        },
+        "ytm": 0.06,
+        "macaulay_duration": {
+          "value": 0.11,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 0.11,
+          "unit": "years"
+        },
+        "fund_managers": [
+          "Mr. Milan Mody"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "CRISIL Liquid Debt A-I Index",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 21,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "125337",
+      "name": "360 ONE Liquid Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "IDCW Option",
+      "nav_count": 1381,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-09-30",
+      "ter": 0.0034999999999999996,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": {
+        "name": "360 ONE LIQUID FUND",
+        "source_pages": [
+          16
+        ],
+        "official_benchmark": "CRISIL Liquid Debt A-I Index",
+        "as_of": "2026-08-31",
+        "aum_inr": 6281100000.0,
+        "average_aum_inr": 6918500000.0,
+        "growth_nav_by_plan": {
+          "Regular": 2153.1316,
+          "Direct": 2169.2356
+        },
+        "ber_by_plan": {
+          "Regular": 0.003,
+          "Direct": 0.002
+        },
+        "ytm": 0.06,
+        "macaulay_duration": {
+          "value": 0.11,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 0.11,
+          "unit": "years"
+        },
+        "fund_managers": [
+          "Mr. Milan Mody"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "CRISIL Liquid Debt A-I Index",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 21,
+        "ter_observations": 1,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "125342",
+      "name": "360 ONE Liquid Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "IDCW Option",
+      "nav_count": 1381,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-09-30",
+      "ter": 0.0034999999999999996,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": {
+        "name": "360 ONE LIQUID FUND",
+        "source_pages": [
+          16
+        ],
+        "official_benchmark": "CRISIL Liquid Debt A-I Index",
+        "as_of": "2026-08-31",
+        "aum_inr": 6281100000.0,
+        "average_aum_inr": 6918500000.0,
+        "growth_nav_by_plan": {
+          "Regular": 2153.1316,
+          "Direct": 2169.2356
+        },
+        "ber_by_plan": {
+          "Regular": 0.003,
+          "Direct": 0.002
+        },
+        "ytm": 0.06,
+        "macaulay_duration": {
+          "value": 0.11,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 0.11,
+          "unit": "years"
+        },
+        "fund_managers": [
+          "Mr. Milan Mody"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "CRISIL Liquid Debt A-I Index",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 21,
+        "ter_observations": 1,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "125343",
+      "name": "360 ONE Liquid Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "IDCW Option",
+      "nav_count": 1381,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-09-30",
+      "ter": 0.0023,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": {
+        "name": "360 ONE LIQUID FUND",
+        "source_pages": [
+          16
+        ],
+        "official_benchmark": "CRISIL Liquid Debt A-I Index",
+        "as_of": "2026-08-31",
+        "aum_inr": 6281100000.0,
+        "average_aum_inr": 6918500000.0,
+        "growth_nav_by_plan": {
+          "Regular": 2153.1316,
+          "Direct": 2169.2356
+        },
+        "ber_by_plan": {
+          "Regular": 0.003,
+          "Direct": 0.002
+        },
+        "ytm": 0.06,
+        "macaulay_duration": {
+          "value": 0.11,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 0.11,
+          "unit": "years"
+        },
+        "fund_managers": [
+          "Mr. Milan Mody"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "CRISIL Liquid Debt A-I Index",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 21,
+        "ter_observations": 1,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "125345",
+      "name": "360 ONE Liquid Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "GROWTH Option",
+      "nav_count": 1381,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-09-30",
+      "ter": 0.0023,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE LIQUID FUND",
+        "source_pages": [
+          16
+        ],
+        "official_benchmark": "CRISIL Liquid Debt A-I Index",
+        "as_of": "2026-08-31",
+        "aum_inr": 6281100000.0,
+        "average_aum_inr": 6918500000.0,
+        "growth_nav_by_plan": {
+          "Regular": 2153.1316,
+          "Direct": 2169.2356
+        },
+        "ber_by_plan": {
+          "Regular": 0.003,
+          "Direct": 0.002
+        },
+        "ytm": 0.06,
+        "macaulay_duration": {
+          "value": 0.11,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 0.11,
+          "unit": "years"
+        },
+        "fund_managers": [
+          "Mr. Milan Mody"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "CRISIL Liquid Debt A-I Index",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 21,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "125349",
+      "name": "360 ONE Liquid Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "IDCW Option",
+      "nav_count": 1381,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-09-30",
+      "ter": 0.0023,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": {
+        "name": "360 ONE LIQUID FUND",
+        "source_pages": [
+          16
+        ],
+        "official_benchmark": "CRISIL Liquid Debt A-I Index",
+        "as_of": "2026-08-31",
+        "aum_inr": 6281100000.0,
+        "average_aum_inr": 6918500000.0,
+        "growth_nav_by_plan": {
+          "Regular": 2153.1316,
+          "Direct": 2169.2356
+        },
+        "ber_by_plan": {
+          "Regular": 0.003,
+          "Direct": 0.002
+        },
+        "ytm": 0.06,
+        "macaulay_duration": {
+          "value": 0.11,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 0.11,
+          "unit": "years"
+        },
+        "fund_managers": [
+          "Mr. Milan Mody"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "CRISIL Liquid Debt A-I Index",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 21,
+        "ter_observations": 1,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "131578",
+      "name": "360 ONE Focused Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Focused Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "GROWTH Option",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.0217,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 55.72,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE FOCUSED FUND",
+        "source_pages": [
+          7
+        ],
+        "official_benchmark": "BSE 500 TRI",
+        "as_of": "2026-08-31",
+        "aum_inr": 67994900000.0,
+        "average_aum_inr": 67599700000.0,
+        "growth_nav_by_plan": {
+          "Regular": 49.3186,
+          "Direct": 56.5236
+        },
+        "ber_by_plan": {
+          "Regular": 0.0154,
+          "Direct": 0.0074
+        },
+        "reported_portfolio_turnover": 0.65,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1439,
+          "portfolio_beta": 0.91,
+          "sharpe": 0.47
+        },
+        "fund_managers": [
+          "Mr. Mayur Patel",
+          "Mr. Viral Mehta"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 500 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "131580",
+      "name": "360 ONE Focused Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Focused Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "GROWTH Option",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.0125,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 46.44,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE FOCUSED FUND",
+        "source_pages": [
+          7
+        ],
+        "official_benchmark": "BSE 500 TRI",
+        "as_of": "2026-08-31",
+        "aum_inr": 67994900000.0,
+        "average_aum_inr": 67599700000.0,
+        "growth_nav_by_plan": {
+          "Regular": 49.3186,
+          "Direct": 56.5236
+        },
+        "ber_by_plan": {
+          "Regular": 0.0154,
+          "Direct": 0.0074
+        },
+        "reported_portfolio_turnover": 0.65,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1439,
+          "portfolio_beta": 0.91,
+          "sharpe": 0.47
+        },
+        "fund_managers": [
+          "Mr. Mayur Patel",
+          "Mr. Viral Mehta"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 500 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "149317",
+      "name": "360 ONE QUANT FUND",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "GROWTH Option",
+      "nav_count": 1193,
+      "nav_start": "2021-11-30",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.024900000000000002,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 50.79,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE QUANT FUND",
+        "source_pages": [
+          9
+        ],
+        "official_benchmark": "BSE 200 TRI",
+        "as_of": "2026-08-31",
+        "aum_inr": 8450400000.0,
+        "average_aum_inr": 8570200000.0,
+        "growth_nav_by_plan": {
+          "Regular": 19.2947,
+          "Direct": 20.4908
+        },
+        "ber_by_plan": {
+          "Regular": 0.0179,
+          "Direct": 0.0060999999999999995
+        },
+        "reported_portfolio_turnover": 1.06,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1784,
+          "portfolio_beta": 1.15,
+          "sharpe": 0.62
+        },
+        "fund_managers": [
+          "Mr. Pranav Mise",
+          "Mr. Viral Mehta"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 200 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "149318",
+      "name": "360 ONE QUANT FUND",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "GROWTH Option",
+      "nav_count": 1193,
+      "nav_start": "2021-11-30",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.0109,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 60.11,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE QUANT FUND",
+        "source_pages": [
+          9
+        ],
+        "official_benchmark": "BSE 200 TRI",
+        "as_of": "2026-08-31",
+        "aum_inr": 8450400000.0,
+        "average_aum_inr": 8570200000.0,
+        "growth_nav_by_plan": {
+          "Regular": 19.2947,
+          "Direct": 20.4908
+        },
+        "ber_by_plan": {
+          "Regular": 0.0179,
+          "Direct": 0.0060999999999999995
+        },
+        "reported_portfolio_turnover": 1.06,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1784,
+          "portfolio_beta": 1.15,
+          "sharpe": 0.62
+        },
+        "fund_managers": [
+          "Mr. Pranav Mise",
+          "Mr. Viral Mehta"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 200 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "151164",
+      "name": "360 ONE ELSS Tax Saver Nifty 50 Index Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Index Funds - Equity Funds)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "GROWTH Option",
+      "nav_count": 922,
+      "nav_start": "2023-01-02",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.0062,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 53.0,
+      "score_coverage": 0.8,
+      "score_reasons": [
+        "Score component not available: aum_liquidity"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE ELSS TAX SAVER NIFTY 50 INDEX FUND",
+        "source_pages": [
+          10
+        ],
+        "official_benchmark": "NIFTY 50 TRI",
+        "as_of": "2026-08-31",
+        "aum_inr": 688400000.0,
+        "average_aum_inr": 697900000.0000001,
+        "growth_nav_by_plan": {
+          "Regular": 13.5751,
+          "Direct": 13.7004
+        },
+        "ber_by_plan": {
+          "Regular": 0.0052,
+          "Direct": 0.0031
+        },
+        "reported_portfolio_turnover": 0.1,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1351,
+          "portfolio_beta": 0.99,
+          "sharpe": 0.23
+        },
+        "fund_managers": [
+          "Mr. Viral Mehta",
+          "Mr. Pranav Mise"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "NIFTY 50 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "151165",
+      "name": "360 ONE ELSS Tax Saver Nifty 50 Index Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Index Funds - Equity Funds)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "GROWTH Option",
+      "nav_count": 922,
+      "nav_start": "2023-01-02",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.0037,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 52.12,
+      "score_coverage": 0.8,
+      "score_reasons": [
+        "Score component not available: aum_liquidity"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE ELSS TAX SAVER NIFTY 50 INDEX FUND",
+        "source_pages": [
+          10
+        ],
+        "official_benchmark": "NIFTY 50 TRI",
+        "as_of": "2026-08-31",
+        "aum_inr": 688400000.0,
+        "average_aum_inr": 697900000.0000001,
+        "growth_nav_by_plan": {
+          "Regular": 13.5751,
+          "Direct": 13.7004
+        },
+        "ber_by_plan": {
+          "Regular": 0.0052,
+          "Direct": 0.0031
+        },
+        "reported_portfolio_turnover": 0.1,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1351,
+          "portfolio_beta": 0.99,
+          "sharpe": 0.23
+        },
+        "fund_managers": [
+          "Mr. Viral Mehta",
+          "Mr. Pranav Mise"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "NIFTY 50 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "151796",
+      "name": "360 ONE Flexicap Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Flexi Cap Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "GROWTH Option",
+      "nav_count": 797,
+      "nav_start": "2023-07-06",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.0092,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 68.78,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE FLEXICAP FUND",
+        "source_pages": [
+          8
+        ],
+        "official_benchmark": "BSE 500 TRI",
+        "as_of": "2026-08-31",
+        "aum_inr": 22506400000.0,
+        "average_aum_inr": 22374500000.0,
+        "growth_nav_by_plan": {
+          "Regular": 16.439,
+          "Direct": 17.2695
+        },
+        "ber_by_plan": {
+          "Regular": 0.0173,
+          "Direct": 0.0051
+        },
+        "reported_portfolio_turnover": 0.76,
+        "fund_managers": [
+          "Mr. Mayur Patel",
+          "Mr. Viral Mehta"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 500 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "151799",
+      "name": "360 ONE Flexicap Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Flexi Cap Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "GROWTH Option",
+      "nav_count": 797,
+      "nav_start": "2023-07-06",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.023700000000000002,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 66.24,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE FLEXICAP FUND",
+        "source_pages": [
+          8
+        ],
+        "official_benchmark": "BSE 500 TRI",
+        "as_of": "2026-08-31",
+        "aum_inr": 22506400000.0,
+        "average_aum_inr": 22374500000.0,
+        "growth_nav_by_plan": {
+          "Regular": 16.439,
+          "Direct": 17.2695
+        },
+        "ber_by_plan": {
+          "Regular": 0.0173,
+          "Direct": 0.0051
+        },
+        "reported_portfolio_turnover": 0.76,
+        "fund_managers": [
+          "Mr. Mayur Patel",
+          "Mr. Viral Mehta"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 500 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "152075",
+      "name": "360 ONE Balanced Hybrid Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Schemes - Balanced Hybrid Fund)",
+      "segment": "Hybrid",
+      "plan": "Regular Plan",
+      "option": "GROWTH Option",
+      "nav_count": 725,
+      "nav_start": "2023-10-03",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.0219,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 10 comparable peers",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: allocation_stability",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE BALANCED HYBRID FUND",
+        "source_pages": [
+          11,
+          12
+        ],
+        "official_benchmark": "Nifty 50 Hybrid Composite Debt 50:50 Index",
+        "reported_portfolio_turnover": 0.54,
+        "fund_managers": [
+          "Mr. Mayur Patel",
+          "Mr. Viral",
+          "Mr. Milan Mody"
+        ],
+        "as_of": "2026-08-31",
+        "aum_inr": 7166200000.0,
+        "average_aum_inr": 7223500000.0,
+        "growth_nav_by_plan": {
+          "Regular": 13.2604,
+          "Direct": 13.8573
+        },
+        "ber_by_plan": {
+          "Regular": 0.0178,
+          "Direct": 0.0045000000000000005
+        },
+        "ytm": 0.07519999999999999,
+        "macaulay_duration": {
+          "value": 2.47,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 2.97,
+          "unit": "years"
+        },
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "Nifty 50 Hybrid Composite Debt 50:50 Index",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 31,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "152076",
+      "name": "360 ONE Balanced Hybrid Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Schemes - Balanced Hybrid Fund)",
+      "segment": "Hybrid",
+      "plan": "Direct Plan",
+      "option": "GROWTH Option",
+      "nav_count": 725,
+      "nav_start": "2023-10-03",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.0062,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 10 comparable peers",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: allocation_stability",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE BALANCED HYBRID FUND",
+        "source_pages": [
+          11,
+          12
+        ],
+        "official_benchmark": "Nifty 50 Hybrid Composite Debt 50:50 Index",
+        "reported_portfolio_turnover": 0.54,
+        "fund_managers": [
+          "Mr. Mayur Patel",
+          "Mr. Viral",
+          "Mr. Milan Mody"
+        ],
+        "as_of": "2026-08-31",
+        "aum_inr": 7166200000.0,
+        "average_aum_inr": 7223500000.0,
+        "growth_nav_by_plan": {
+          "Regular": 13.2604,
+          "Direct": 13.8573
+        },
+        "ber_by_plan": {
+          "Regular": 0.0178,
+          "Direct": 0.0045000000000000005
+        },
+        "ytm": 0.07519999999999999,
+        "macaulay_duration": {
+          "value": 2.47,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 2.97,
+          "unit": "years"
+        },
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "Nifty 50 Hybrid Composite Debt 50:50 Index",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 31,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153357",
+      "name": "360 ONE Gold ETF",
+      "active": true,
+      "category": "Open Ended Schemes(Exchange Traded Funds (ETFs) - Gold ETF)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "GROWTH Option",
+      "nav_count": 382,
+      "nav_start": "2025-03-17",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.0,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Fewer than 10 comparable peers",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE GOLD ETF",
+        "source_pages": [
+          18
+        ],
+        "official_benchmark": "Domestic Prices of Gold",
+        "as_of": "2026-08-31",
+        "aum_inr": 1397100000.0,
+        "average_aum_inr": 1384199999.9999998,
+        "ber_by_plan": {
+          "Regular": 0.004
+        },
+        "reported_portfolio_turnover": 0.27,
+        "fund_managers": [
+          "Mr. Rahul Khetawat"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "Domestic Prices of Gold",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153415",
+      "name": "360 ONE Silver ETF",
+      "active": true,
+      "category": "Open Ended Schemes(Exchange Traded Funds (ETFs) - Silver ETF)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "GROWTH Option",
+      "nav_count": 369,
+      "nav_start": "2025-04-03",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.0,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Fewer than 10 comparable peers",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE SILVER ETF",
+        "source_pages": [
+          19
+        ],
+        "official_benchmark": "Domestic Prices of Silver",
+        "as_of": "2026-08-31",
+        "aum_inr": 463100000.0,
+        "average_aum_inr": 459099999.99999994,
+        "ber_by_plan": {
+          "Regular": 0.0039000000000000003
+        },
+        "reported_portfolio_turnover": 1.39,
+        "fund_managers": [
+          "Mr. Rahul Khetawat"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "Domestic Prices of Silver",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153700",
+      "name": "360 ONE Overnight Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "GROWTH Option",
+      "nav_count": 368,
+      "nav_start": "2025-07-13",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-09-30",
+      "ter": 0.0021,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: downside_stability",
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: cost",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE OVERNIGHT FUND",
+        "source_pages": [
+          17
+        ],
+        "official_benchmark": "NIFTY 1D Rate Index",
+        "as_of": "2026-08-31",
+        "aum_inr": 1255900000.0,
+        "average_aum_inr": 2200300000.0,
+        "growth_nav_by_plan": {
+          "Regular": 1060.8278,
+          "Direct": 1061.799
+        },
+        "ber_by_plan": {
+          "Regular": 0.0015,
+          "Direct": 0.0008
+        },
+        "ytm": 0.0518,
+        "macaulay_duration": {
+          "value": 0.001,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 0.003,
+          "unit": "years"
+        },
+        "fund_managers": [
+          "Mr. Milan Mody"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "NIFTY 1D Rate Index",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 2,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153701",
+      "name": "360 ONE Overnight Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "IDCW Option",
+      "nav_count": 368,
+      "nav_start": "2025-07-13",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-09-30",
+      "ter": 0.0013,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": {
+        "name": "360 ONE OVERNIGHT FUND",
+        "source_pages": [
+          17
+        ],
+        "official_benchmark": "NIFTY 1D Rate Index",
+        "as_of": "2026-08-31",
+        "aum_inr": 1255900000.0,
+        "average_aum_inr": 2200300000.0,
+        "growth_nav_by_plan": {
+          "Regular": 1060.8278,
+          "Direct": 1061.799
+        },
+        "ber_by_plan": {
+          "Regular": 0.0015,
+          "Direct": 0.0008
+        },
+        "ytm": 0.0518,
+        "macaulay_duration": {
+          "value": 0.001,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 0.003,
+          "unit": "years"
+        },
+        "fund_managers": [
+          "Mr. Milan Mody"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "NIFTY 1D Rate Index",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 2,
+        "ter_observations": 1,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153702",
+      "name": "360 ONE Overnight Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "IDCW Option",
+      "nav_count": 368,
+      "nav_start": "2025-07-13",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-09-30",
+      "ter": 0.0021,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": {
+        "name": "360 ONE OVERNIGHT FUND",
+        "source_pages": [
+          17
+        ],
+        "official_benchmark": "NIFTY 1D Rate Index",
+        "as_of": "2026-08-31",
+        "aum_inr": 1255900000.0,
+        "average_aum_inr": 2200300000.0,
+        "growth_nav_by_plan": {
+          "Regular": 1060.8278,
+          "Direct": 1061.799
+        },
+        "ber_by_plan": {
+          "Regular": 0.0015,
+          "Direct": 0.0008
+        },
+        "ytm": 0.0518,
+        "macaulay_duration": {
+          "value": 0.001,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 0.003,
+          "unit": "years"
+        },
+        "fund_managers": [
+          "Mr. Milan Mody"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "NIFTY 1D Rate Index",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 2,
+        "ter_observations": 1,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153703",
+      "name": "360 ONE Overnight Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "GROWTH Option",
+      "nav_count": 368,
+      "nav_start": "2025-07-13",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-09-30",
+      "ter": 0.0013,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: downside_stability",
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: cost",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE OVERNIGHT FUND",
+        "source_pages": [
+          17
+        ],
+        "official_benchmark": "NIFTY 1D Rate Index",
+        "as_of": "2026-08-31",
+        "aum_inr": 1255900000.0,
+        "average_aum_inr": 2200300000.0,
+        "growth_nav_by_plan": {
+          "Regular": 1060.8278,
+          "Direct": 1061.799
+        },
+        "ber_by_plan": {
+          "Regular": 0.0015,
+          "Direct": 0.0008
+        },
+        "ytm": 0.0518,
+        "macaulay_duration": {
+          "value": 0.001,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 0.003,
+          "unit": "years"
+        },
+        "fund_managers": [
+          "Mr. Milan Mody"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "NIFTY 1D Rate Index",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 2,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153772",
+      "name": "360 ONE Multi Asset Allocation Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Schemes - Multi Asset Allocation Fund)",
+      "segment": "Hybrid",
+      "plan": "Regular Plan",
+      "option": "GROWTH Option",
+      "nav_count": 267,
+      "nav_start": "2025-08-22",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.0215,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Fewer than 10 comparable peers",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: allocation_stability",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE MULTI ASSET ALLOCATION FUND",
+        "source_pages": [
+          13,
+          14
+        ],
+        "official_benchmark": "BSE 500 TRI \u2013 25% + NIFTY Composite Debt Index \u2013 45% + Domestic prices of Gold and Silver (30%)",
+        "fund_managers": [
+          "Mr. Mayur Patel",
+          "Mr. Milan Mody",
+          "Mr. Rahul Khetawat",
+          "Mr. Viral Mehta"
+        ],
+        "as_of": "2026-08-31",
+        "aum_inr": 5120900000.0,
+        "average_aum_inr": 5046200000.0,
+        "growth_nav_by_plan": {
+          "Regular": 12.3579,
+          "Direct": 12.5634
+        },
+        "ber_by_plan": {
+          "Regular": 0.017,
+          "Direct": 0.0037
+        },
+        "ytm": 0.0767,
+        "macaulay_duration": {
+          "value": 3.28,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 4.72,
+          "unit": "years"
+        },
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 500 TRI \u2013 25% + NIFTY Composite Debt Index \u2013 45% + Domestic prices of Gold and Silver (30%)",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 24,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153774",
+      "name": "360 ONE Multi Asset Allocation Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Schemes - Multi Asset Allocation Fund)",
+      "segment": "Hybrid",
+      "plan": "Direct Plan",
+      "option": "GROWTH Option",
+      "nav_count": 267,
+      "nav_start": "2025-08-22",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.0058,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Fewer than 10 comparable peers",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: allocation_stability",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE MULTI ASSET ALLOCATION FUND",
+        "source_pages": [
+          13,
+          14
+        ],
+        "official_benchmark": "BSE 500 TRI \u2013 25% + NIFTY Composite Debt Index \u2013 45% + Domestic prices of Gold and Silver (30%)",
+        "fund_managers": [
+          "Mr. Mayur Patel",
+          "Mr. Milan Mody",
+          "Mr. Rahul Khetawat",
+          "Mr. Viral Mehta"
+        ],
+        "as_of": "2026-08-31",
+        "aum_inr": 5120900000.0,
+        "average_aum_inr": 5046200000.0,
+        "growth_nav_by_plan": {
+          "Regular": 12.3579,
+          "Direct": 12.5634
+        },
+        "ber_by_plan": {
+          "Regular": 0.017,
+          "Direct": 0.0037
+        },
+        "ytm": 0.0767,
+        "macaulay_duration": {
+          "value": 3.28,
+          "unit": "years"
+        },
+        "average_maturity": {
+          "value": 4.72,
+          "unit": "years"
+        },
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 500 TRI \u2013 25% + NIFTY Composite Debt Index \u2013 45% + Domestic prices of Gold and Silver (30%)",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 24,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154366",
+      "name": "360 ONE MSCI India ETF",
+      "active": true,
+      "category": "Open Ended Schemes(Exchange Traded Funds (ETFs) - Other ETF)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "GROWTH Option",
+      "nav_count": 86,
+      "nav_start": "2026-05-29",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 4,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/IN_MF_MONTHLY_PORTFOLIO_Aug2026_Final_b5e5446649.xls",
+      "ter_date": "2026-10-01",
+      "ter": 0.0,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Fewer than 10 comparable peers",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "name": "360 ONE MSCI India ETF",
+        "source_pages": [
+          20
+        ],
+        "official_benchmark": "MSCI India Index TRI U",
+        "as_of": "2026-08-31",
+        "aum_inr": 67100000.0,
+        "average_aum_inr": 66200000.0,
+        "fund_managers": [
+          "Mr. Viral Mehta B",
+          "Mr. Pranav Mise S"
+        ],
+        "source_url": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+        "raw_id": 3616
+      },
+      "source_checks": {
+        "official_benchmark": "MSCI India Index TRI U",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    }
+  ],
+  "limitations": [
+    "Category references remain provisional; official scheme benchmark verification is not inferred from data presence.",
+    "Debt credit quality, duration and liquidity; passive AUM/liquidity; hybrid allocation stability still have unimplemented score components.",
+    "Short inception histories and small peer groups cannot be fixed by fabricating observations.",
+    "IDCW requires distributions for total-return scoring.",
+    "Holdings HHI is per security; consolidated issuer groups still require issuer identity data."
+  ],
+  "before": {
+    "records": 28,
+    "active": 28,
+    "inactive": 0,
+    "segments": {
+      "Debt": 13,
+      "Equity": 8,
+      "Hybrid": 4,
+      "Others": 3
+    },
+    "nav_present": 28,
+    "nav_recent": 28,
+    "portfolio_present": 8,
+    "portfolio_valid": 0,
+    "ter_present": 22,
+    "scored": 8,
+    "gap_counts": {
+      "Portfolio not loaded": 20,
+      "Official factsheet metadata not loaded": 28,
+      "Official scheme benchmark return series not verified": 28,
+      "TER not loaded": 6,
+      "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns": 6,
+      "Net holdings total outside 95\u2013105% of NAV": 8,
+      "Subtotal rows included as holdings": 8
+    }
+  },
+  "operations": {
+    "metadata_corrected": 0,
+    "nav_deferred": [],
+    "portfolios": {
+      "scope": "all",
+      "months": 12,
+      "sources_checked": 1,
+      "sources_discovered": 1,
+      "documents": 12,
+      "funds_loaded": 28,
+      "unmatched": 1,
+      "errors": 0,
+      "market_caps": 5427
+    },
+    "ter": {
+      "month": "10-2026",
+      "requested_months": [
+        "10-2026",
+        "09-2026"
+      ],
+      "eligible": 28,
+      "loaded": 28,
+      "missing": 0
+    },
+    "factsheets": {
+      "funds": 28,
+      "source": "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/360_ONE_MF_August_2026_faff336220.pdf",
+      "as_of": "2026-08-31",
+      "unmatched": []
+    },
+    "scores": {
+      "version": "fund-universe-1.0-category-reference",
+      "as_of": "2026-10-02",
+      "candidates": 22,
+      "scored": 8
+    }
+  },
+  "sync_errors": [],
+  "last_sync_audit_at": "2026-10-02T06:24:24.441987Z"
+}

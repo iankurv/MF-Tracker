@@ -1,0 +1,14 @@
+{
+  "status": "finished",
+  "current_amc": null,
+  "house_index": null,
+  "house_count": 1,
+  "completed": [
+    {
+      "amc": "Jio BlackRock Mutual Fund",
+      "sync_errors": []
+    }
+  ],
+  "failed": [],
+  "updated_at": "2026-10-03T04:21:12.750368Z"
+}

@@ -48,15 +48,22 @@ def listing():
 @router.get('/api/benchmarks/coverage')
 def coverage():
     with Session() as db:
+        observations={identifier:(count,start,end) for identifier,count,start,end in db.execute(select(BenchmarkNav.benchmark_id,func.count(),func.min(BenchmarkNav.day),func.max(BenchmarkNav.day)).group_by(BenchmarkNav.benchmark_id))}
         return {'funds':db.scalar(select(func.count()).select_from(Fund).where(Fund.active.is_(True))),
             'mapped':db.scalar(select(func.count(func.distinct(BenchmarkMapping.code))).join(Fund).where(Fund.active.is_(True))),
-            'benchmarks':[{'id':b.id,'name':b.name,'observations':db.scalar(select(func.count()).select_from(BenchmarkNav).where(BenchmarkNav.benchmark_id==b.id)),'start':db.scalar(select(func.min(BenchmarkNav.day)).where(BenchmarkNav.benchmark_id==b.id)),'end':db.scalar(select(func.max(BenchmarkNav.day)).where(BenchmarkNav.benchmark_id==b.id))} for b in db.scalars(select(Benchmark).order_by(Benchmark.name))]}
+            'benchmarks':[{'id':b.id,'name':b.name,'observations':observations.get(b.id,(0,None,None))[0],'start':observations.get(b.id,(0,None,None))[1],'end':observations.get(b.id,(0,None,None))[2]} for b in db.scalars(select(Benchmark).order_by(Benchmark.name))]}
+
+def mapped_benchmarks(db,codes):
+    latest=select(BenchmarkMapping.code,func.max(BenchmarkMapping.effective_date).label('day')).where(BenchmarkMapping.code.in_(codes)).group_by(BenchmarkMapping.code).subquery()
+    mappings=db.execute(select(BenchmarkMapping.code,BenchmarkMapping.benchmark_id).join(latest,(BenchmarkMapping.code==latest.c.code)&(BenchmarkMapping.effective_date==latest.c.day))).all()
+    ids={identifier for _,identifier in mappings}
+    series={b.id:{'code':'index-'+str(b.id),'name':b.name,'option':'Growth','plan':'Category reference','source':b.source,'nav':[]} for b in db.scalars(select(Benchmark).where(Benchmark.id.in_(ids)))}
+    for identifier,day,value in db.execute(select(BenchmarkNav.benchmark_id,BenchmarkNav.day,BenchmarkNav.value).where(BenchmarkNav.benchmark_id.in_(ids)).order_by(BenchmarkNav.day)):
+        series[identifier]['nav'].append({'date':str(day),'value':value})
+    return {code:series[identifier] for code,identifier in mappings}
+
 def mapped_benchmark(db,code):
-    mapping=db.scalar(select(BenchmarkMapping).where(BenchmarkMapping.code==code).order_by(BenchmarkMapping.effective_date.desc()).limit(1))
-    if not mapping:return None
-    benchmark=db.get(Benchmark,mapping.benchmark_id)
-    rows=db.execute(select(BenchmarkNav.day,BenchmarkNav.value).where(BenchmarkNav.benchmark_id==benchmark.id).order_by(BenchmarkNav.day)).all()
-    return {'code':'index-'+str(benchmark.id),'name':benchmark.name,'option':'Growth','plan':'Category reference','source':benchmark.source,'nav':[{'date':str(day),'value':value} for day,value in rows]}
+    return mapped_benchmarks(db,[code]).get(code)
 @router.get('/api/benchmarks/{identifier}')
 def detail(identifier:int):
     with Session() as db:

@@ -1,6 +1,6 @@
 from datetime import timedelta
 from math import sqrt
-from statistics import stdev, mean
+from statistics import stdev
 VERSION = "nav-1.0"
 def calculate(rows):
     rows = sorted(rows)

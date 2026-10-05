@@ -1,0 +1,1288 @@
+{
+  "amc": "Zerodha Mutual Fund",
+  "as_of": "2026-10-03T04:08:01.778215Z",
+  "summary": {
+    "records": 23,
+    "active": 21,
+    "inactive": 2,
+    "segments": {
+      "Others": 20,
+      "Hybrid": 1
+    },
+    "nav_present": 21,
+    "nav_recent": 21,
+    "portfolio_present": 20,
+    "portfolio_valid": 20,
+    "factsheet_present": 0,
+    "ter_present": 21,
+    "scored": 0,
+    "gap_counts": {
+      "Official factsheet metadata not loaded": 21,
+      "Official scheme benchmark return series not verified": 21,
+      "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns": 7,
+      "Portfolio older than 60 days": 1,
+      "Portfolio not loaded": 1
+    }
+  },
+  "funds": [
+    {
+      "code": "152156",
+      "name": "Zerodha Nifty LargeMidcap 250 Index Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Index Funds)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 711,
+      "nav_start": "2023-11-10",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0000000000000004,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZN250%20-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0038,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "152157",
+      "name": "Zerodha ELSS Tax Saver Nifty LargeMidcap 250 Index Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Index Funds)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 711,
+      "nav_start": "2023-11-10",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0000000000000007,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZELSS%20-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0036,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "152327",
+      "name": "Zerodha Nifty 1D Rate Liquid ETF",
+      "active": false,
+      "category": "Open Ended Schemes(Other Scheme - Other  ETFs)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 817,
+      "nav_start": "2024-01-23",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-04",
+      "ter": 0.0028000000000000004,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Fewer than 10 comparable peers",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "152476",
+      "name": "Zerodha Gold ETF",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Gold ETF)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "",
+      "nav_count": 638,
+      "nav_start": "2024-02-29",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZGOLD%20-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0034999999999999996,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Fewer than 10 comparable peers",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "152667",
+      "name": "Zerodha Nifty 100 ETF",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Other  ETFs)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "",
+      "nav_count": 568,
+      "nav_start": "2024-06-18",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZE100-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0028000000000000004,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "152668",
+      "name": "Zerodha Nifty Midcap 150 ETF",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Other  ETFs)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "",
+      "nav_count": 568,
+      "nav_start": "2024-06-18",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 0.9998969716931345,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZE150-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0025,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153011",
+      "name": "Zerodha Gold ETF FoF",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - FoF Domestic)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 461,
+      "nav_start": "2024-11-19",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZGFOF%20-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0028000000000000004,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153413",
+      "name": "Zerodha Silver ETF",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Other  ETFs)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "",
+      "nav_count": 374,
+      "nav_start": "2025-03-26",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZSLVR%20-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0039000000000000003,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153436",
+      "name": "Zerodha Overnight Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 463,
+      "nav_start": "2025-04-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-04",
+      "ter": 0.0013,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: downside_stability",
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: cost",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153656",
+      "name": "Zerodha Silver ETF FoF",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - FoF Domestic)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 301,
+      "nav_start": "2025-07-11",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 0.9999999999999999,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZSFOF%20-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0021,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153757",
+      "name": "Zerodha Multi Asset Passive FoF",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - FoF Domestic)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 274,
+      "nav_start": "2025-08-20",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZMLTI%20-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0023,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 1,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153811",
+      "name": "Zerodha Nifty 8-13 Yr G-Sec ETF",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Other  ETFs)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "",
+      "nav_count": 275,
+      "nav_start": "2025-08-20",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZLTGC%20-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0006,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 3,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153837",
+      "name": "Zerodha Nifty Smallcap 100 ETF",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Other  ETFs)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "",
+      "nav_count": 259,
+      "nav_start": "2025-09-12",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 12,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 0.9999913827214502,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZESML-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0034999999999999996,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-09-30",
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153905",
+      "name": "Zerodha Nifty 50 ETF",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Other  ETFs)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "",
+      "nav_count": 234,
+      "nav_start": "2025-10-20",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 1,
+      "portfolio_date": "2025-10-31",
+      "portfolio_total": 1.0000000000000007,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZEN50-%20Monthly%20Portfolio%20Oct%202025.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0006,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Portfolio older than 60 days",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 3,
+        "portfolio_dates": [
+          "2025-10-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153906",
+      "name": "Zerodha Nifty 50 Index Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Index Funds)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 234,
+      "nav_start": "2025-10-17",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 11,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 0.9999999999999999,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZNFTY%20-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0028000000000000004,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2025-10-31",
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153932",
+      "name": "Zerodha BSE SENSEX Index Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Index Funds)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 221,
+      "nav_start": "2025-11-10",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 10,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 0.9997573289532824,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZBSEN%20-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.004699999999999999,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2025-11-30",
+          "2025-12-31",
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154109",
+      "name": "Zerodha Nifty Short Duration G-Sec Index Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Index Funds)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 169,
+      "nav_start": "2026-01-19",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 8,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZNSDG%20-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0022,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-01-31",
+          "2026-02-28",
+          "2026-03-31",
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154306",
+      "name": "Zerodha Nifty MidSmallcap400 50:50 Index Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Index Funds)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 117,
+      "nav_start": "2026-04-13",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 0.9995012261279224,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZMIDS%20-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0086,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154321",
+      "name": "Zerodha Nifty LargeMidcap250 Plus 8-13 Yr G-Sec 70:30 Index Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Other Scheme - Index Funds)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 111,
+      "nav_start": "2026-04-22",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 4,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 0.9994499963436642,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZNH73%20-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0079,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: tracking",
+        "Score component not available: cost",
+        "Score component not available: aum_liquidity",
+        "Score component not available: operational_benchmark_fit"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 1,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-05-31",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154436",
+      "name": "Zerodha Life Cycle Fund 2036",
+      "active": true,
+      "category": "Open Ended Schemes(Life Cycle Funds - Life Cycle Fund with Maturity of 10 Years)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 56,
+      "nav_start": "2026-07-13",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.000046445408841,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZLC36%20-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0102,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 1,
+        "ter_observations": 1,
+        "portfolio_dates": [
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154437",
+      "name": "Zerodha Life Cycle Fund 2041",
+      "active": true,
+      "category": "Open Ended Schemes(Life Cycle Funds - Life Cycle Fund with Maturity of 15 Years)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 56,
+      "nav_start": "2026-07-13",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 0.9994552487123096,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZLC41%20-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.011399999999999999,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 1,
+        "ter_observations": 1,
+        "portfolio_dates": [
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154619",
+      "name": "Zerodha Arbitrage Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Schemes - Arbitrage Fund)",
+      "segment": "Hybrid",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 28,
+      "nav_start": "2026-08-20",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 1,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 0.999969868238857,
+      "portfolio_source": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/ZARBI%20-%20Monthly%20Portfolio%20August%202026.xlsx",
+      "ter_date": "2026-10-01",
+      "ter": 0.0231,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: allocation_stability",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 1,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154697",
+      "name": "Zerodha Life Cycle Fund 2031",
+      "active": true,
+      "category": "Open Ended Schemes(Life Cycle Funds - Life Cycle Fund with Maturity of 5 Years)",
+      "segment": "Others",
+      "plan": "Direct Plan",
+      "option": "Growth",
+      "nav_count": 8,
+      "nav_start": "2026-09-18",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0298,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 1,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    }
+  ],
+  "limitations": [
+    "Category references remain provisional; official scheme benchmark verification is not inferred from data presence.",
+    "Debt credit quality, duration and liquidity; passive AUM/liquidity; hybrid allocation stability still have unimplemented score components.",
+    "Short inception histories and small peer groups cannot be fixed by fabricating observations.",
+    "IDCW requires distributions for total-return scoring.",
+    "Holdings HHI is per security; consolidated issuer groups still require issuer identity data."
+  ],
+  "before": {
+    "records": 23,
+    "active": 21,
+    "inactive": 2,
+    "segments": {
+      "Others": 20,
+      "Hybrid": 1
+    },
+    "nav_present": 21,
+    "nav_recent": 21,
+    "portfolio_present": 0,
+    "portfolio_valid": 0,
+    "ter_present": 21,
+    "scored": 0,
+    "gap_counts": {
+      "Portfolio not loaded": 21,
+      "Official factsheet metadata not loaded": 21,
+      "Official scheme benchmark return series not verified": 21,
+      "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns": 7
+    }
+  },
+  "operations": {
+    "metadata_corrected": 0,
+    "nav_deferred": [],
+    "portfolios": {
+      "scope": "all",
+      "months": 12,
+      "sources_checked": 1,
+      "sources_discovered": 1,
+      "documents": 224,
+      "funds_loaded": 0,
+      "unmatched": 92,
+      "errors": 1,
+      "market_caps": 5427
+    },
+    "ter": {
+      "month": "10-2026",
+      "requested_months": [
+        "10-2026",
+        "09-2026"
+      ],
+      "eligible": 21,
+      "loaded": 21,
+      "missing": 0
+    },
+    "factsheets": {
+      "status": "adapter_required"
+    },
+    "scores": {
+      "version": "fund-universe-1.0-category-reference",
+      "as_of": "2026-10-02",
+      "candidates": 17,
+      "scored": 0
+    },
+    "archive_repair": {
+      "documents": 224,
+      "funds": 20,
+      "errors": [],
+      "unmatched": [
+        "ZEN50",
+        "ZERODHA NIFTY 1D RATE LIQUID ETF",
+        "ZERODHA NIFTY LARGEMIDCAP250 PLUS G-SEC 70:30 INDEX FUND",
+        "ZERODHA OVERNIGHT FUND"
+      ]
+    }
+  },
+  "sync_errors": [],
+  "last_sync_audit_at": "2026-10-03T04:02:58.325183Z"
+}

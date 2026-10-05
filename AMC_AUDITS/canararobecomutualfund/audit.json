@@ -1,0 +1,3668 @@
+{
+  "amc": "Canara Robeco Mutual Fund",
+  "as_of": "2026-10-03T04:07:33.285903Z",
+  "summary": {
+    "records": 71,
+    "active": 50,
+    "inactive": 21,
+    "segments": {
+      "Debt": 16,
+      "Hybrid": 8,
+      "Equity": 26
+    },
+    "nav_present": 50,
+    "nav_recent": 50,
+    "portfolio_present": 26,
+    "portfolio_valid": 26,
+    "factsheet_present": 26,
+    "ter_present": 50,
+    "scored": 26,
+    "gap_counts": {
+      "Portfolio not loaded": 24,
+      "Official factsheet metadata not loaded": 24,
+      "Official scheme benchmark return series not verified": 50
+    }
+  },
+  "funds": [
+    {
+      "code": "100597",
+      "name": "Canara Robeco Gilt Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Gilt Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0123,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "100601",
+      "name": "Canara Robeco Conservative Hybrid Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Schemes - Conservative Hybrid Fund)",
+      "segment": "Hybrid",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0189,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": 24.19,
+      "score_coverage": 0.7,
+      "score_reasons": [
+        "Score component not available: allocation_stability",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "101588",
+      "name": "Canara Robeco Medium To Long Term Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Medium to Long Term Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0184,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "101922",
+      "name": "Canara Robeco Flexi Cap Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Flexi Cap Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/FLEXICAP.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0183,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 41.75,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "BSE 500 TRI",
+        "fund_managers": [
+          "1) Mr. Shridatta Bhandwaldar 2) Mr. Pranav Gokhale"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.0146,
+          "Direct": 0.0048
+        },
+        "aum_inr": 136788200000.0,
+        "average_aum_inr": 137024400000.0,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.149,
+          "portfolio_beta": 0.93,
+          "sharpe": 0.51
+        },
+        "reported_portfolio_turnover": 0.24,
+        "scheme_name": "CANARA ROBECO FLEXI CAP FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/FLEXICAP.html",
+        "raw_id": 5379
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 500 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "102913",
+      "name": "Canara Robeco Ultra Short to Short Term Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Ultra Short to Short Term Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.005,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "102920",
+      "name": "Canara Robeco Large and Mid Cap Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Large & Mid Cap Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/LARGE%20AND%20MID%20CAP.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0177,
+      "reference": "NIFTY LARGEMIDCAP 250 TRI",
+      "reference_verified": false,
+      "score": 34.65,
+      "score_coverage": 0.9,
+      "score_reasons": [
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "NIFTY Large Midcap 250 TRI",
+        "fund_managers": [
+          "1) Mr. Amit Nadekar 2) Mr. Shridatta Bhandwaldar"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.0137,
+          "Direct": 0.0052
+        },
+        "aum_inr": 263308500000.0,
+        "average_aum_inr": 263286699999.99997,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1632,
+          "portfolio_beta": 0.96,
+          "sharpe": 0.53,
+          "information_ratio": -0.24
+        },
+        "reported_portfolio_turnover": 0.4,
+        "scheme_name": "CANARA ROBECO LARGE AND MID CAP FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/LARGE%20AND%20MID%20CAP.html",
+        "raw_id": 5381
+      },
+      "source_checks": {
+        "official_benchmark": "NIFTY Large Midcap 250 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "103390",
+      "name": "Canara Robeco Infrastructure Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 1,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/INFRASTRUCTURE.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0239,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 69.82,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "BSE India Infrastructure TRI",
+        "fund_managers": [
+          "1) Mr. Vishal Mishra 2) Mr. Shridatta Bhandwaldar"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.019299999999999998,
+          "Direct": 0.0084
+        },
+        "aum_inr": 9872100000.0,
+        "average_aum_inr": 9968300000.0,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.19870000000000002,
+          "portfolio_beta": 0.7,
+          "sharpe": 0.75,
+          "information_ratio": -0.57
+        },
+        "reported_portfolio_turnover": 0.19,
+        "scheme_name": "CANARA ROBECO INFRASTRUCTURE FUND@@",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/INFRASTRUCTURE.html",
+        "raw_id": 5383
+      },
+      "source_checks": {
+        "official_benchmark": "BSE India Infrastructure TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "106166",
+      "name": "Canara Robeco Aggressive Hybrid Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Schemes - Aggressive Hybrid Fund)",
+      "segment": "Hybrid",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.018000000000000002,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": 38.53,
+      "score_coverage": 0.7,
+      "score_reasons": [
+        "Score component not available: allocation_stability",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "109349",
+      "name": "Canara Robeco Liquid Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "DAILY IDCW (Reinvestment)",
+      "nav_count": 1391,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-09-28",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "109350",
+      "name": "Canara Robeco Liquid Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "WEEKLY IDCW (Payout/Reinvestment)",
+      "nav_count": 1391,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-09-28",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "109351",
+      "name": "Canara Robeco Liquid Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "MONTHLY IDCW (Payout/Reinvestment)",
+      "nav_count": 1391,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-09-28",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "109353",
+      "name": "Canara Robeco Liquid Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1391,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-09-28",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-09-21",
+      "ter": 0.0017000000000000001,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 1,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "109371",
+      "name": "Canara Robeco Ultra Short Term Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Ultra Short Term Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0092,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "111722",
+      "name": "Canara Robeco ELSS - Tax Saver Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - ELSS- Tax Saver Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 1,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/ELSS-TAX%20SAVER.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.018500000000000003,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 48.18,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "BSE 500 TRI",
+        "fund_managers": [
+          "1) Mr. Vishal Mishra 2) Mr. Shridatta Bhandwaldar"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.0152,
+          "Direct": 0.0054
+        },
+        "aum_inr": 87248000000.0,
+        "average_aum_inr": 87892700000.0,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.14800000000000002,
+          "portfolio_beta": 0.93,
+          "sharpe": 0.49,
+          "information_ratio": -0.05
+        },
+        "reported_portfolio_turnover": 0.13,
+        "scheme_name": "CANARA ROBECO ELSS - TAX SAVER FUND~",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/ELSS-TAX%20SAVER.html",
+        "raw_id": 5385
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 500 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "111962",
+      "name": "Canara Robeco Dynamic Term Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Dynamic Term Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0171,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "112152",
+      "name": "Canara Robeco Consumption Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/CONSUMPTION.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0218,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 43.26,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "Nifty India Consumption Index (TRI)",
+        "fund_managers": [
+          "1) Ms. Ennette Fernandes 2) Mr. Shridatta Bhandwaldar"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.0176,
+          "Direct": 0.0069
+        },
+        "aum_inr": 19865500000.0,
+        "average_aum_inr": 20146900000.0,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1616,
+          "portfolio_beta": 0.89,
+          "sharpe": 0.41,
+          "information_ratio": -0.4
+        },
+        "reported_portfolio_turnover": 0.21,
+        "scheme_name": "CANARA ROBECO CONSUMPTION FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/CONSUMPTION.html",
+        "raw_id": 5384
+      },
+      "source_checks": {
+        "official_benchmark": "Nifty India Consumption Index (TRI)",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "113221",
+      "name": "Canara Robeco Large Cap Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Large Cap Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/LARGE%20CAP.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0176,
+      "reference": "NIFTY 100 TRI",
+      "reference_verified": false,
+      "score": 49.78,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "BSE 100 TRI",
+        "fund_managers": [
+          "1) Mr. Shridatta Bhandwaldar 2) Mr. Vishal Mishra"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.0143,
+          "Direct": 0.0045000000000000005
+        },
+        "aum_inr": 170921600000.0,
+        "average_aum_inr": 172000500000.0,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1411,
+          "portfolio_beta": 0.93,
+          "sharpe": 0.43,
+          "information_ratio": 0.1
+        },
+        "reported_portfolio_turnover": 0.17,
+        "scheme_name": "CANARA ROBECO LARGE CAP FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/LARGE%20CAP.html",
+        "raw_id": 5380
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 100 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "115077",
+      "name": "Canara Robeco Short Term Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Short Term Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.009899999999999999,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118267",
+      "name": "Canara Robeco Infrastructure Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 1,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/INFRASTRUCTURE.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.011699999999999999,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 72.11,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "BSE India Infrastructure TRI",
+        "fund_managers": [
+          "1) Mr. Vishal Mishra 2) Mr. Shridatta Bhandwaldar"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.019299999999999998,
+          "Direct": 0.0084
+        },
+        "aum_inr": 9872100000.0,
+        "average_aum_inr": 9968300000.0,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.19870000000000002,
+          "portfolio_beta": 0.7,
+          "sharpe": 0.75,
+          "information_ratio": -0.57
+        },
+        "reported_portfolio_turnover": 0.19,
+        "scheme_name": "CANARA ROBECO INFRASTRUCTURE FUND@@",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/INFRASTRUCTURE.html",
+        "raw_id": 5383
+      },
+      "source_checks": {
+        "official_benchmark": "BSE India Infrastructure TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118269",
+      "name": "Canara Robeco Large Cap Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Large Cap Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/LARGE%20CAP.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0063,
+      "reference": "NIFTY 100 TRI",
+      "reference_verified": false,
+      "score": 58.4,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "BSE 100 TRI",
+        "fund_managers": [
+          "1) Mr. Shridatta Bhandwaldar 2) Mr. Vishal Mishra"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.0143,
+          "Direct": 0.0045000000000000005
+        },
+        "aum_inr": 170921600000.0,
+        "average_aum_inr": 172000500000.0,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1411,
+          "portfolio_beta": 0.93,
+          "sharpe": 0.43,
+          "information_ratio": 0.1
+        },
+        "reported_portfolio_turnover": 0.17,
+        "scheme_name": "CANARA ROBECO LARGE CAP FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/LARGE%20CAP.html",
+        "raw_id": 5380
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 100 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118272",
+      "name": "Canara Robeco Aggressive Hybrid Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Schemes - Aggressive Hybrid Fund)",
+      "segment": "Hybrid",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0069,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": 40.92,
+      "score_coverage": 0.7,
+      "score_reasons": [
+        "Score component not available: allocation_stability",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118273",
+      "name": "Canara Robeco Consumption Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/CONSUMPTION.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0096,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 49.15,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "Nifty India Consumption Index (TRI)",
+        "fund_managers": [
+          "1) Ms. Ennette Fernandes 2) Mr. Shridatta Bhandwaldar"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.0176,
+          "Direct": 0.0069
+        },
+        "aum_inr": 19865500000.0,
+        "average_aum_inr": 20146900000.0,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1616,
+          "portfolio_beta": 0.89,
+          "sharpe": 0.41,
+          "information_ratio": -0.4
+        },
+        "reported_portfolio_turnover": 0.21,
+        "scheme_name": "CANARA ROBECO CONSUMPTION FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/CONSUMPTION.html",
+        "raw_id": 5384
+      },
+      "source_checks": {
+        "official_benchmark": "Nifty India Consumption Index (TRI)",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118275",
+      "name": "Canara Robeco Flexi Cap Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Flexi Cap Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/FLEXICAP.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0069,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 46.07,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "BSE 500 TRI",
+        "fund_managers": [
+          "1) Mr. Shridatta Bhandwaldar 2) Mr. Pranav Gokhale"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.0146,
+          "Direct": 0.0048
+        },
+        "aum_inr": 136788200000.0,
+        "average_aum_inr": 137024400000.0,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.149,
+          "portfolio_beta": 0.93,
+          "sharpe": 0.51
+        },
+        "reported_portfolio_turnover": 0.24,
+        "scheme_name": "CANARA ROBECO FLEXI CAP FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/FLEXICAP.html",
+        "raw_id": 5379
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 500 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118278",
+      "name": "Canara Robeco Large and Mid Cap Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Large & Mid Cap Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/LARGE%20AND%20MID%20CAP.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0077,
+      "reference": "NIFTY LARGEMIDCAP 250 TRI",
+      "reference_verified": false,
+      "score": 31.65,
+      "score_coverage": 0.9,
+      "score_reasons": [
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "NIFTY Large Midcap 250 TRI",
+        "fund_managers": [
+          "1) Mr. Amit Nadekar 2) Mr. Shridatta Bhandwaldar"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.0137,
+          "Direct": 0.0052
+        },
+        "aum_inr": 263308500000.0,
+        "average_aum_inr": 263286699999.99997,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1632,
+          "portfolio_beta": 0.96,
+          "sharpe": 0.53,
+          "information_ratio": -0.24
+        },
+        "reported_portfolio_turnover": 0.4,
+        "scheme_name": "CANARA ROBECO LARGE AND MID CAP FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/LARGE%20AND%20MID%20CAP.html",
+        "raw_id": 5381
+      },
+      "source_checks": {
+        "official_benchmark": "NIFTY Large Midcap 250 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118282",
+      "name": "Canara Robeco Medium To Long Term Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Medium to Long Term Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0072,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118284",
+      "name": "Canara Robeco Dynamic Term Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Dynamic Term Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0072,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118285",
+      "name": "Canara Robeco ELSS - Tax Saver Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - ELSS- Tax Saver Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 1,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/ELSS-TAX%20SAVER.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.006999999999999999,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 51.54,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "BSE 500 TRI",
+        "fund_managers": [
+          "1) Mr. Vishal Mishra 2) Mr. Shridatta Bhandwaldar"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.0152,
+          "Direct": 0.0054
+        },
+        "aum_inr": 87248000000.0,
+        "average_aum_inr": 87892700000.0,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.14800000000000002,
+          "portfolio_beta": 0.93,
+          "sharpe": 0.49,
+          "information_ratio": -0.05
+        },
+        "reported_portfolio_turnover": 0.13,
+        "scheme_name": "CANARA ROBECO ELSS - TAX SAVER FUND~",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/ELSS-TAX%20SAVER.html",
+        "raw_id": 5385
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 500 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118291",
+      "name": "Canara Robeco Ultra Short to Short Term Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Ultra Short to Short Term Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0021,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118299",
+      "name": "Canara Robeco Gilt Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Gilt Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.004699999999999999,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118304",
+      "name": "Canara Robeco Liquid Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "IDCW (Payout/Reinvestment)",
+      "nav_count": 1391,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-09-28",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118305",
+      "name": "Canara Robeco Liquid Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1391,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-09-28",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-09-21",
+      "ter": 0.0008,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 1,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118306",
+      "name": "Canara Robeco Liquid Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "MONTHLY IDCW (Payout/Reinvestment)",
+      "nav_count": 1391,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-09-28",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118307",
+      "name": "Canara Robeco Liquid Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "DAILY IDCW (Reinvestment)",
+      "nav_count": 1391,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-09-28",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118308",
+      "name": "Canara Robeco Liquid Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "WEEKLY IDCW (Payout/Reinvestment)",
+      "nav_count": 1391,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-09-28",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118309",
+      "name": "Canara Robeco Conservative Hybrid Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Schemes - Conservative Hybrid Fund)",
+      "segment": "Hybrid",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0077,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": 36.18,
+      "score_coverage": 0.7,
+      "score_reasons": [
+        "Score component not available: allocation_stability",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118317",
+      "name": "Canara Robeco Ultra Short Term Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Ultra Short Term Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0031,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "118320",
+      "name": "Canara Robeco Short Term Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Short Term Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0036,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "126685",
+      "name": "Canara Robeco Corporate Bond Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Corporate Bond Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0037,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "126687",
+      "name": "Canara Robeco Corporate Bond Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Corporate Bond Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1225,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.01,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "139235",
+      "name": "Canara Robeco Liquid Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "Unclaimed Redemption and Dividend Plan-Growth Option",
+      "nav_count": 1391,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-09-28",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-09-21",
+      "ter": 0.0008,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 1,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "145195",
+      "name": "CANARA ROBECO FMP SERIES 8 - REGULAR PLAN - GROWTH OPTION",
+      "active": false,
+      "category": "Close Ended Schemes ( Income )",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 26,
+      "nav_start": "2021-09-09",
+      "nav_end": "2021-10-18",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": null,
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Category-reference benchmark unavailable",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "145196",
+      "name": "CANARA ROBECO FMP SERIES 8 - REGULAR PLAN - IDCW (Payout/Reinvestment)",
+      "active": false,
+      "category": "Close Ended Schemes ( Income )",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 26,
+      "nav_start": "2021-09-09",
+      "nav_end": "2021-10-18",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": null,
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Category-reference benchmark unavailable",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "145197",
+      "name": "CANARA ROBECO FMP SERIES 8 - DIRECT PLAN - GROWTH OPTION",
+      "active": false,
+      "category": "Close Ended Schemes ( Income )",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 26,
+      "nav_start": "2021-09-09",
+      "nav_end": "2021-10-18",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": null,
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Category-reference benchmark unavailable",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "146127",
+      "name": "Canara Robeco Small Cap Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Small Cap Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/SMALL-CAP.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0187,
+      "reference": "NIFTY SMALLCAP 250 TRI",
+      "reference_verified": false,
+      "score": 27.27,
+      "score_coverage": 0.9,
+      "score_reasons": [
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "Nifty Smallcap 250 Index TRI",
+        "fund_managers": [
+          "1) Mr. Pranav Gokhale 2) Mr. Shridatta Bhandwaldar"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.014499999999999999,
+          "Direct": 0.0045000000000000005
+        },
+        "aum_inr": 146611400000.0,
+        "average_aum_inr": 145338800000.0,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.17989999999999998,
+          "portfolio_beta": 0.8,
+          "sharpe": 0.5,
+          "information_ratio": -0.72
+        },
+        "reported_portfolio_turnover": 0.33,
+        "scheme_name": "CANARA ROBECO SMALL CAP FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/SMALL-CAP.html",
+        "raw_id": 5382
+      },
+      "source_checks": {
+        "official_benchmark": "Nifty Smallcap 250 Index TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "146130",
+      "name": "Canara Robeco Small Cap Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Small Cap Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/SMALL-CAP.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0070999999999999995,
+      "reference": "NIFTY SMALLCAP 250 TRI",
+      "reference_verified": false,
+      "score": 36.03,
+      "score_coverage": 0.9,
+      "score_reasons": [
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "Nifty Smallcap 250 Index TRI",
+        "fund_managers": [
+          "1) Mr. Pranav Gokhale 2) Mr. Shridatta Bhandwaldar"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.014499999999999999,
+          "Direct": 0.0045000000000000005
+        },
+        "aum_inr": 146611400000.0,
+        "average_aum_inr": 145338800000.0,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.17989999999999998,
+          "portfolio_beta": 0.8,
+          "sharpe": 0.5,
+          "information_ratio": -0.72
+        },
+        "reported_portfolio_turnover": 0.33,
+        "scheme_name": "CANARA ROBECO SMALL CAP FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/SMALL-CAP.html",
+        "raw_id": 5382
+      },
+      "source_checks": {
+        "official_benchmark": "Nifty Smallcap 250 Index TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "146302",
+      "name": "CANARA ROBECO CAPITAL PROTECTION ORIENTED FUND SERIES 10 - DIRECT PLAN - GROWTH OPTION",
+      "active": false,
+      "category": "Close Ended Schemes ( Income )",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 119,
+      "nav_start": "2021-09-09",
+      "nav_end": "2022-03-07",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": null,
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Category-reference benchmark unavailable",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "146303",
+      "name": "CANARA ROBECO CAPITAL PROTECTION ORIENTED FUND SERIES 10 - REGULAR PLAN - GROWTH OPTION",
+      "active": false,
+      "category": "Close Ended Schemes ( Income )",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 119,
+      "nav_start": "2021-09-09",
+      "nav_end": "2022-03-07",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": null,
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Category-reference benchmark unavailable",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "146304",
+      "name": "CANARA ROBECO CAPITAL PROTECTION ORIENTED FUND SERIES 10 - DIRECT PLAN - IDCW (Payout/Reinvestment)",
+      "active": false,
+      "category": "Close Ended Schemes ( Income )",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 119,
+      "nav_start": "2021-09-09",
+      "nav_end": "2022-03-07",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": null,
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Category-reference benchmark unavailable",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "146305",
+      "name": "CANARA ROBECO CAPITAL PROTECTION ORIENTED FUND SERIES 10 - REGULAR PLAN - IDCW (Payout/Reinvestment)",
+      "active": false,
+      "category": "Close Ended Schemes ( Income )",
+      "segment": "Others",
+      "plan": "",
+      "option": "",
+      "nav_count": 119,
+      "nav_start": "2021-09-09",
+      "nav_end": "2022-03-07",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": null,
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Source NAV is stale; verify whether option still publishes NAV",
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Category-reference benchmark unavailable",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "147531",
+      "name": "Canara Robeco Overnight Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1391,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-09-28",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-09-21",
+      "ter": 0.0008,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 1,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "147532",
+      "name": "Canara Robeco Overnight Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "DAILY IDCW (Reinvestment)",
+      "nav_count": 1391,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-09-28",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "147533",
+      "name": "Canara Robeco Overnight Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "DAILY IDCW (Reinvestment)",
+      "nav_count": 1391,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-09-28",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": null,
+      "ter": null,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": null,
+      "score_reasons": [
+        "Current score model does not support this plan/option/category"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "TER not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified",
+        "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 0,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "147534",
+      "name": "Canara Robeco Overnight Fund",
+      "active": false,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "GROWTH OPTION",
+      "nav_count": 1391,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-09-28",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-09-21",
+      "ter": 0.0011,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 1,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "148883",
+      "name": "Canara Robeco Focused Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Focused Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/FOCUSED.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.008100000000000001,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 69.24,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "BSE 500 TRI",
+        "fund_managers": [
+          "1) Mr. Shridatta Bhandwaldar (Fund Manager) 2) Mr. Amit Kadam (Fund Manager)"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.0168,
+          "Direct": 0.0048
+        },
+        "aum_inr": 29196300000.0,
+        "average_aum_inr": 29006600000.0,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1509,
+          "portfolio_beta": 0.93,
+          "sharpe": 0.56,
+          "information_ratio": 0.23
+        },
+        "reported_portfolio_turnover": 0.41,
+        "scheme_name": "CANARA ROBECO FOCUSED FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/FOCUSED.html",
+        "raw_id": 5386
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 500 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "148884",
+      "name": "Canara Robeco Focused Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Focused Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "Growth Option",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/FOCUSED.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0218,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 59.53,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "BSE 500 TRI",
+        "fund_managers": [
+          "1) Mr. Shridatta Bhandwaldar (Fund Manager) 2) Mr. Amit Kadam (Fund Manager)"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.0168,
+          "Direct": 0.0048
+        },
+        "aum_inr": 29196300000.0,
+        "average_aum_inr": 29006600000.0,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1509,
+          "portfolio_beta": 0.93,
+          "sharpe": 0.56,
+          "information_ratio": 0.23
+        },
+        "reported_portfolio_turnover": 0.41,
+        "scheme_name": "CANARA ROBECO FOCUSED FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/FOCUSED.html",
+        "raw_id": 5386
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 500 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "149085",
+      "name": "Canara Robeco Value Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Value Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/VALUE-FUND.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0086,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 54.41,
+      "score_coverage": 0.9,
+      "score_reasons": [
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "BSE 500 TRI",
+        "fund_managers": [
+          "Mr. Vishal Mishra (Fund Manager)"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.018500000000000003,
+          "Direct": 0.0060999999999999995
+        },
+        "aum_inr": 12986500000.0,
+        "average_aum_inr": 12998599999.999998,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1518,
+          "portfolio_beta": 0.94,
+          "sharpe": 0.44,
+          "information_ratio": -0.28
+        },
+        "reported_portfolio_turnover": 0.2,
+        "scheme_name": "CANARA ROBECO VALUE FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/VALUE-FUND.html",
+        "raw_id": 5387
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 500 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "149088",
+      "name": "Canara Robeco Value Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Value Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "Growth Option",
+      "nav_count": 1246,
+      "nav_start": "2021-09-09",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/VALUE-FUND.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.022799999999999997,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 41.06,
+      "score_coverage": 0.9,
+      "score_reasons": [
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "BSE 500 TRI",
+        "fund_managers": [
+          "Mr. Vishal Mishra (Fund Manager)"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.018500000000000003,
+          "Direct": 0.0060999999999999995
+        },
+        "aum_inr": 12986500000.0,
+        "average_aum_inr": 12998599999.999998,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1518,
+          "portfolio_beta": 0.94,
+          "sharpe": 0.44,
+          "information_ratio": -0.28
+        },
+        "reported_portfolio_turnover": 0.2,
+        "scheme_name": "CANARA ROBECO VALUE FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/VALUE-FUND.html",
+        "raw_id": 5387
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 500 TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "150503",
+      "name": "Canara Robeco Banking and PSU Debt Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Banking and PSU Debt Fund)",
+      "segment": "Debt",
+      "plan": "Regular Plan",
+      "option": "Growth Option",
+      "nav_count": 994,
+      "nav_start": "2022-08-24",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.006999999999999999,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "150505",
+      "name": "Canara Robeco Banking and PSU Debt Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Banking and PSU Debt Fund)",
+      "segment": "Debt",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 994,
+      "nav_start": "2022-08-24",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0042,
+      "reference": "NIFTY Composite G-sec Index",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.4,
+      "score_reasons": [
+        "Score component not available: credit_quality_concentration",
+        "Score component not available: duration_alignment",
+        "Score component not available: liquidity_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "150816",
+      "name": "Canara Robeco Mid Cap Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Mid Cap Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "Growth Option",
+      "nav_count": 941,
+      "nav_start": "2022-12-06",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/MID-CAP.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0213,
+      "reference": "NIFTY MIDCAP 150 TRI",
+      "reference_verified": false,
+      "score": 56.14,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "BSE 150 Mid Cap TRI",
+        "fund_managers": [
+          "1) Mr. Pranav Gokhale 2) Mr. Shridatta Bhandwaldar"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.016,
+          "Direct": 0.0052
+        },
+        "aum_inr": 52310300000.0,
+        "average_aum_inr": 51250200000.00001,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1718,
+          "portfolio_beta": 0.93,
+          "sharpe": 0.72,
+          "information_ratio": -0.07
+        },
+        "reported_portfolio_turnover": 0.53,
+        "scheme_name": "CANARA ROBECO MID CAP FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/MID-CAP.html",
+        "raw_id": 5388
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 150 Mid Cap TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "150817",
+      "name": "Canara Robeco Mid Cap Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Mid Cap Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 941,
+      "nav_start": "2022-12-06",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/MID-CAP.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0088,
+      "reference": "NIFTY MIDCAP 150 TRI",
+      "reference_verified": false,
+      "score": 60.77,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "BSE 150 Mid Cap TRI",
+        "fund_managers": [
+          "1) Mr. Pranav Gokhale 2) Mr. Shridatta Bhandwaldar"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.016,
+          "Direct": 0.0052
+        },
+        "aum_inr": 52310300000.0,
+        "average_aum_inr": 51250200000.00001,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1718,
+          "portfolio_beta": 0.93,
+          "sharpe": 0.72,
+          "information_ratio": -0.07
+        },
+        "reported_portfolio_turnover": 0.53,
+        "scheme_name": "CANARA ROBECO MID CAP FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/MID-CAP.html",
+        "raw_id": 5388
+      },
+      "source_checks": {
+        "official_benchmark": "BSE 150 Mid Cap TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "151821",
+      "name": "Canara Robeco Multi Cap Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Multi Cap Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "Growth Option",
+      "nav_count": 778,
+      "nav_start": "2023-08-02",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/MULTI-CAP.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.02,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 52.13,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "NIFTY 500 Multicap 50:25:25 Index TRI",
+        "fund_managers": [
+          "1) Mr. Shridatta Bhandwaldar 2) Mr. Vishal Mishra"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.015700000000000002,
+          "Direct": 0.0043
+        },
+        "aum_inr": 59511400000.0,
+        "average_aum_inr": 58845900000.0,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1553,
+          "portfolio_beta": 0.9,
+          "sharpe": 0.63,
+          "information_ratio": 0.02
+        },
+        "reported_portfolio_turnover": 0.3,
+        "scheme_name": "CANARA ROBECO MULTI CAP FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/MULTI-CAP.html",
+        "raw_id": 5389
+      },
+      "source_checks": {
+        "official_benchmark": "NIFTY 500 Multicap 50:25:25 Index TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "151824",
+      "name": "Canara Robeco Multi Cap Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Multi Cap Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 778,
+      "nav_start": "2023-08-02",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/MULTI-CAP.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0067,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": 58.8,
+      "score_coverage": 1.0,
+      "score_reasons": [],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "NIFTY 500 Multicap 50:25:25 Index TRI",
+        "fund_managers": [
+          "1) Mr. Shridatta Bhandwaldar 2) Mr. Vishal Mishra"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.015700000000000002,
+          "Direct": 0.0043
+        },
+        "aum_inr": 59511400000.0,
+        "average_aum_inr": 58845900000.0,
+        "amc_reported_metrics": {
+          "standard_deviation": 0.1553,
+          "portfolio_beta": 0.9,
+          "sharpe": 0.63,
+          "information_ratio": 0.02
+        },
+        "reported_portfolio_turnover": 0.3,
+        "scheme_name": "CANARA ROBECO MULTI CAP FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/MULTI-CAP.html",
+        "raw_id": 5389
+      },
+      "source_checks": {
+        "official_benchmark": "NIFTY 500 Multicap 50:25:25 Index TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "152447",
+      "name": "Canara Robeco Manufacturing Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "Growth Option",
+      "nav_count": 627,
+      "nav_start": "2024-03-15",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/MANUFACTURING-FUND.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0225,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: benchmark_adjusted",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "Nifty India Manufacturing TRI",
+        "fund_managers": [
+          "1) Mr. Pranav Gokhale 2) Mr. Shridatta Bhandwaldar"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.0178,
+          "Direct": 0.0067
+        },
+        "aum_inr": 17568400000.0,
+        "average_aum_inr": 17401800000.0,
+        "reported_portfolio_turnover": 0.37,
+        "scheme_name": "CANARA ROBECO MANUFACTURING FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/MANUFACTURING-FUND.html",
+        "raw_id": 5390
+      },
+      "source_checks": {
+        "official_benchmark": "Nifty India Manufacturing TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "152450",
+      "name": "Canara Robeco Manufacturing Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 627,
+      "nav_start": "2024-03-15",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/MANUFACTURING-FUND.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.009899999999999999,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: benchmark_adjusted",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "Nifty India Manufacturing TRI",
+        "fund_managers": [
+          "1) Mr. Pranav Gokhale 2) Mr. Shridatta Bhandwaldar"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.0178,
+          "Direct": 0.0067
+        },
+        "aum_inr": 17568400000.0,
+        "average_aum_inr": 17401800000.0,
+        "reported_portfolio_turnover": 0.37,
+        "scheme_name": "CANARA ROBECO MANUFACTURING FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/MANUFACTURING-FUND.html",
+        "raw_id": 5390
+      },
+      "source_checks": {
+        "official_benchmark": "Nifty India Manufacturing TRI",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "152688",
+      "name": "Canara Robeco Balanced Advantage Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation)",
+      "segment": "Hybrid",
+      "plan": "Direct Plan",
+      "option": "Growth Option",
+      "nav_count": 532,
+      "nav_start": "2024-08-06",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0103,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: allocation_stability",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "152690",
+      "name": "Canara Robeco Balanced Advantage Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation)",
+      "segment": "Hybrid",
+      "plan": "Regular Plan",
+      "option": "Growth Option",
+      "nav_count": 532,
+      "nav_start": "2024-08-06",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.023799999999999998,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: allocation_stability",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153465",
+      "name": "Canara Robeco Multi Asset Allocation Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Schemes - Multi Asset Allocation Fund)",
+      "segment": "Hybrid",
+      "plan": "Direct Plan",
+      "option": "Growth",
+      "nav_count": 329,
+      "nav_start": "2025-06-03",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.009300000000000001,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Fewer than 10 comparable peers",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: allocation_stability",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "153466",
+      "name": "Canara Robeco Multi Asset Allocation Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Hybrid Schemes - Multi Asset Allocation Fund)",
+      "segment": "Hybrid",
+      "plan": "Regular Plan",
+      "option": "Growth",
+      "nav_count": 329,
+      "nav_start": "2025-06-03",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 0,
+      "portfolio_date": null,
+      "portfolio_total": null,
+      "portfolio_source": null,
+      "ter_date": "2026-10-01",
+      "ter": 0.0235,
+      "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Fewer than 10 comparable peers",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: allocation_stability",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Portfolio not loaded",
+        "Official factsheet metadata not loaded",
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": null,
+      "source_checks": {
+        "official_benchmark": null,
+        "aum_present": false,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154248",
+      "name": "Canara Robeco Banking and Financial Services Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Sectoral Fund)",
+      "segment": "Equity",
+      "plan": "Regular Plan",
+      "option": "Growth",
+      "nav_count": 130,
+      "nav_start": "2026-03-23",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/BANKING-FINANCIAL-SERVICES.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0265,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: benchmark_adjusted",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "Nifty Financial Services Index (TRI)",
+        "fund_managers": [
+          "1) Mr. Amit Kadam 2) Mr. Shridatta Bhandalwar"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.020499999999999997,
+          "Direct": 0.0069
+        },
+        "aum_inr": 6568400000.0,
+        "average_aum_inr": 6455599999.999999,
+        "reported_portfolio_turnover": 0.07,
+        "scheme_name": "CANARA ROBECO BANKING AND FINANCIAL SERVICES FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/BANKING-FINANCIAL-SERVICES.html",
+        "raw_id": 5391
+      },
+      "source_checks": {
+        "official_benchmark": "Nifty Financial Services Index (TRI)",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    },
+    {
+      "code": "154250",
+      "name": "Canara Robeco Banking and Financial Services Fund",
+      "active": true,
+      "category": "Open Ended Schemes(Equity Schemes - Sectoral Fund)",
+      "segment": "Equity",
+      "plan": "Direct Plan",
+      "option": "Growth",
+      "nav_count": 130,
+      "nav_start": "2026-03-23",
+      "nav_end": "2026-10-01",
+      "portfolio_months": 5,
+      "portfolio_date": "2026-08-31",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/BANKING-FINANCIAL-SERVICES.html",
+      "ter_date": "2026-10-01",
+      "ter": 0.0105,
+      "reference": "NIFTY 500 TRI",
+      "reference_verified": false,
+      "score": null,
+      "score_coverage": 0.0,
+      "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: consistency",
+        "Score component not available: downside_risk",
+        "Score component not available: benchmark_adjusted",
+        "Score component not available: cost",
+        "Score component not available: portfolio_stewardship"
+      ],
+      "gaps": [
+        "Official scheme benchmark return series not verified"
+      ],
+      "factsheet": {
+        "as_of": "2026-08-31",
+        "official_benchmark": "Nifty Financial Services Index (TRI)",
+        "fund_managers": [
+          "1) Mr. Amit Kadam 2) Mr. Shridatta Bhandalwar"
+        ],
+        "ber_by_plan": {
+          "Regular": 0.020499999999999997,
+          "Direct": 0.0069
+        },
+        "aum_inr": 6568400000.0,
+        "average_aum_inr": 6455599999.999999,
+        "reported_portfolio_turnover": 0.07,
+        "scheme_name": "CANARA ROBECO BANKING AND FINANCIAL SERVICES FUND",
+        "source_url": "https://digitalassets.canararobeco.com/digital-factsheet/2026/august/Scheme/BANKING-FINANCIAL-SERVICES.html",
+        "raw_id": 5391
+      },
+      "source_checks": {
+        "official_benchmark": "Nifty Financial Services Index (TRI)",
+        "aum_present": true,
+        "duration_present": false,
+        "holdings_with_rating": 0,
+        "ter_observations": 2,
+        "portfolio_dates": [
+          "2026-04-30",
+          "2026-05-29",
+          "2026-06-30",
+          "2026-07-31",
+          "2026-08-31"
+        ],
+        "invalid_portfolio_dates": []
+      }
+    }
+  ],
+  "limitations": [
+    "Category references remain provisional; official scheme benchmark verification is not inferred from data presence.",
+    "Debt credit quality, duration and liquidity; passive AUM/liquidity; hybrid allocation stability still have unimplemented score components.",
+    "Short inception histories and small peer groups cannot be fixed by fabricating observations.",
+    "IDCW requires distributions for total-return scoring.",
+    "Holdings HHI is per security; consolidated issuer groups still require issuer identity data."
+  ],
+  "before": {
+    "records": 71,
+    "active": 50,
+    "inactive": 21,
+    "segments": {
+      "Debt": 16,
+      "Hybrid": 8,
+      "Equity": 26
+    },
+    "nav_present": 50,
+    "nav_recent": 50,
+    "portfolio_present": 0,
+    "portfolio_valid": 0,
+    "ter_present": 50,
+    "scored": 26,
+    "gap_counts": {
+      "Portfolio not loaded": 50,
+      "Official factsheet metadata not loaded": 50,
+      "Official scheme benchmark return series not verified": 50
+    }
+  },
+  "operations": {
+    "metadata_corrected": 0,
+    "nav_deferred": [],
+    "portfolios": {
+      "scope": "all",
+      "months": 12,
+      "sources_checked": 1,
+      "sources_discovered": 1,
+      "documents": 57,
+      "funds_loaded": 26,
+      "unmatched": 0,
+      "errors": 0,
+      "market_caps": 5427
+    },
+    "ter": {
+      "month": "10-2026",
+      "requested_months": [
+        "10-2026",
+        "09-2026"
+      ],
+      "eligible": 50,
+      "loaded": 50,
+      "missing": 0
+    },
+    "factsheets": {
+      "status": "loaded_with_equity_portfolios"
+    },
+    "scores": {
+      "version": "fund-universe-1.0-category-reference",
+      "as_of": "2026-10-02",
+      "candidates": 50,
+      "scored": 26
+    }
+  },
+  "sync_errors": [],
+  "last_sync_audit_at": "2026-10-03T03:28:39.134521Z"
+}

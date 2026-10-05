@@ -3,3 +3,6 @@ __pycache__/
 .env
 *.db
 
+# Local downloads, backups, and verification artifacts are not application source.
+tmp/
+.DS_Store
