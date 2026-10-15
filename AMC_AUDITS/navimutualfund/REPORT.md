@@ -1,15 +1,16 @@
 # Navi Mutual Fund — data audit
 
-Checked 2026-10-03T19:40:18.933270Z. Counts include plan and option variants.
+Checked 2026-10-14T17:42:58.993886Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 38 | 38 |
-| nav present | 38 | 38 |
-| nav recent | 34 | 34 |
+| active | 48 | 48 |
+| nav present | 48 | 48 |
+| nav recent | 44 | 44 |
 | portfolio present | 0 | 0 |
 | portfolio valid | 0 | 0 |
-| ter present | 28 | 28 |
+| factsheet present | 0 | 0 |
+| ter present | 37 | 37 |
 | scored | 16 | 16 |
 
 ## Sync results
@@ -21,22 +22,22 @@ Checked 2026-10-03T19:40:18.933270Z. Counts include plan and option variants.
   "nav_rechecks": [
     {
       "code": "135652",
-      "observations": 1120,
+      "observations": 1113,
       "source_end": "2026-04-10"
     },
     {
       "code": "135653",
-      "observations": 1120,
+      "observations": 1113,
       "source_end": "2026-04-10"
     },
     {
       "code": "135654",
-      "observations": 1120,
+      "observations": 1113,
       "source_end": "2026-04-10"
     },
     {
       "code": "135655",
-      "observations": 1120,
+      "observations": 1113,
       "source_end": "2026-04-10"
     }
   ],
@@ -57,8 +58,8 @@ Checked 2026-10-03T19:40:18.933270Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 28,
-    "loaded": 28,
+    "eligible": 37,
+    "loaded": 37,
     "missing": 0
   },
   "factsheets": {
@@ -66,8 +67,8 @@ Checked 2026-10-03T19:40:18.933270Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 28,
+    "as_of": "2026-10-13",
+    "candidates": 29,
     "scored": 16
   }
 }
@@ -86,12 +87,22 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 
 | Code | Fund | Data gaps | Score reasons |
 |---|---|---|---|
+| 112636 | Navi Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 112645 | Navi Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 112646 | Navi Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 112647 | Navi Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119161 | Navi Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119162 | Navi Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119163 | Navi Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119164 | Navi Liquid Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 135652 | Navi ELSS Tax Saver Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 135653 | Navi ELSS Tax Saver Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 135654 | Navi ELSS Tax Saver Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 135655 | Navi ELSS Tax Saver Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 135677 | Navi Large & Midcap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 135678 | Navi Large & Midcap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
+| 139386 | Navi Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 140437 | Navi Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 143162 | Navi Aggressive Hybrid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 143163 | Navi Aggressive Hybrid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 143787 | Navi Flexi Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |

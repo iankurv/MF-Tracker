@@ -1,15 +1,16 @@
 # UTI Mutual Fund — data audit
 
-Checked 2026-10-03T20:38:19.896916Z. Counts include plan and option variants.
+Checked 2026-10-14T18:38:24.658184Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 1134 | 1134 |
-| nav present | 1074 | 1074 |
-| nav recent | 160 | 160 |
-| portfolio present | 159 | 159 |
-| portfolio valid | 149 | 149 |
-| ter present | 146 | 146 |
+| active | 1162 | 1162 |
+| nav present | 1102 | 1102 |
+| nav recent | 188 | 188 |
+| portfolio present | 194 | 194 |
+| portfolio valid | 184 | 184 |
+| factsheet present | 0 | 0 |
+| ter present | 174 | 174 |
 | scored | 64 | 64 |
 
 ## Sync results
@@ -18,51 +19,6 @@ Checked 2026-10-03T20:38:19.896916Z. Counts include plan and option variants.
 {
   "metadata_corrected": 0,
   "nav_deferred": [
-    "106706",
-    "106707",
-    "106709",
-    "107070",
-    "107071",
-    "107088",
-    "107089",
-    "107193",
-    "107195",
-    "107226",
-    "107228",
-    "109464",
-    "109465",
-    "109466",
-    "109617",
-    "109618",
-    "110021",
-    "110024",
-    "110468",
-    "110469",
-    "120876",
-    "120877",
-    "120902",
-    "120903",
-    "120970",
-    "120975",
-    "121033",
-    "121034",
-    "121181",
-    "121182",
-    "121412",
-    "121413",
-    "121721",
-    "121722",
-    "122152",
-    "122165",
-    "122641",
-    "122642",
-    "124595",
-    "124596",
-    "125077",
-    "125078",
-    "125952",
-    "125953",
-    "126030",
     "126031",
     "131018",
     "131019",
@@ -986,33 +942,78 @@ Checked 2026-10-03T20:38:19.896916Z. Counts include plan and option variants.
     "106060",
     "106145",
     "106146",
-    "106337"
+    "106337",
+    "106338",
+    "106365",
+    "106366",
+    "106367",
+    "106549",
+    "106706",
+    "106707",
+    "106709",
+    "107070",
+    "107071",
+    "107088",
+    "107089",
+    "107193",
+    "107195",
+    "107226",
+    "107228",
+    "109464",
+    "109465",
+    "109466",
+    "109617",
+    "109618",
+    "110021",
+    "110024",
+    "110468",
+    "110469",
+    "120876",
+    "120877",
+    "120902",
+    "120903",
+    "120970",
+    "120975",
+    "121033",
+    "121034",
+    "121181",
+    "121182",
+    "121412",
+    "121413",
+    "121721",
+    "121722",
+    "122152",
+    "122165",
+    "122641",
+    "122642",
+    "124595",
+    "124596"
   ],
   "nav_rechecks": [
     {
-      "code": "106338",
-      "observations": 152,
+      "code": "125077",
+      "observations": 842,
+      "source_end": "2025-03-25"
+    },
+    {
+      "code": "125078",
+      "observations": 842,
+      "source_end": "2025-03-25"
+    },
+    {
+      "code": "125952",
+      "observations": 145,
       "source_end": "2022-05-11"
     },
     {
-      "code": "106365",
-      "observations": 152,
+      "code": "125953",
+      "observations": 145,
       "source_end": "2022-05-11"
     },
     {
-      "code": "106366",
-      "observations": 152,
+      "code": "126030",
+      "observations": 145,
       "source_end": "2022-05-11"
-    }
-  ],
-  "nav_unavailable": [
-    {
-      "code": "106367",
-      "reason": "No historical NAVs in requested date range"
-    },
-    {
-      "code": "106549",
-      "reason": "No historical NAVs in requested date range"
     }
   ],
   "portfolios": {
@@ -1021,8 +1022,8 @@ Checked 2026-10-03T20:38:19.896916Z. Counts include plan and option variants.
     "sources_checked": 1,
     "sources_discovered": 1,
     "documents": 2,
-    "funds_loaded": 157,
-    "unmatched": 15,
+    "funds_loaded": 192,
+    "unmatched": 2,
     "errors": 0,
     "market_caps": 5427
   },
@@ -1032,8 +1033,8 @@ Checked 2026-10-03T20:38:19.896916Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 160,
-    "loaded": 146,
+    "eligible": 188,
+    "loaded": 174,
     "missing": 14
   },
   "factsheets": {
@@ -1041,8 +1042,8 @@ Checked 2026-10-03T20:38:19.896916Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 138,
+    "as_of": "2026-10-14",
+    "candidates": 144,
     "scored": 64
   }
 }
@@ -1061,20 +1062,29 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 
 | Code | Fund | Data gaps | Score reasons |
 |---|---|---|---|
-| 100646 | UTI - Unit Linked Insurance Plan | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31 | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
+| 100646 | UTI - Unit Linked Insurance Plan | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31, 2026-09-30 | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 100651 | UTI - Large Cap Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 100664 | UTI Large & Mid Cap Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 100669 | UTI - Flexi Cap Fund. | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
-| 100678 | UTI Children's Hybrid Fund | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31 | Current score model does not support this plan/option/category |
-| 100682 | UTI Retirement Fund | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31 | Current score model does not support this plan/option/category |
+| 100678 | UTI Children's Hybrid Fund | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31, 2026-09-30 | Current score model does not support this plan/option/category |
+| 100682 | UTI Retirement Fund | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31, 2026-09-30 | Current score model does not support this plan/option/category |
 | 100684 | UTI Aggressive Hybrid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability |
 | 100723 | UTI - Money Market Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-12-31 | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 100740 | UTI - MNC Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 100741 | UTI Medium to Long Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 100807 | UTI - Healthcare Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
+| 100813 | UTI - Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 100814 | UTI - Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 100821 | UTI ELSS Tax Saver Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 100822 | UTI Nifty 50 Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
 | 101834 | UTI - Master Equity Plan Unit Scheme | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 102007 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
+| 102008 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
+| 102009 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 102010 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
+| 102011 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
+| 102012 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 102013 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
 | 102267 | UTI Children's Equity Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 102394 | UTI - Mid Cap Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 102395 | UTI - Infrastructure Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
@@ -1088,7 +1098,7 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 102544 | UTI Ultra Short to Short Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 103026 | UTI - Dividend Yield Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 10 comparable peers; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 103098 | UTI Value Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
-| 104075 | UTI - Arbitrage Fund | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31 | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
+| 104075 | UTI - Arbitrage Fund | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31, 2026-09-30 | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 105463 | UTI - Gold Exchange Traded Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 106057 | UTI Quarterly Interval Fund - I | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 106060 | UTI Quarterly Interval Fund - I | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -1131,6 +1141,8 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 113077 | UTI Dynamic Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 117981 | UTI - Credit Risk Fund. | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 120299 | UTI - Money Market Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-12-31 | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 120304 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 120558 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
 | 120656 | UTI - Large Cap Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 120662 | UTI - Flexi Cap Fund. | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 120665 | UTI Large & Mid Cap Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
@@ -1152,14 +1164,18 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 120760 | UTI Multi Asset Allocation Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 10 comparable peers; Score component not available: consistency; Score component not available: downside_risk; Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 120762 | UTI Dynamic Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 120764 | UTI - Credit Risk Fund. | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
-| 120766 | UTI Retirement Fund | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31 | Current score model does not support this plan/option/category |
-| 120771 | UTI Children's Hybrid Fund | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31 | Current score model does not support this plan/option/category |
+| 120766 | UTI Retirement Fund | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31, 2026-09-30 | Current score model does not support this plan/option/category |
+| 120771 | UTI Children's Hybrid Fund | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31, 2026-09-30 | Current score model does not support this plan/option/category |
+| 120777 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
 | 120779 | UTI Conservative Hybrid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 120780 | UTI - India Consumer Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 120782 | UTI - Healthcare Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
-| 120784 | UTI - Unit Linked Insurance Plan | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31 | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
+| 120784 | UTI - Unit Linked Insurance Plan | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31, 2026-09-30 | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
+| 120785 | UTI - Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 120786 | UTI - Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 120792 | UTI - Gilt Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
-| 120795 | UTI - Arbitrage Fund | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31 | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
+| 120794 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
+| 120795 | UTI - Arbitrage Fund | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31, 2026-09-30 | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 120876 | UTI - FIIF Sr-2 Quarterly Interval Plan VII | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 120877 | UTI - FIIF Sr-2 Quarterly Interval Plan VII | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 120902 | UTI - FIIF Monthly Interval Plan II | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -1179,6 +1195,8 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 122641 | UTI - FIIF Half Yearly Plan I | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 122642 | UTI - FIIF Half Yearly Plan I | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 123646 | UTI Annual Interval Fund - I | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 124265 | UTI - Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 124266 | UTI - Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 124595 | UTI - FIIF Annual Interval Plan II | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 124596 | UTI - FIIF Annual Interval Plan II | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 125077 | UTI Annual Interval Fund - II | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -1193,6 +1211,8 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 131019 | UTI - Focussed Equity Fund - Series I ( 2195 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 131020 | UTI - Focussed Equity Fund - Series I ( 2195 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 131021 | UTI - Focussed Equity Fund - Series I ( 2195 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 133973 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
+| 134427 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
 | 134499 | UTI Medium Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 134503 | UTI Medium Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 135301 | UTI - Dual Advantage Fixed Term Fund Series II - I (1998 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -1209,6 +1229,7 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 135511 | UTI - Dual Advantage Fixed Term Fund Series II-III (1998 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 135512 | UTI - Dual Advantage Fixed Term Fund Series II-III (1998 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 135513 | UTI - Dual Advantage Fixed Term Fund Series II-III (1998 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 135721 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
 | 135860 | UTI - Dual Advantage Fixed Term Fund Series II-IV (1997 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 135861 | UTI - Dual Advantage Fixed Term Fund Series II-IV (1997 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 135862 | UTI - Dual Advantage Fixed Term Fund Series II-IV (1997 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -1233,6 +1254,7 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 139400 | UTI - FTIF Series XXIV - XIV (1831 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 139401 | UTI - FTIF Series XXIV - XIV (1831 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 139402 | UTI - FTIF Series XXIV - XIV (1831 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 139838 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
 | 139859 | UTI - Capital Protection Oriented Scheme - Series VIII-II (1831 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 139860 | UTI - Capital Protection Oriented Scheme - Series VIII-II (1831 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 139861 | UTI - Capital Protection Oriented Scheme - Series VIII-II (1831 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -1241,6 +1263,7 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 139986 | UTI - Capital Protection Oriented Scheme - Series VIII-III (1281 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 139987 | UTI - Capital Protection Oriented Scheme - Series VIII-III (1281 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 139988 | UTI - Capital Protection Oriented Scheme - Series VIII-III (1281 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 140024 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
 | 140043 | UTI - Long Term Advantage Fund Series IV | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 140044 | UTI - Long Term Advantage Fund Series IV | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 140045 | UTI - Long Term Advantage Fund Series IV | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -1294,10 +1317,12 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 140473 | UTI - FTIF Series XXVI-Plan-I (1182 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 140474 | UTI - FTIF Series XXVI-Plan-I (1182 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 140475 | UTI - FTIF Series XXVI-Plan-I (1182 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 140504 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
 | 140505 | UTI - Dual Advantage Fixed Term Fund Series IV-II (1278 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 140506 | UTI - Dual Advantage Fixed Term Fund Series IV-II (1278 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 140507 | UTI - Dual Advantage Fixed Term Fund Series IV-II (1278 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 140508 | UTI - Dual Advantage Fixed Term Fund Series IV-II (1278 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 140517 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
 | 140518 | UTI - FTIF Series XXVI-Plan-II (1176 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 140519 | UTI - FTIF Series XXVI-Plan-II (1176 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 140520 | UTI - FTIF Series XXVI-Plan-II (1176 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -1332,6 +1357,7 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 140859 | UTI - FTIF Series XXVI-Plan-V (1160 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 140860 | UTI - FTIF Series XXVI-Plan-V (1160 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 140861 | UTI - FTIF Series XXVI-Plan-V (1160 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 140913 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
 | 140964 | UTI - FTIF Series XXVI-Plan-VI (1146 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 140966 | UTI - FTIF Series XXVI-Plan-VI (1146 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 140967 | UTI - FTIF Series XXVI-Plan-VI (1146 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -1492,6 +1518,7 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 141755 | UTI - FTIF - Series XXVII - Plan VI (1113 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 141756 | UTI - FTIF - Series XXVII - Plan VI (1113 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 141757 | UTI - FTIF - Series XXVII - Plan VI (1113 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 141768 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
 | 141769 | UTI - FTIF - Series XXVII - Plan VII (1104 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 141770 | UTI - FTIF - Series XXVII - Plan VII (1104 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 141771 | UTI - FTIF - Series XXVII - Plan VII (1104 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -1735,8 +1762,9 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 144231 | UTI - Fixed Term Income fund - Series XXIX - XV (1124 DAYS) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 144339 | UTI - Corporate Bond Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 144345 | UTI - Corporate Bond Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
-| 144484 | UTI - Equity Savings Fund | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31 | Fewer than 10 comparable peers; Score component not available: consistency; Score component not available: downside_risk; Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
-| 144490 | UTI - Equity Savings Fund | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31 | Fewer than 10 comparable peers; Score component not available: consistency; Score component not available: downside_risk; Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
+| 144475 | UTI - Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2026-03-31, 2026-06-30 | Current score model does not support this plan/option/category |
+| 144484 | UTI - Equity Savings Fund | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31, 2026-09-30 | Fewer than 10 comparable peers; Score component not available: consistency; Score component not available: downside_risk; Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
+| 144490 | UTI - Equity Savings Fund | Net holdings total outside 95–105% of NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2025-10-31, 2025-11-30, 2025-12-31, 2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30, 2026-05-31, 2026-06-30, 2026-07-31, 2026-08-31, 2026-09-30 | Fewer than 10 comparable peers; Score component not available: consistency; Score component not available: downside_risk; Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 144571 | UTI - Fixed Term Income fund - Series XXX - I (1104 DAYS) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 144572 | UTI - Fixed Term Income fund - Series XXX - I (1104 DAYS) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 144573 | UTI - Fixed Term Income fund - Series XXX - I (1104 DAYS) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -2185,13 +2213,14 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 153516 | UTI Multi Cap Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 154197 | UTI Nifty500 Shariah Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 154198 | UTI Nifty500 Shariah Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
+| 154466 | UTI Nifty 1D Rate Liquid ETF - Growth | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 154602 | UTI Nifty 500 Exchange Traded Fund | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 154603 | UTI Nifty 500 Index Fund | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 154604 | UTI Nifty 500 Index Fund | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
-| 154628 | UTI Balanced Hybrid Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
-| 154629 | UTI Balanced Hybrid Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
-| 154630 | UTI Balanced Hybrid Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
-| 154631 | UTI Balanced Hybrid Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
-| 154698 | UTI BSE India Sector Leaders Exchange Traded Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 154699 | UTI BSE India Sector Leaders Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
-| 154700 | UTI BSE India Sector Leaders Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
+| 154628 | UTI Balanced Hybrid Fund | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 154629 | UTI Balanced Hybrid Fund | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 154630 | UTI Balanced Hybrid Fund | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 154631 | UTI Balanced Hybrid Fund | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 154698 | UTI BSE India Sector Leaders Exchange Traded Fund | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 154699 | UTI BSE India Sector Leaders Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
+| 154700 | UTI BSE India Sector Leaders Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |

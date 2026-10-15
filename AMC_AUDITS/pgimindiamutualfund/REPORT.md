@@ -1,15 +1,16 @@
 # PGIM India Mutual Fund — data audit
 
-Checked 2026-10-03T19:59:16.114400Z. Counts include plan and option variants.
+Checked 2026-10-14T17:56:09.663977Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 72 | 72 |
-| nav present | 72 | 72 |
-| nav recent | 50 | 50 |
+| active | 86 | 86 |
+| nav present | 86 | 86 |
+| nav recent | 64 | 64 |
 | portfolio present | 0 | 0 |
 | portfolio valid | 0 | 0 |
-| ter present | 46 | 46 |
+| factsheet present | 0 | 0 |
+| ter present | 60 | 60 |
 | scored | 18 | 18 |
 
 ## Sync results
@@ -18,7 +19,6 @@ Checked 2026-10-03T19:59:16.114400Z. Counts include plan and option variants.
 {
   "metadata_corrected": 0,
   "nav_deferred": [
-    "138283",
     "138284",
     "138286",
     "138292",
@@ -34,14 +34,11 @@ Checked 2026-10-03T19:59:16.114400Z. Counts include plan and option variants.
     "138880",
     "138884",
     "138885",
-    "142424"
+    "142424",
+    "138278"
   ],
   "nav_rechecks": [],
   "nav_unavailable": [
-    {
-      "code": "138278",
-      "reason": "No historical NAVs in requested date range"
-    },
     {
       "code": "138279",
       "reason": "No historical NAVs in requested date range"
@@ -56,6 +53,10 @@ Checked 2026-10-03T19:59:16.114400Z. Counts include plan and option variants.
     },
     {
       "code": "138282",
+      "reason": "No historical NAVs in requested date range"
+    },
+    {
+      "code": "138283",
       "reason": "No historical NAVs in requested date range"
     }
   ],
@@ -76,8 +77,8 @@ Checked 2026-10-03T19:59:16.114400Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 46,
-    "loaded": 46,
+    "eligible": 60,
+    "loaded": 60,
     "missing": 0
   },
   "factsheets": {
@@ -85,8 +86,8 @@ Checked 2026-10-03T19:59:16.114400Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 36,
+    "as_of": "2026-10-13",
+    "candidates": 40,
     "scored": 18
   }
 }
@@ -121,11 +122,19 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 138282 | PGIM India Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 138283 | PGIM India Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 138284 | PGIM India Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 138285 | PGIM India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 138286 | PGIM India Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 138287 | PGIM India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 138288 | PGIM India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 138289 | PGIM India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 138292 | PGIM India Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 138294 | PGIM India Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 138296 | PGIM India Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 138297 | PGIM India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 138298 | PGIM India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 138299 | PGIM India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 138300 | PGIM India Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 138301 | PGIM India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 138302 | PGIM India Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 138303 | PGIM India Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 138304 | PGIM India Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -158,6 +167,12 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 138885 | PGIM India Arbitrage Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 138887 | PGIM India Arbitrage Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 142424 | PGIM India Arbitrage Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147600 | PGIM India Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 147605 | PGIM India Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147606 | PGIM India Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 147607 | PGIM India Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147608 | PGIM India Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147609 | PGIM India Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 148159 | PGIM India Money Market Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 148161 | PGIM India Money Market Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 148657 | PGIM India Balanced Advantage Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |

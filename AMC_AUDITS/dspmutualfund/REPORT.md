@@ -1,38 +1,25 @@
 # DSP Mutual Fund — data audit
 
-Checked 2026-10-03T18:32:19.887405Z. Counts include plan and option variants.
+Checked 2026-10-06T07:44:36.553810Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 165 | 165 |
-| nav present | 165 | 165 |
-| nav recent | 157 | 157 |
-| portfolio present | 36 | 36 |
-| portfolio valid | 36 | 36 |
-| ter present | 106 | 126 |
-| scored | 46 | 48 |
+| active | 178 | 178 |
+| nav present | 178 | 178 |
+| nav recent | 174 | 174 |
+| portfolio present | 51 | 51 |
+| portfolio valid | 51 | 51 |
+| factsheet present | 0 | 0 |
+| ter present | 137 | 137 |
+| scored | 48 | 48 |
 
 ## Sync results
 
 ```json
 {
   "metadata_corrected": 0,
-  "nav_deferred": [
-    "150841",
-    "150884",
-    "150885"
-  ],
+  "nav_deferred": [],
   "nav_rechecks": [
-    {
-      "code": "150886",
-      "observations": 851,
-      "source_end": "2026-05-29"
-    },
-    {
-      "code": "150887",
-      "observations": 851,
-      "source_end": "2026-05-29"
-    },
     {
       "code": "151448",
       "observations": 754,
@@ -40,11 +27,16 @@ Checked 2026-10-03T18:32:19.887405Z. Counts include plan and option variants.
     },
     {
       "code": "146064",
-      "observations": 503,
+      "observations": 501,
       "source_end": "2023-05-22"
     },
     {
       "code": "150840",
+      "observations": 828,
+      "source_end": "2026-04-13"
+    },
+    {
+      "code": "150841",
       "observations": 828,
       "source_end": "2026-04-13"
     }
@@ -55,7 +47,7 @@ Checked 2026-10-03T18:32:19.887405Z. Counts include plan and option variants.
     "sources_checked": 1,
     "sources_discovered": 1,
     "documents": 3,
-    "funds_loaded": 9,
+    "funds_loaded": 18,
     "unmatched": 32,
     "errors": 0,
     "market_caps": 5427
@@ -66,8 +58,8 @@ Checked 2026-10-03T18:32:19.887405Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 126,
-    "loaded": 126,
+    "eligible": 137,
+    "loaded": 137,
     "missing": 0
   },
   "factsheets": {
@@ -75,8 +67,8 @@ Checked 2026-10-03T18:32:19.887405Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 108,
+    "as_of": "2026-10-05",
+    "candidates": 112,
     "scored": 48
   }
 }
@@ -84,7 +76,6 @@ Checked 2026-10-03T18:32:19.887405Z. Counts include plan and option variants.
 
 ## Outstanding source and calculation gaps
 
-- NAV source checks queued: 3 records; daily retry rotates oldest checked first
 - Category references remain provisional; official scheme benchmark verification is not inferred from data presence.
 - Debt credit quality, duration and liquidity; passive AUM/liquidity; hybrid allocation stability still have unimplemented score components.
 - Short inception histories and small peer groups cannot be fixed by fabricating observations.
@@ -104,6 +95,9 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 101837 | DSP Credit Risk Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 102434 | DSP India T.I.G.E.R. Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 102448 | DSP Conservative Hybrid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
+| 103347 | DSP Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 103348 | DSP Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 103349 | DSP Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 103819 | DSP Large & Mid Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 104138 | DSP Ultra Short Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 104481 | DSP Midcap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
@@ -127,6 +121,9 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 119096 | DSP Focused Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 119099 | DSP Gilt Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; Invalid historical portfolios excluded: 2024-11-15 | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119106 | DSP Money Market Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 119123 | DSP Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119124 | DSP Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119125 | DSP Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119205 | DSP Ultra Short Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119212 | DSP Small Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 119218 | DSP Large & Mid Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
@@ -155,11 +152,17 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 141877 | DSP Nifty 50 Equal Weight Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
 | 142282 | DSP Arbitrage fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 142283 | DSP Arbitrage fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
+| 142589 | DSP NIFTY 1D Rate Liquid ETF | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 144644 | DSP Corporate Bond Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 144646 | DSP Corporate Bond Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 145454 | DSP Healthcare Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 145456 | DSP Healthcare Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
+| 146061 | DSP Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 146062 | DSP Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 146063 | DSP Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 146064 | DSP Overnight Fund | Source NAV is stale; verify whether option still publishes NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns; Invalid historical portfolios excluded: 2024-11-15 | Current score model does not support this plan/option/category |
+| 146065 | DSP Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 146066 | DSP Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 146376 | DSP Nifty 50 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
 | 146379 | DSP Nifty 50 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
 | 146380 | DSP Nifty Next 50 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
@@ -175,6 +178,10 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 149190 | DSP FMP Series - 264 - 60M - 17D | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 149191 | DSP FMP Series - 264 - 60M - 17D | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 149286 | DSP Nifty 50 Equal Weight ETF | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149310 | DSP Overnight Fund | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149311 | DSP Overnight Fund | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149312 | DSP Overnight Fund | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149313 | DSP Overnight Fund | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 149392 | DSP Nifty 50 ETF | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 149403 | DSP Nifty Midcap 150 Quality 50 ETF | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 149816 | DSP Global Innovation Overseas Equity Omni FoF | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
@@ -188,10 +195,6 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 150841 | DSP FMP Series - 267 - 1172 Days | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 150842 | DSP FMP Series - 267 - 1172 Days | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 150843 | DSP FMP Series - 267 - 1172 Days | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
-| 150884 | DSP FMP Series - 268 - 1281 Days | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
-| 150885 | DSP FMP Series - 268 - 1281 Days | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
-| 150886 | DSP FMP Series - 268 - 1281 Days | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
-| 150887 | DSP FMP Series - 268 - 1281 Days | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 151262 | DSP Nifty Bank ETF | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 151327 | DSP CRISIL-IBX 50:50 Gilt Plus SDL - April 2033 Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
 | 151329 | DSP CRISIL-IBX 50:50 Gilt Plus SDL - April 2033 Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
@@ -219,6 +222,7 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 152310 | DSP Multi Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 152527 | DSP US Specific Debt Passive FoF | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 152528 | DSP US Specific Debt Passive FoF | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 152555 | DSP BSE Liquid Rate ETF | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 152653 | DSP Nifty Bank Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 152654 | DSP Nifty Bank Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 152812 | DSP Nifty Top 10 Equal Weight ETF | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |

@@ -1,15 +1,16 @@
 # Union Mutual Fund — data audit
 
-Checked 2026-10-03T20:44:24.293355Z. Counts include plan and option variants.
+Checked 2026-10-14T18:44:08.279168Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 67 | 67 |
-| nav present | 67 | 67 |
-| nav recent | 59 | 59 |
+| active | 87 | 87 |
+| nav present | 87 | 87 |
+| nav recent | 79 | 79 |
 | portfolio present | 0 | 0 |
 | portfolio valid | 0 | 0 |
-| ter present | 60 | 60 |
+| factsheet present | 0 | 0 |
+| ter present | 76 | 76 |
 | scored | 28 | 28 |
 
 ## Sync results
@@ -18,11 +19,26 @@ Checked 2026-10-03T20:44:24.293355Z. Counts include plan and option variants.
 {
   "metadata_corrected": 0,
   "nav_deferred": [
-    "142344",
-    "142345",
-    "146999"
+    "151624",
+    "142342",
+    "142343"
   ],
   "nav_rechecks": [
+    {
+      "code": "142344",
+      "observations": 45,
+      "source_end": "2021-11-30"
+    },
+    {
+      "code": "142345",
+      "observations": 45,
+      "source_end": "2021-11-30"
+    },
+    {
+      "code": "146999",
+      "observations": 3,
+      "source_end": "2026-08-06"
+    },
     {
       "code": "151622",
       "observations": 731,
@@ -32,21 +48,6 @@ Checked 2026-10-03T20:44:24.293355Z. Counts include plan and option variants.
       "code": "151623",
       "observations": 731,
       "source_end": "2026-04-15"
-    },
-    {
-      "code": "151624",
-      "observations": 731,
-      "source_end": "2026-04-15"
-    },
-    {
-      "code": "142342",
-      "observations": 53,
-      "source_end": "2021-11-30"
-    },
-    {
-      "code": "142343",
-      "observations": 53,
-      "source_end": "2021-11-30"
     }
   ],
   "portfolios": {
@@ -66,8 +67,8 @@ Checked 2026-10-03T20:44:24.293355Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 60,
-    "loaded": 60,
+    "eligible": 76,
+    "loaded": 76,
     "missing": 0
   },
   "factsheets": {
@@ -75,8 +76,8 @@ Checked 2026-10-03T20:44:24.293355Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 51,
+    "as_of": "2026-10-14",
+    "candidates": 55,
     "scored": 28
   }
 }
@@ -97,9 +98,19 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | Code | Fund | Data gaps | Score reasons |
 |---|---|---|---|
 | 115270 | Union Flexi Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
+| 115398 | Union Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 115399 | Union Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 115400 | Union Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 115401 | Union Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 115402 | Union Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 116051 | Union ELSS Tax Saver Fund (Formerly Union Tax Saver (ELSS) Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 116555 | Union Dynamic Term Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119292 | Union Flexi Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
+| 119301 | Union Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119302 | Union Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119303 | Union Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 119304 | Union Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119305 | Union Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 119307 | Union ELSS Tax Saver Fund (Formerly Union Tax Saver (ELSS) Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 119311 | Union Dynamic Term Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 129647 | Union Small Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
@@ -120,7 +131,13 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 145473 | Union Value Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 146294 | Union Arbitrage Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 146297 | Union Arbitrage Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
+| 146997 | Union Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 146998 | Union Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 146999 | Union Overnight Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147000 | Union Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147002 | Union Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147003 | Union Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 147006 | Union Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 147490 | Union Focused Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 147492 | Union Focused Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 147748 | Union Large & Midcap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
@@ -131,6 +148,10 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 148592 | Union Aggressive Hybrid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 149116 | Union Money Market Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 149117 | Union Money Market Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 149451 | Union Overnight Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149452 | Union Overnight Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149453 | Union Overnight Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149454 | Union Overnight Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 150405 | Union Gilt Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 150407 | Union Gilt Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 150552 | Union Retirement Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |

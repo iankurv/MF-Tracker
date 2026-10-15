@@ -1,29 +1,29 @@
 {
   "amc": "Baroda BNP Paribas Mutual Fund",
-  "as_of": "2026-10-03T18:46:17.980173Z",
+  "as_of": "2026-10-14T16:51:34.143480Z",
   "summary": {
     "records": 176,
-    "active": 100,
-    "inactive": 76,
+    "active": 118,
+    "inactive": 58,
     "segments": {
-      "Debt": 26,
+      "Debt": 44,
       "Equity": 40,
       "Hybrid": 12,
       "Others": 22
     },
-    "nav_present": 99,
-    "nav_recent": 91,
-    "portfolio_present": 94,
-    "portfolio_valid": 94,
+    "nav_present": 117,
+    "nav_recent": 109,
+    "portfolio_present": 112,
+    "portfolio_valid": 112,
     "factsheet_present": 0,
-    "ter_present": 88,
+    "ter_present": 100,
     "scored": 32,
     "gap_counts": {
-      "Official factsheet metadata not loaded": 100,
-      "Official scheme benchmark return series not verified": 100,
+      "Official factsheet metadata not loaded": 118,
+      "Official scheme benchmark return series not verified": 118,
+      "TER not loaded": 18,
+      "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns": 20,
       "Source NAV is stale; verify whether option still publishes NAV": 8,
-      "TER not loaded": 12,
-      "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns": 7,
       "NAV history missing": 1,
       "Portfolio not loaded": 6
     }
@@ -81,14 +81,14 @@
       "segment": "Debt",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1226,
+      "nav_count": 1233,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0044,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -108,10 +108,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 11,
-        "ter_observations": 2,
+        "holdings_with_rating": 12,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -119,18 +120,18 @@
     {
       "code": "101407",
       "name": "BARODA BNP PARIBAS LIQUID FUND",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
       "segment": "Debt",
       "plan": "",
       "option": "IDCW Option",
-      "nav_count": 1513,
+      "nav_count": 1522,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
       "ter_date": null,
       "ter": null,
       "reference": "NIFTY Composite G-sec Index",
@@ -151,10 +152,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 73,
+        "holdings_with_rating": 83,
         "ter_observations": 0,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -162,18 +164,18 @@
     {
       "code": "101408",
       "name": "BARODA BNP PARIBAS LIQUID FUND",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
       "segment": "Debt",
       "plan": "",
       "option": "Growth Option",
-      "nav_count": 1513,
+      "nav_count": 1522,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
       "ter_date": null,
       "ter": null,
       "reference": "NIFTY Composite G-sec Index",
@@ -193,10 +195,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 73,
+        "holdings_with_rating": 83,
         "ter_observations": 0,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -212,10 +215,10 @@
       "nav_count": 330,
       "nav_start": "2021-09-09",
       "nav_end": "2022-08-04",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
       "ter_date": null,
       "ter": null,
       "reference": "NIFTY Composite G-sec Index",
@@ -237,10 +240,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 73,
+        "holdings_with_rating": 83,
         "ter_observations": 0,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -341,18 +345,18 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1247,
+      "nav_count": 1254,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.022400000000000003,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
-      "score": 38.09,
+      "score": 38.68,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -364,10 +368,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 2,
-        "ter_observations": 2,
+        "holdings_with_rating": 0,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -507,27 +512,30 @@
     {
       "code": "111704",
       "name": "BARODA BNP PARIBAS LIQUID FUND",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
       "segment": "Debt",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1513,
+      "nav_count": 1522,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0016,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
       "score": null,
-      "score_coverage": 0.4,
+      "score_coverage": 0.0,
       "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: downside_stability",
         "Score component not available: credit_quality_concentration",
         "Score component not available: duration_alignment",
+        "Score component not available: cost",
         "Score component not available: liquidity_stewardship"
       ],
       "gaps": [
@@ -539,10 +547,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 73,
-        "ter_observations": 2,
+        "holdings_with_rating": 83,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -550,19 +559,19 @@
     {
       "code": "111705",
       "name": "BARODA BNP PARIBAS LIQUID FUND",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
       "segment": "Debt",
       "plan": "Regular Plan",
       "option": "Weekly IDCW Option",
-      "nav_count": 1513,
+      "nav_count": 1522,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0016,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -581,10 +590,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 73,
-        "ter_observations": 1,
+        "holdings_with_rating": 83,
+        "ter_observations": 7,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -592,19 +602,19 @@
     {
       "code": "111707",
       "name": "BARODA BNP PARIBAS LIQUID FUND",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
       "segment": "Debt",
       "plan": "Regular Plan",
       "option": "Daily IDCW Option",
-      "nav_count": 1513,
+      "nav_count": 1522,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0016,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -623,10 +633,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 73,
-        "ter_observations": 1,
+        "holdings_with_rating": 83,
+        "ter_observations": 7,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -1123,14 +1134,14 @@
       "segment": "Debt",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1226,
+      "nav_count": 1233,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0105,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -1151,9 +1162,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 50,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -1257,10 +1269,10 @@
       "nav_count": 0,
       "nav_start": null,
       "nav_end": null,
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
       "ter_date": null,
       "ter": null,
       "reference": "NIFTY Composite G-sec Index",
@@ -1282,10 +1294,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 73,
+        "holdings_with_rating": 83,
         "ter_observations": 0,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -1298,18 +1311,18 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1247,
+      "nav_count": 1254,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0269,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
-      "score": 36.78,
+      "score": 38.49,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -1322,9 +1335,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -1601,18 +1615,18 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1247,
+      "nav_count": 1254,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0109,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
-      "score": 43.89,
+      "score": 45.73,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -1625,9 +1639,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -1772,14 +1787,14 @@
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1226,
+      "nav_count": 1233,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0017000000000000001,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -1799,10 +1814,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 11,
-        "ter_observations": 2,
+        "holdings_with_rating": 12,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -1815,18 +1831,18 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1247,
+      "nav_count": 1254,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.011899999999999999,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
-      "score": 30.06,
+      "score": 30.62,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -1838,10 +1854,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 2,
-        "ter_observations": 2,
+        "holdings_with_rating": 0,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -2118,15 +2135,15 @@
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1226,
+      "nav_count": 1233,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
-      "ter": 0.0045000000000000005,
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
+      "ter": 0.0044,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
       "score": null,
@@ -2146,9 +2163,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 50,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -2288,19 +2306,19 @@
     {
       "code": "119414",
       "name": "BARODA BNP PARIBAS LIQUID FUND",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Daily IDCW Option",
-      "nav_count": 1513,
+      "nav_count": 1522,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0008,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -2319,10 +2337,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 73,
-        "ter_observations": 1,
+        "holdings_with_rating": 83,
+        "ter_observations": 7,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -2330,27 +2349,30 @@
     {
       "code": "119415",
       "name": "BARODA BNP PARIBAS LIQUID FUND",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1513,
+      "nav_count": 1522,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0008,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
       "score": null,
-      "score_coverage": 0.4,
+      "score_coverage": 0.0,
       "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: downside_stability",
         "Score component not available: credit_quality_concentration",
         "Score component not available: duration_alignment",
+        "Score component not available: cost",
         "Score component not available: liquidity_stewardship"
       ],
       "gaps": [
@@ -2362,10 +2384,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 73,
-        "ter_observations": 2,
+        "holdings_with_rating": 83,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -2373,19 +2396,19 @@
     {
       "code": "119416",
       "name": "BARODA BNP PARIBAS LIQUID FUND",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)",
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Weekly IDCW Option",
-      "nav_count": 1513,
+      "nav_count": 1522,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0008,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -2404,10 +2427,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 73,
-        "ter_observations": 1,
+        "holdings_with_rating": 83,
+        "ter_observations": 7,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -2907,10 +2931,10 @@
       "nav_count": 1,
       "nav_start": "2022-03-14",
       "nav_end": "2022-03-14",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
       "ter_date": null,
       "ter": null,
       "reference": "NIFTY Composite G-sec Index",
@@ -2932,10 +2956,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 73,
+        "holdings_with_rating": 83,
         "ter_observations": 0,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -2951,10 +2976,10 @@
       "nav_count": 1,
       "nav_start": "2022-03-14",
       "nav_end": "2022-03-14",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
       "ter_date": null,
       "ter": null,
       "reference": "NIFTY Composite G-sec Index",
@@ -2976,10 +3001,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 73,
+        "holdings_with_rating": 83,
         "ter_observations": 0,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -2995,10 +3021,10 @@
       "nav_count": 1,
       "nav_start": "2022-03-14",
       "nav_end": "2022-03-14",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
       "ter_date": null,
       "ter": null,
       "reference": "NIFTY Composite G-sec Index",
@@ -3020,10 +3046,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 73,
+        "holdings_with_rating": 83,
         "ter_observations": 0,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3039,10 +3066,10 @@
       "nav_count": 1,
       "nav_start": "2022-03-14",
       "nav_end": "2022-03-14",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
       "ter_date": null,
       "ter": null,
       "reference": "NIFTY Composite G-sec Index",
@@ -3064,10 +3091,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 73,
+        "holdings_with_rating": 83,
         "ter_observations": 0,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3083,10 +3111,10 @@
       "nav_count": 1,
       "nav_start": "2022-03-14",
       "nav_end": "2022-03-14",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
       "ter_date": null,
       "ter": null,
       "reference": "NIFTY Composite G-sec Index",
@@ -3108,10 +3136,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 73,
+        "holdings_with_rating": 83,
         "ter_observations": 0,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3124,14 +3153,14 @@
       "segment": "Debt",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1226,
+      "nav_count": 1233,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0045000000000000005,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -3151,10 +3180,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 32,
-        "ter_observations": 2,
+        "holdings_with_rating": 30,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3167,14 +3197,14 @@
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1226,
+      "nav_count": 1233,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0029,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -3194,10 +3224,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 32,
-        "ter_observations": 2,
+        "holdings_with_rating": 30,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3210,14 +3241,14 @@
       "segment": "Hybrid",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1247,
+      "nav_count": 1254,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0204,
       "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
       "reference_verified": false,
@@ -3236,10 +3267,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 40,
-        "ter_observations": 2,
+        "holdings_with_rating": 39,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3252,18 +3284,18 @@
       "segment": "Hybrid",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1247,
+      "nav_count": 1254,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0092,
       "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
       "reference_verified": false,
-      "score": 41.93,
+      "score": 41.36,
       "score_coverage": 0.7,
       "score_reasons": [
         "Score component not available: allocation_stability",
@@ -3278,10 +3310,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 40,
-        "ter_observations": 2,
+        "holdings_with_rating": 39,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3465,27 +3498,30 @@
     {
       "code": "147193",
       "name": "Baroda BNP Paribas Overnight Fund",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
       "segment": "Debt",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1513,
+      "nav_count": 1522,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0012,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
       "score": null,
-      "score_coverage": 0.4,
+      "score_coverage": 0.0,
       "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: downside_stability",
         "Score component not available: credit_quality_concentration",
         "Score component not available: duration_alignment",
+        "Score component not available: cost",
         "Score component not available: liquidity_stewardship"
       ],
       "gaps": [
@@ -3498,9 +3534,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 2,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3508,19 +3545,19 @@
     {
       "code": "147194",
       "name": "Baroda BNP Paribas Overnight Fund",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
       "segment": "Debt",
       "plan": "Regular Plan",
       "option": "Daily IDCW Option",
-      "nav_count": 1513,
+      "nav_count": 1522,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0012,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -3540,9 +3577,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 2,
-        "ter_observations": 1,
+        "ter_observations": 7,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3550,19 +3588,19 @@
     {
       "code": "147195",
       "name": "Baroda BNP Paribas Overnight Fund",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Weekly IDCW Option",
-      "nav_count": 1513,
+      "nav_count": 1522,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0008,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -3582,9 +3620,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 2,
-        "ter_observations": 1,
+        "ter_observations": 7,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3592,27 +3631,30 @@
     {
       "code": "147196",
       "name": "Baroda BNP Paribas Overnight Fund",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1513,
+      "nav_count": 1522,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0008,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
       "score": null,
-      "score_coverage": 0.4,
+      "score_coverage": 0.0,
       "score_reasons": [
+        "Fewer than 36 aligned monthly returns",
+        "Score component not available: downside_stability",
         "Score component not available: credit_quality_concentration",
         "Score component not available: duration_alignment",
+        "Score component not available: cost",
         "Score component not available: liquidity_stewardship"
       ],
       "gaps": [
@@ -3625,9 +3667,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 2,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3635,19 +3678,19 @@
     {
       "code": "147197",
       "name": "Baroda BNP Paribas Overnight Fund",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Daily IDCW Option",
-      "nav_count": 1513,
+      "nav_count": 1522,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0008,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -3667,9 +3710,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 2,
-        "ter_observations": 1,
+        "ter_observations": 7,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3677,19 +3721,19 @@
     {
       "code": "147198",
       "name": "Baroda BNP Paribas Overnight Fund",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
       "segment": "Debt",
       "plan": "Regular Plan",
       "option": "Weekly IDCW Option",
-      "nav_count": 1513,
+      "nav_count": 1522,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0012,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -3709,9 +3753,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 2,
-        "ter_observations": 1,
+        "ter_observations": 7,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3724,14 +3769,14 @@
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1226,
+      "nav_count": 1233,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0017000000000000001,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -3751,10 +3796,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 55,
-        "ter_observations": 2,
+        "holdings_with_rating": 53,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3767,14 +3813,14 @@
       "segment": "Debt",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1226,
+      "nav_count": 1233,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.004,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -3794,10 +3840,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 55,
-        "ter_observations": 2,
+        "holdings_with_rating": 53,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3810,14 +3857,14 @@
       "segment": "Hybrid",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1247,
+      "nav_count": 1254,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.028399999999999998,
       "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
       "reference_verified": false,
@@ -3840,10 +3887,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 23,
-        "ter_observations": 1,
+        "holdings_with_rating": 19,
+        "ter_observations": 7,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3856,14 +3904,14 @@
       "segment": "Hybrid",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1247,
+      "nav_count": 1254,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0171,
       "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
       "reference_verified": false,
@@ -3886,10 +3934,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 23,
-        "ter_observations": 1,
+        "holdings_with_rating": 19,
+        "ter_observations": 7,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3902,18 +3951,18 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1247,
+      "nav_count": 1254,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.023,
       "reference": "NIFTY LARGEMIDCAP 250 TRI",
       "reference_verified": false,
-      "score": 38.0,
+      "score": 35.43,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -3926,9 +3975,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -3941,18 +3991,18 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1247,
+      "nav_count": 1254,
       "nav_start": "2021-09-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
-      "ter": 0.0109,
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
+      "ter": 0.0108,
       "reference": "NIFTY LARGEMIDCAP 250 TRI",
       "reference_verified": false,
-      "score": 42.15,
+      "score": 40.95,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -3965,9 +4015,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4244,18 +4295,18 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1240,
+      "nav_count": 1247,
       "nav_start": "2021-09-21",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0252,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
-      "score": 41.64,
+      "score": 41.95,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -4268,9 +4319,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4283,18 +4335,18 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1240,
+      "nav_count": 1247,
       "nav_start": "2021-09-21",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.010700000000000001,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
-      "score": 52.75,
+      "score": 52.34,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -4307,9 +4359,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4317,18 +4370,18 @@
     {
       "code": "149988",
       "name": "Baroda BNP Paribas Overnight Fund",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
       "segment": "Debt",
       "plan": "",
       "option": "IDCW Greater than 3 years",
-      "nav_count": 1330,
+      "nav_count": 1339,
       "nav_start": "2022-03-12",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
       "ter_date": null,
       "ter": null,
       "reference": "NIFTY Composite G-sec Index",
@@ -4352,7 +4405,8 @@
         "holdings_with_rating": 2,
         "ter_observations": 0,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4360,18 +4414,18 @@
     {
       "code": "149989",
       "name": "Baroda BNP Paribas Overnight Fund",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
       "segment": "Debt",
       "plan": "",
       "option": "Redemption Up to 3 Yrs",
-      "nav_count": 1330,
+      "nav_count": 1339,
       "nav_start": "2022-03-12",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
       "ter_date": null,
       "ter": null,
       "reference": "NIFTY Composite G-sec Index",
@@ -4395,7 +4449,8 @@
         "holdings_with_rating": 2,
         "ter_observations": 0,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4403,18 +4458,18 @@
     {
       "code": "149990",
       "name": "Baroda BNP Paribas Overnight Fund",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
       "segment": "Debt",
       "plan": "",
       "option": "Redemption Greater than 3 years",
-      "nav_count": 1330,
+      "nav_count": 1339,
       "nav_start": "2022-03-12",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
       "ter_date": null,
       "ter": null,
       "reference": "NIFTY Composite G-sec Index",
@@ -4438,7 +4493,8 @@
         "holdings_with_rating": 2,
         "ter_observations": 0,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4446,18 +4502,18 @@
     {
       "code": "149991",
       "name": "Baroda BNP Paribas Overnight Fund",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
       "segment": "Debt",
       "plan": "",
       "option": "IDCW Up to 3 Yrs",
-      "nav_count": 1330,
+      "nav_count": 1339,
       "nav_start": "2022-03-12",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
       "ter_date": null,
       "ter": null,
       "reference": "NIFTY Composite G-sec Index",
@@ -4481,7 +4537,8 @@
         "holdings_with_rating": 2,
         "ter_observations": 0,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4494,18 +4551,18 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1121,
+      "nav_count": 1128,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0246,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
-      "score": 70.09,
+      "score": 69.56,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -4517,10 +4574,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "holdings_with_rating": 0,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4533,18 +4591,18 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1121,
+      "nav_count": 1128,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0127,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
-      "score": 69.63,
+      "score": 69.49,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -4556,10 +4614,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "holdings_with_rating": 0,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4572,13 +4631,13 @@
       "segment": "Debt",
       "plan": "",
       "option": "Growth Option",
-      "nav_count": 1102,
+      "nav_count": 1109,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
       "ter_date": null,
       "ter": null,
       "reference": "NIFTY Composite G-sec Index",
@@ -4598,10 +4657,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 33,
+        "holdings_with_rating": 30,
         "ter_observations": 0,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4614,14 +4674,14 @@
       "segment": "Debt",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1102,
+      "nav_count": 1109,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0105,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -4641,10 +4701,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 33,
-        "ter_observations": 2,
+        "holdings_with_rating": 30,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4657,14 +4718,14 @@
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1102,
+      "nav_count": 1109,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0029,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -4684,10 +4745,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 33,
-        "ter_observations": 2,
+        "holdings_with_rating": 30,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4700,13 +4762,13 @@
       "segment": "Debt",
       "plan": "",
       "option": "Growth Option",
-      "nav_count": 1102,
+      "nav_count": 1109,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
       "ter_date": null,
       "ter": null,
       "reference": "NIFTY Composite G-sec Index",
@@ -4729,7 +4791,8 @@
         "holdings_with_rating": 13,
         "ter_observations": 0,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4742,14 +4805,14 @@
       "segment": "Debt",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1102,
+      "nav_count": 1109,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0172,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -4770,9 +4833,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 13,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4785,14 +4849,14 @@
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1102,
+      "nav_count": 1109,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0074,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -4813,9 +4877,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 13,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4828,18 +4893,18 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1121,
+      "nav_count": 1128,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0207,
       "reference": "NIFTY 100 TRI",
       "reference_verified": false,
-      "score": 73.49,
+      "score": 74.36,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -4852,9 +4917,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 2,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4867,18 +4933,18 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1121,
+      "nav_count": 1128,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0088,
       "reference": "NIFTY 100 TRI",
       "reference_verified": false,
-      "score": 75.69,
+      "score": 76.19,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -4891,9 +4957,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 2,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4906,18 +4973,18 @@
       "segment": "Hybrid",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1102,
+      "nav_count": 1109,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0208,
       "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
       "reference_verified": false,
-      "score": 23.75,
+      "score": 23.52,
       "score_coverage": 0.7,
       "score_reasons": [
         "Score component not available: allocation_stability",
@@ -4932,10 +4999,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 58,
-        "ter_observations": 2,
+        "holdings_with_rating": 57,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4948,18 +5016,18 @@
       "segment": "Hybrid",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1102,
+      "nav_count": 1109,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0055000000000000005,
       "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
       "reference_verified": false,
-      "score": 36.69,
+      "score": 38.2,
       "score_coverage": 0.7,
       "score_reasons": [
         "Score component not available: allocation_stability",
@@ -4974,10 +5042,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 58,
-        "ter_observations": 2,
+        "holdings_with_rating": 57,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -4990,18 +5059,18 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1121,
+      "nav_count": 1128,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.022099999999999998,
       "reference": "NIFTY MIDCAP 150 TRI",
       "reference_verified": false,
-      "score": 52.58,
+      "score": 53.62,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -5013,10 +5082,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 2,
-        "ter_observations": 2,
+        "holdings_with_rating": 1,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5029,18 +5099,18 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1121,
+      "nav_count": 1128,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0078000000000000005,
       "reference": "NIFTY MIDCAP 150 TRI",
       "reference_verified": false,
-      "score": 61.93,
+      "score": 63.53,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -5052,10 +5122,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 2,
-        "ter_observations": 2,
+        "holdings_with_rating": 1,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5068,13 +5139,13 @@
       "segment": "Debt",
       "plan": "",
       "option": "Growth Option",
-      "nav_count": 1102,
+      "nav_count": 1109,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
       "ter_date": null,
       "ter": null,
       "reference": "NIFTY Composite G-sec Index",
@@ -5094,10 +5165,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 28,
+        "holdings_with_rating": 31,
         "ter_observations": 0,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5110,14 +5182,14 @@
       "segment": "Debt",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1102,
+      "nav_count": 1109,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.005,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -5137,10 +5209,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 28,
-        "ter_observations": 2,
+        "holdings_with_rating": 31,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5153,14 +5226,14 @@
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1102,
+      "nav_count": 1109,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0021,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -5180,10 +5253,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 28,
-        "ter_observations": 2,
+        "holdings_with_rating": 31,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5196,18 +5270,18 @@
       "segment": "Hybrid",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1121,
+      "nav_count": 1128,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
-      "portfolio_total": 0.9999999999999999,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.022400000000000003,
       "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
       "reference_verified": false,
-      "score": 22.2,
+      "score": 22.95,
       "score_coverage": 0.8,
       "score_reasons": [
         "Score component not available: allocation_stability"
@@ -5222,9 +5296,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 4,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5237,18 +5312,18 @@
       "segment": "Hybrid",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1121,
+      "nav_count": 1128,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
-      "portfolio_total": 0.9999999999999999,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
+      "portfolio_total": 1.0,
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0147,
       "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
       "reference_verified": false,
-      "score": 26.22,
+      "score": 27.64,
       "score_coverage": 0.8,
       "score_reasons": [
         "Score component not available: allocation_stability"
@@ -5263,9 +5338,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 4,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5278,18 +5354,18 @@
       "segment": "Hybrid",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1121,
+      "nav_count": 1128,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.022400000000000003,
       "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
       "reference_verified": false,
-      "score": 41.68,
+      "score": 41.54,
       "score_coverage": 0.8,
       "score_reasons": [
         "Score component not available: allocation_stability"
@@ -5303,10 +5379,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 31,
-        "ter_observations": 2,
+        "holdings_with_rating": 32,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5319,18 +5396,18 @@
       "segment": "Hybrid",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1121,
+      "nav_count": 1128,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0068000000000000005,
       "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
       "reference_verified": false,
-      "score": 49.17,
+      "score": 50.44,
       "score_coverage": 0.8,
       "score_reasons": [
         "Score component not available: allocation_stability"
@@ -5344,10 +5421,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 31,
-        "ter_observations": 2,
+        "holdings_with_rating": 32,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5360,18 +5438,18 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1121,
+      "nav_count": 1128,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.029500000000000002,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
-      "score": 13.25,
+      "score": 16.03,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -5384,9 +5462,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5399,18 +5478,18 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1121,
+      "nav_count": 1128,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0118,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
-      "score": 22.39,
+      "score": 26.13,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -5423,9 +5502,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5438,18 +5518,18 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1121,
+      "nav_count": 1128,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
-      "ter": 0.0095,
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
+      "ter": 0.0096,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
-      "score": 44.24,
+      "score": 45.37,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -5461,10 +5541,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "holdings_with_rating": 0,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5477,18 +5558,18 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1121,
+      "nav_count": 1128,
       "nav_start": "2022-03-14",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.023700000000000002,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
-      "score": 34.84,
+      "score": 36.13,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -5500,10 +5581,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "holdings_with_rating": 0,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5516,14 +5598,14 @@
       "segment": "Others",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1090,
+      "nav_count": 1096,
       "nav_start": "2022-03-11",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-12",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0158,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -5542,9 +5624,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 1,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5557,14 +5640,14 @@
       "segment": "Others",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1090,
+      "nav_count": 1096,
       "nav_start": "2022-03-11",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-12",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.005600000000000001,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -5583,9 +5666,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 1,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5598,18 +5682,18 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 1012,
+      "nav_count": 1019,
       "nav_start": "2022-08-22",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0245,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
-      "score": 47.76,
+      "score": 47.54,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -5622,9 +5706,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5637,18 +5722,18 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 1012,
+      "nav_count": 1019,
       "nav_start": "2022-08-22",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0129,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
-      "score": 53.12,
+      "score": 52.28,
       "score_coverage": 1.0,
       "score_reasons": [],
       "gaps": [
@@ -5661,9 +5746,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5676,14 +5762,14 @@
       "segment": "Hybrid",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 927,
+      "nav_count": 934,
       "nav_start": "2022-12-26",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0206,
       "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
       "reference_verified": false,
@@ -5706,10 +5792,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 9,
-        "ter_observations": 2,
+        "holdings_with_rating": 10,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5722,14 +5809,14 @@
       "segment": "Hybrid",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 927,
+      "nav_count": 934,
       "nav_start": "2022-12-26",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0092,
       "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
       "reference_verified": false,
@@ -5752,10 +5839,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 9,
-        "ter_observations": 2,
+        "holdings_with_rating": 10,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5858,18 +5946,18 @@
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 849,
+      "nav_count": 856,
       "nav_start": "2023-03-27",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0023,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
-      "score": 31.15,
+      "score": 29.62,
       "score_coverage": 0.8,
       "score_reasons": [
         "Score component not available: aum_liquidity"
@@ -5884,9 +5972,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 6,
-        "ter_observations": 2,
+        "ter_observations": 10,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5899,14 +5988,14 @@
       "segment": "Debt",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 849,
+      "nav_count": 856,
       "nav_start": "2023-03-27",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0052,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -5925,9 +6014,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 6,
-        "ter_observations": 2,
+        "ter_observations": 10,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5940,18 +6030,18 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 815,
+      "nav_count": 822,
       "nav_start": "2023-06-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0239,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
-      "score": 12.19,
+      "score": 12.01,
       "score_coverage": 0.9,
       "score_reasons": [
         "Score component not available: portfolio_stewardship"
@@ -5966,9 +6056,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -5981,18 +6072,18 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 815,
+      "nav_count": 822,
       "nav_start": "2023-06-09",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.013300000000000001,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
-      "score": 13.09,
+      "score": 13.38,
       "score_coverage": 0.9,
       "score_reasons": [
         "Score component not available: portfolio_stewardship"
@@ -6007,9 +6098,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6022,14 +6114,14 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 718,
+      "nav_count": 725,
       "nav_start": "2023-11-01",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.012,
       "reference": "NIFTY SMALLCAP 250 TRI",
       "reference_verified": false,
@@ -6053,9 +6145,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6068,14 +6161,14 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 718,
+      "nav_count": 725,
       "nav_start": "2023-11-01",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.024399999999999998,
       "reference": "NIFTY SMALLCAP 250 TRI",
       "reference_verified": false,
@@ -6099,9 +6192,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6114,14 +6208,14 @@
       "segment": "Others",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 688,
+      "nav_count": 695,
       "nav_start": "2023-12-19",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0059,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -6145,9 +6239,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6160,14 +6255,14 @@
       "segment": "Others",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 659,
+      "nav_count": 666,
       "nav_start": "2024-01-30",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0048,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -6190,9 +6285,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 7,
+        "ter_observations": 15,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6205,14 +6301,14 @@
       "segment": "Others",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 659,
+      "nav_count": 666,
       "nav_start": "2024-01-30",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0078000000000000005,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -6235,9 +6331,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 7,
+        "ter_observations": 15,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6250,14 +6347,14 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 632,
+      "nav_count": 639,
       "nav_start": "2024-03-07",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0129,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -6280,10 +6377,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 2,
-        "ter_observations": 2,
+        "holdings_with_rating": 1,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6296,14 +6394,14 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 632,
+      "nav_count": 639,
       "nav_start": "2024-03-07",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.025099999999999997,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -6326,10 +6424,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 2,
-        "ter_observations": 2,
+        "holdings_with_rating": 1,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6342,14 +6441,14 @@
       "segment": "Others",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 577,
+      "nav_count": 584,
       "nav_start": "2024-05-31",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0255,
       "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
       "reference_verified": false,
@@ -6367,10 +6466,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 7,
-        "ter_observations": 1,
+        "holdings_with_rating": 6,
+        "ter_observations": 7,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6383,14 +6483,14 @@
       "segment": "Others",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 577,
+      "nav_count": 584,
       "nav_start": "2024-05-31",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0116,
       "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
       "reference_verified": false,
@@ -6408,10 +6508,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 7,
-        "ter_observations": 1,
+        "holdings_with_rating": 6,
+        "ter_observations": 7,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6424,14 +6525,14 @@
       "segment": "Others",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 564,
+      "nav_count": 571,
       "nav_start": "2024-06-24",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0052,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -6455,9 +6556,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6470,14 +6572,14 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 555,
+      "nav_count": 562,
       "nav_start": "2024-07-03",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.024399999999999998,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -6501,9 +6603,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6516,14 +6619,14 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 555,
+      "nav_count": 562,
       "nav_start": "2024-07-03",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0131,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -6547,9 +6650,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6562,14 +6666,14 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 504,
+      "nav_count": 511,
       "nav_start": "2024-09-16",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0254,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -6593,10 +6697,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "holdings_with_rating": 0,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6609,14 +6714,14 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 504,
+      "nav_count": 511,
       "nav_start": "2024-09-16",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.013500000000000002,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -6640,10 +6745,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "holdings_with_rating": 0,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6656,14 +6762,14 @@
       "segment": "Others",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 483,
+      "nav_count": 490,
       "nav_start": "2024-10-16",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.016399999999999998,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -6686,9 +6792,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 7,
+        "ter_observations": 15,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6701,14 +6808,14 @@
       "segment": "Others",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 483,
+      "nav_count": 490,
       "nav_start": "2024-10-16",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0102,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -6731,9 +6838,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 7,
+        "ter_observations": 15,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6746,14 +6854,14 @@
       "segment": "Others",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 469,
+      "nav_count": 476,
       "nav_start": "2024-11-06",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0058,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -6776,9 +6884,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 7,
+        "ter_observations": 15,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6791,14 +6900,14 @@
       "segment": "Others",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 469,
+      "nav_count": 476,
       "nav_start": "2024-11-06",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0125,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -6821,9 +6930,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 7,
+        "ter_observations": 15,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6836,14 +6946,14 @@
       "segment": "Others",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 433,
+      "nav_count": 440,
       "nav_start": "2024-12-31",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0265,
       "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
       "reference_verified": false,
@@ -6861,10 +6971,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 2,
-        "ter_observations": 1,
+        "holdings_with_rating": 1,
+        "ter_observations": 7,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6877,14 +6988,14 @@
       "segment": "Others",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 433,
+      "nav_count": 440,
       "nav_start": "2024-12-31",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0129,
       "reference": "NIFTY 50 / Composite G-sec 50:50 monthly reference",
       "reference_verified": false,
@@ -6902,10 +7013,11 @@
         "official_benchmark": null,
         "aum_present": false,
         "duration_present": false,
-        "holdings_with_rating": 2,
-        "ter_observations": 1,
+        "holdings_with_rating": 1,
+        "ter_observations": 7,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6918,15 +7030,15 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 402,
+      "nav_count": 409,
       "nav_start": "2025-02-12",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
-      "ter": 0.0155,
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
+      "ter": 0.015600000000000001,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
       "score": null,
@@ -6949,9 +7061,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -6964,14 +7077,14 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 402,
+      "nav_count": 409,
       "nav_start": "2025-02-12",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.026000000000000002,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -6995,9 +7108,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -7010,14 +7124,14 @@
       "segment": "Others",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 330,
+      "nav_count": 337,
       "nav_start": "2025-05-26",
-      "nav_end": "2026-10-01",
+      "nav_end": "2026-10-13",
       "portfolio_months": 0,
       "portfolio_date": null,
       "portfolio_total": null,
       "portfolio_source": null,
-      "ter_date": "2026-10-01",
+      "ter_date": "2026-10-13",
       "ter": 0.0006,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -7037,7 +7151,7 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 1,
+        "ter_observations": 7,
         "portfolio_dates": [],
         "invalid_portfolio_dates": []
       }
@@ -7050,14 +7164,14 @@
       "segment": "Others",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 330,
+      "nav_count": 337,
       "nav_start": "2025-05-26",
-      "nav_end": "2026-10-01",
+      "nav_end": "2026-10-13",
       "portfolio_months": 0,
       "portfolio_date": null,
       "portfolio_total": null,
       "portfolio_source": null,
-      "ter_date": "2026-10-01",
+      "ter_date": "2026-10-13",
       "ter": 0.0023,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -7077,7 +7191,7 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 1,
+        "ter_observations": 7,
         "portfolio_dates": [],
         "invalid_portfolio_dates": []
       }
@@ -7090,14 +7204,14 @@
       "segment": "Others",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 325,
+      "nav_count": 332,
       "nav_start": "2025-06-02",
-      "nav_end": "2026-10-01",
+      "nav_end": "2026-10-13",
       "portfolio_months": 0,
       "portfolio_date": null,
       "portfolio_total": null,
       "portfolio_source": null,
-      "ter_date": "2026-10-01",
+      "ter_date": "2026-10-13",
       "ter": 0.011000000000000001,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -7117,7 +7231,7 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 1,
+        "ter_observations": 7,
         "portfolio_dates": [],
         "invalid_portfolio_dates": []
       }
@@ -7130,14 +7244,14 @@
       "segment": "Others",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 325,
+      "nav_count": 332,
       "nav_start": "2025-06-02",
-      "nav_end": "2026-10-01",
+      "nav_end": "2026-10-13",
       "portfolio_months": 0,
       "portfolio_date": null,
       "portfolio_total": null,
       "portfolio_source": null,
-      "ter_date": "2026-10-01",
+      "ter_date": "2026-10-13",
       "ter": 0.0027,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -7157,7 +7271,7 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 1,
+        "ter_observations": 7,
         "portfolio_dates": [],
         "invalid_portfolio_dates": []
       }
@@ -7170,14 +7284,14 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 309,
+      "nav_count": 316,
       "nav_start": "2025-07-01",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.027000000000000003,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -7201,9 +7315,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 3,
+        "ter_observations": 9,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -7216,14 +7331,14 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 309,
+      "nav_count": 316,
       "nav_start": "2025-07-01",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0147,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -7247,9 +7362,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 3,
+        "ter_observations": 9,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -7262,14 +7378,14 @@
       "segment": "Others",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 272,
+      "nav_count": 279,
       "nav_start": "2025-08-22",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0048,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -7293,9 +7409,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -7308,14 +7425,14 @@
       "segment": "Others",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 272,
+      "nav_count": 279,
       "nav_start": "2025-08-22",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0012,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -7339,9 +7456,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -7354,14 +7472,14 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 249,
+      "nav_count": 256,
       "nav_start": "2025-09-25",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.025,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -7385,9 +7503,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -7400,14 +7519,14 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 249,
+      "nav_count": 256,
       "nav_start": "2025-09-25",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.009300000000000001,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -7431,9 +7550,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -7446,14 +7566,14 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 141,
+      "nav_count": 148,
       "nav_start": "2026-03-06",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0269,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -7477,9 +7597,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -7492,14 +7613,14 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 141,
+      "nav_count": 148,
       "nav_start": "2026-03-06",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0115,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -7523,9 +7644,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 1,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -7538,14 +7660,14 @@
       "segment": "Equity",
       "plan": "Regular Plan",
       "option": "Growth Option",
-      "nav_count": 39,
+      "nav_count": 46,
       "nav_start": "2026-08-05",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0358,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -7569,9 +7691,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -7584,14 +7707,14 @@
       "segment": "Equity",
       "plan": "Direct Plan",
       "option": "Growth Option",
-      "nav_count": 39,
+      "nav_count": 46,
       "nav_start": "2026-08-05",
-      "nav_end": "2026-10-01",
-      "portfolio_months": 1,
-      "portfolio_date": "2026-08-31",
+      "nav_end": "2026-10-13",
+      "portfolio_months": 2,
+      "portfolio_date": "2026-09-30",
       "portfolio_total": 1.0,
-      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_31-08-2026_19961.xls",
-      "ter_date": "2026-10-01",
+      "portfolio_source": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_30-09-2026_20376.xls",
+      "ter_date": "2026-10-13",
       "ter": 0.0169,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -7615,9 +7738,10 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 2,
+        "ter_observations": 8,
         "portfolio_dates": [
-          "2026-08-31"
+          "2026-08-31",
+          "2026-09-30"
         ],
         "invalid_portfolio_dates": []
       }
@@ -7632,29 +7756,29 @@
   ],
   "before": {
     "records": 176,
-    "active": 100,
-    "inactive": 76,
+    "active": 118,
+    "inactive": 58,
     "segments": {
-      "Debt": 26,
+      "Debt": 44,
       "Equity": 40,
       "Hybrid": 12,
       "Others": 22
     },
-    "nav_present": 99,
-    "nav_recent": 91,
-    "portfolio_present": 86,
-    "portfolio_valid": 86,
+    "nav_present": 117,
+    "nav_recent": 109,
+    "portfolio_present": 112,
+    "portfolio_valid": 112,
     "factsheet_present": 0,
-    "ter_present": 88,
+    "ter_present": 100,
     "scored": 32,
     "gap_counts": {
-      "Official factsheet metadata not loaded": 100,
-      "Official scheme benchmark return series not verified": 100,
+      "Official factsheet metadata not loaded": 118,
+      "Official scheme benchmark return series not verified": 118,
+      "TER not loaded": 18,
+      "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns": 20,
       "Source NAV is stale; verify whether option still publishes NAV": 8,
-      "TER not loaded": 12,
-      "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns": 7,
       "NAV history missing": 1,
-      "Portfolio not loaded": 14
+      "Portfolio not loaded": 6
     }
   },
   "operations": {
@@ -7699,8 +7823,8 @@
       "sources_checked": 1,
       "sources_discovered": 1,
       "documents": 1,
-      "funds_loaded": 94,
-      "unmatched": 3,
+      "funds_loaded": 112,
+      "unmatched": 2,
       "errors": 0,
       "market_caps": 5427
     },
@@ -7710,8 +7834,8 @@
         "10-2026",
         "09-2026"
       ],
-      "eligible": 90,
-      "loaded": 88,
+      "eligible": 102,
+      "loaded": 100,
       "missing": 2
     },
     "factsheets": {
@@ -7719,12 +7843,13 @@
     },
     "scores": {
       "version": "fund-universe-1.0-category-reference",
-      "as_of": "2026-10-02",
-      "candidates": 80,
+      "as_of": "2026-10-13",
+      "candidates": 84,
       "scored": 32
     }
   },
   "sync_errors": [
     "NAV source checks queued: 4 records; daily retry rotates oldest checked first"
-  ]
+  ],
+  "raw_id": 10963
 }

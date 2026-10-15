@@ -1,6 +1,6 @@
 {
   "amc": "IL&FS Mutual Fund (IDF)",
-  "as_of": "2026-10-03T19:14:38.962316Z",
+  "as_of": "2026-10-14T17:27:42.862883Z",
   "summary": {
     "records": 14,
     "active": 12,
@@ -754,7 +754,7 @@
     "nav_rechecks": [
       {
         "code": "130567",
-        "observations": 11,
+        "observations": 10,
         "source_end": "2024-03-31"
       }
     ],
@@ -802,7 +802,7 @@
     },
     "scores": {
       "version": "fund-universe-1.0-category-reference",
-      "as_of": "2026-10-02",
+      "as_of": "2026-10-13",
       "candidates": 0,
       "scored": 0
     }
@@ -810,5 +810,6 @@
   "sync_errors": [
     "NAV source checks queued: 4 records; daily retry rotates oldest checked first",
     "portfolios: 1 source errors (see portfolio source job)"
-  ]
+  ],
+  "raw_id": 10987
 }

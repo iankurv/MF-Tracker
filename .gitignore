@@ -5,4 +5,5 @@ __pycache__/
 
 # Local downloads, backups, and verification artifacts are not application source.
 tmp/
+AMC_AUDITS/research_foundations/
 .DS_Store

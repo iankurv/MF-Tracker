@@ -24,7 +24,7 @@ The `sync` service is a one-off container and does not require the API, web serv
 | NAV metrics | `metrics` | Recalculate supported returns, volatility and drawdown from stored NAVs, without network access |
 | References | `benchmarks_5y` | Refresh reference series and effective-dated mappings; normally daily |
 | Holdings | `portfolios` | Monthly portfolio snapshots, concentration, sectors, cap exposure and mandate checks; equity only, latest two months by default |
-| Costs | `ter` | AMFI TER observations; normally daily |
+| Costs | `ter` | AMFI TER observations; daily due runs re-fetch the available month for all recognized plan/options, including IDCW |
 | Scores | `active_equity_scores` | Recalculate **all supported fund families** from stored evidence; legacy job name retained for existing checkpoints |
 | Costs + scores | `research` | Run TER then scores, in that order |
 | Queued houses | `amc_audits` | Retry only previously queued AMC audits, including their NAV, holdings, TER and factsheet adapters |
@@ -40,7 +40,7 @@ docker compose run --rm --no-deps sync portfolios --all-options
 docker compose run --rm --no-deps sync ter --amc "Invesco Mutual Fund" --all-options --refresh
 ```
 
-`--due` makes manual research jobs respect their stored schedule. NAV and bootstrap jobs always honor scheduling, completion checkpoints and provider cooldowns. A history invocation processes at most one fund; repeat it from an external scheduler if using individual containers. A targeted AMC refresh does not mark the whole universe as refreshed. The existing `audit` Compose profile and `python -m app.amc_audit`, `app.portfolio_sync`, and `app.score_sync` entry points remain compatible and route through the common runner.
+`--due` makes manual research jobs respect their stored schedule. NAV and bootstrap jobs always honor scheduling, completion checkpoints and provider cooldowns. A history invocation processes at most one fund; repeat it from an external scheduler if using individual containers. A targeted AMC refresh does not mark the whole universe as refreshed. Use `sync audit` for selected audits; the `python -m app.amc_audit`, `app.portfolio_sync`, and `app.score_sync` entry points also route through the common runner.
 
 ## Automatic scheduling and dependencies
 
@@ -73,6 +73,10 @@ Migrations now run in a separate one-off `migrate` service before API and worker
 
 For an external scheduler, omit/stop `worker` and run the individual `sync` commands on your deployment platform. Apply migrations before releasing jobs. Sequence `metrics` after bulk imports and `active_equity_scores` after manual input refreshes, or keep the built-in worker enabled to detect completed input jobs. Never schedule multiple orchestration systems to run unprotected custom import scripts.
 
+The web proxy refreshes the API service address through Docker's embedded DNS
+every ten seconds, allowing API container replacement without retaining an old
+address. Adapt the resolver if deploying Nginx outside the Compose network.
+
 Copy `.env.example` for a new deployment and configure the database connection and password. An existing PostgreSQL volume retains its original password; changing the environment alone does not rotate it. For an external database set `DATABASE_URL`, apply `alembic upgrade head`, and run API/jobs against that database. Local ports remain bound to loopback by default. Public deployment still needs an authenticated HTTPS entry point; the current application has no user accounts or access control for saved scenarios and import endpoints.
 
 Back up before upgrades:
@@ -91,3 +95,66 @@ node --test frontend/tests/*.test.mjs
 ```
 
 The PostgreSQL integration tests are opt-in. Set `SYNC_TEST_DATABASE_URL` to an isolated database whose name starts with `mf_optimization_check_`, migrate it, then run the tests. They validate real locks and imports using a controlled source response. Never point this test setting at the application database.
+
+## Research Score rollback — 14 October 2026
+
+Only the original provisional model, `fund-universe-1.0-category-reference`, is
+calculated and displayed. Its scoring, research metrics and category-reference
+loader have been restored to commit `b69a67e`. The candidate model, its validation
+API/UI and its four manual staging/validation jobs have been removed. No new
+score or validation job should be scheduled from the retired rollout plans.
+
+Existing provisional score records are retained without forced recalculation.
+Future ordinary refreshes use the restored original calculation. Candidate-only
+records are backed up locally before removal. Existing NAV, TER, holdings,
+benchmark series, mappings and raw evidence are retained.
+
+Rollback verification: 3,299 candidate records removed after backup; all 59,540
+older provisional score rows retained with identical before/after SHA-256 hashes
+(58,397 universe-model rows and 1,143 older active-equity provisional rows).
+The only active score calculator remains the universe provisional model. Backup
+and verification files are in the rollback folder below. The three calculation
+files exactly match the original commit. 86 backend and 21 frontend tests passed;
+two optional PostgreSQL tests were not rerun in this rollback. Live API/proxy
+checks confirmed the original score, original metrics, absent candidate fields
+and validation endpoint, 11 registered jobs and a healthy worker.
+
+The API no longer mounts the retired validation-report directory. Worker and
+standalone sync containers still mount AMC reports for their ordinary maintenance.
+The previous upgrade plans and code are recoverable from the rollback archive
+under `tmp/research-score-rollback-20261014-191507/`. Stored source evidence under
+`AMC_AUDITS/research_foundations/` is an inactive archive, not an active workflow.
+
+## Job lifecycle
+
+Data Health shows seven automatic jobs (`current`, `history`, `benchmarks_5y`,
+`portfolios`, `ter`, `active_equity_scores`, `amc_audits`), two one-time setup jobs
+(`bootstrap_1m`, `bootstrap_5y`), and two manual tools (`metrics`, `audit`). Completed
+setup and idle manual tools are collapsed; a running manual job remains prominent.
+A worker heartbeat is not proof of a download: running status uses job locks.
+
+The duplicate Compose audit service stays removed. Use
+`docker compose run --rm --no-deps sync audit ...` for selected audit work.
+Queued AMC maintenance remains necessary for factsheet adapters and prior repairs.
+The bootstrap loop exits after successful checkpoints, retries temporary database
+failures, and still initializes a new database or resumes an incomplete load.
+
+## Scheduled-data verification — 14 October 2026
+
+Daily `ter --due` runs now force a fresh current-available-month request and cover
+all recognized plan/options. This includes the scheduler and an external daily
+job using `--due`; standalone manual runs retain their cache and scope flags.
+An integration test verifies an IDCW plan's changed TER is stored alongside its
+previous observation. Scoring formulas are unchanged.
+
+Verified 89 backend unit tests, three isolated PostgreSQL integration tests and
+21 frontend tests. Live NAV, benchmark, TER and score jobs last succeeded on
+14 October; two historical retries and AMC source gaps remain scheduled. The
+54 existing AMC audit registrations remain intact. New houses enter universe
+NAV/TER jobs automatically; selected factsheet/audit maintenance still needs an
+explicit `sync audit --amc ... --sync --queue` registration and a supported adapter.
+
+The inactive `AMC_AUDITS/research_foundations/` archive is Git-ignored and remains
+on disk, alongside ignored local rollback backups. Keep Docker and its host awake
+for scheduled work; `restart: unless-stopped` restores running services after a
+Docker restart but does not turn on a sleeping or powered-off host.

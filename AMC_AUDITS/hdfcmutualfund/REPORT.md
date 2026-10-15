@@ -1,16 +1,17 @@
 # HDFC Mutual Fund — data audit
 
-Checked 2026-10-03T18:25:04.153901Z. Counts include plan and option variants.
+Checked 2026-10-14T16:23:59.560786Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 419 | 419 |
-| nav present | 419 | 419 |
-| nav recent | 202 | 202 |
-| portfolio present | 177 | 177 |
-| portfolio valid | 177 | 177 |
-| ter present | 151 | 171 |
-| scored | 84 | 86 |
+| active | 433 | 433 |
+| nav present | 433 | 433 |
+| nav recent | 216 | 216 |
+| portfolio present | 193 | 193 |
+| portfolio valid | 193 | 193 |
+| factsheet present | 0 | 0 |
+| ter present | 183 | 184 |
+| scored | 86 | 86 |
 
 ## Sync results
 
@@ -18,51 +19,6 @@ Checked 2026-10-03T18:25:04.153901Z. Counts include plan and option variants.
 {
   "metadata_corrected": 0,
   "nav_deferred": [
-    "123401",
-    "123402",
-    "123403",
-    "123406",
-    "128538",
-    "128539",
-    "128540",
-    "128541",
-    "128542",
-    "128543",
-    "128544",
-    "128545",
-    "140693",
-    "140694",
-    "140695",
-    "140696",
-    "140697",
-    "140698",
-    "141428",
-    "141429",
-    "141430",
-    "141431",
-    "141578",
-    "141579",
-    "141580",
-    "141581",
-    "143248",
-    "143249",
-    "143250",
-    "143251",
-    "143252",
-    "143253",
-    "144796",
-    "144797",
-    "144798",
-    "144800",
-    "144801",
-    "144976",
-    "144977",
-    "144978",
-    "144979",
-    "144980",
-    "144981",
-    "145103",
-    "145104",
     "145105",
     "145106",
     "145107",
@@ -229,32 +185,78 @@ Checked 2026-10-03T18:25:04.153901Z. Counts include plan and option variants.
     "151564",
     "151565",
     "100997",
-    "100998"
+    "100998",
+    "100872",
+    "100878",
+    "100881",
+    "118928",
+    "118929",
+    "123401",
+    "123402",
+    "123403",
+    "123406",
+    "128538",
+    "128539",
+    "128540",
+    "128541",
+    "128542",
+    "128543",
+    "128544",
+    "128545",
+    "140693",
+    "140694",
+    "140695",
+    "140696",
+    "140697",
+    "140698",
+    "141428",
+    "141429",
+    "141430",
+    "141431",
+    "141578",
+    "141579",
+    "141580",
+    "141581",
+    "143248",
+    "143249",
+    "143250",
+    "143251",
+    "143252",
+    "143253",
+    "144796",
+    "144797",
+    "144798",
+    "144800",
+    "144801",
+    "144976",
+    "144977",
+    "144978"
   ],
   "nav_rechecks": [
     {
-      "code": "118928",
-      "observations": 78,
-      "source_end": "2022-01-14"
+      "code": "144979",
+      "observations": 180,
+      "source_end": "2022-06-30"
     },
     {
-      "code": "118929",
-      "observations": 78,
-      "source_end": "2022-01-14"
-    }
-  ],
-  "nav_unavailable": [
-    {
-      "code": "100872",
-      "reason": "No historical NAVs in requested date range"
+      "code": "144980",
+      "observations": 180,
+      "source_end": "2022-06-30"
     },
     {
-      "code": "100878",
-      "reason": "No historical NAVs in requested date range"
+      "code": "144981",
+      "observations": 180,
+      "source_end": "2022-06-30"
     },
     {
-      "code": "100881",
-      "reason": "No historical NAVs in requested date range"
+      "code": "145103",
+      "observations": 180,
+      "source_end": "2022-06-30"
+    },
+    {
+      "code": "145104",
+      "observations": 180,
+      "source_end": "2022-06-30"
     }
   ],
   "portfolios": {
@@ -262,10 +264,10 @@ Checked 2026-10-03T18:25:04.153901Z. Counts include plan and option variants.
     "months": 2,
     "sources_checked": 1,
     "sources_discovered": 1,
-    "documents": 83,
-    "funds_loaded": 155,
+    "documents": 168,
+    "funds_loaded": 171,
     "unmatched": 1,
-    "errors": 217,
+    "errors": 138,
     "market_caps": 5427
   },
   "ter": {
@@ -274,8 +276,8 @@ Checked 2026-10-03T18:25:04.153901Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 183,
-    "loaded": 171,
+    "eligible": 196,
+    "loaded": 184,
     "missing": 12
   },
   "factsheets": {
@@ -283,8 +285,8 @@ Checked 2026-10-03T18:25:04.153901Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 153,
+    "as_of": "2026-10-13",
+    "candidates": 158,
     "scored": 86
   }
 }
@@ -293,7 +295,7 @@ Checked 2026-10-03T18:25:04.153901Z. Counts include plan and option variants.
 ## Outstanding source and calculation gaps
 
 - NAV source checks queued: 212 records; daily retry rotates oldest checked first
-- portfolios: 217 source errors (see portfolio source job)
+- portfolios: 138 source errors (see portfolio source job)
 - Category references remain provisional; official scheme benchmark verification is not inferred from data presence.
 - Debt credit quality, duration and liquidity; passive AUM/liquidity; hybrid allocation stability still have unimplemented score components.
 - Short inception histories and small peer groups cannot be fixed by fabricating observations.
@@ -306,7 +308,11 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 |---|---|---|---|
 | 100119 | HDFC Balanced Advantage Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 100124 | HDFC Medium to Long Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 100868 | HDFC Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 100872 | HDFC Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 100874 | HDFC Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 100875 | HDFC Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 100876 | HDFC Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 100878 | HDFC Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 100881 | HDFC Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 100900 | HDFC Children's Fund | Portfolio older than 60 days; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
@@ -323,6 +329,8 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 101979 | HDFC ELSS - Tax Saver Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 101989 | HDFC Medium Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 101993 | HDFC Money Market Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 101996 | HDFC Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 101997 | HDFC Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 102000 | HDFC Large Cap Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 102147 | HDFC Conservative Hybrid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 102452 | HDFC Ultra Short to Short Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
@@ -358,7 +366,13 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 119069 | HDFC Medium to Long Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119075 | HDFC Dynamic Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119081 | HDFC Medium Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 119088 | HDFC Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119089 | HDFC Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119090 | HDFC Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119091 | HDFC Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119092 | HDFC Money Market Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 119109 | HDFC Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119110 | HDFC Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119116 | HDFC Gilt Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119118 | HDFC Conservative Hybrid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 119128 | HDFC Equity Savings Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
@@ -696,6 +710,7 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 153097 | HDFC Nifty India Digital Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 153264 | HDFC Nifty100 Quality 30 Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 153265 | HDFC Nifty100 Quality 30 Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
+| 153403 | HDFC NIFTY 1D Rate Liquid ETF | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 153404 | HDFC Nifty Top 20 Equal Weight Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 153405 | HDFC Nifty Top 20 Equal Weight Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 153517 | HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
@@ -719,7 +734,8 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 154504 | HDFC Nifty Metal ETF | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 154505 | HDFC Nifty Metal ETF FOF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 154506 | HDFC Nifty Metal ETF FOF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
-| 154750 | HDFC BSE REITS and Commercial Real Estate Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
-| 154751 | HDFC BSE REITS and Commercial Real Estate Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
-| 154752 | HDFC BSE REITS and Commercial Real Estate Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
-| 154753 | HDFC BSE REITS and Commercial Real Estate Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
+| 154750 | HDFC BSE REITS and Commercial Real Estate Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
+| 154751 | HDFC BSE REITS and Commercial Real Estate Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
+| 154752 | HDFC BSE REITS and Commercial Real Estate Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
+| 154753 | HDFC BSE REITS and Commercial Real Estate Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
+| 154765 | HDFC FTSE India Equity ETF | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |

@@ -1,15 +1,16 @@
 # Baroda BNP Paribas Mutual Fund — data audit
 
-Checked 2026-10-03T18:46:17.980173Z. Counts include plan and option variants.
+Checked 2026-10-14T16:51:34.143480Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 100 | 100 |
-| nav present | 99 | 99 |
-| nav recent | 91 | 91 |
-| portfolio present | 86 | 94 |
-| portfolio valid | 86 | 94 |
-| ter present | 88 | 88 |
+| active | 118 | 118 |
+| nav present | 117 | 117 |
+| nav recent | 109 | 109 |
+| portfolio present | 112 | 112 |
+| portfolio valid | 112 | 112 |
+| factsheet present | 0 | 0 |
+| ter present | 100 | 100 |
 | scored | 32 | 32 |
 
 ## Sync results
@@ -57,8 +58,8 @@ Checked 2026-10-03T18:46:17.980173Z. Counts include plan and option variants.
     "sources_checked": 1,
     "sources_discovered": 1,
     "documents": 1,
-    "funds_loaded": 94,
-    "unmatched": 3,
+    "funds_loaded": 112,
+    "unmatched": 2,
     "errors": 0,
     "market_caps": 5427
   },
@@ -68,8 +69,8 @@ Checked 2026-10-03T18:46:17.980173Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 90,
-    "loaded": 88,
+    "eligible": 102,
+    "loaded": 100,
     "missing": 2
   },
   "factsheets": {
@@ -77,8 +78,8 @@ Checked 2026-10-03T18:46:17.980173Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 80,
+    "as_of": "2026-10-13",
+    "candidates": 84,
     "scored": 32
   }
 }
@@ -98,8 +99,13 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | Code | Fund | Data gaps | Score reasons |
 |---|---|---|---|
 | 101187 | BARODA BNP PARIBAS GILT FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 101407 | BARODA BNP PARIBAS LIQUID FUND | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 101408 | BARODA BNP PARIBAS LIQUID FUND | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 101409 | BARODA BNP PARIBAS LIQUID FUND | Source NAV is stale; verify whether option still publishes NAV; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 102020 | Baroda BNP Paribas Multi Cap Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
+| 111704 | BARODA BNP PARIBAS LIQUID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 111705 | BARODA BNP PARIBAS LIQUID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 111707 | BARODA BNP PARIBAS LIQUID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 113036 | Baroda BNP Paribas Short Term Fund (the scheme has 2 segregated portfolios) | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 116803 | BARODA BNP PARIBAS LIQUID FUND | NAV history missing; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 117549 | Baroda BNP Paribas Banking and Financial Services Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
@@ -107,6 +113,9 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 119341 | BARODA BNP PARIBAS GILT FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119354 | Baroda BNP Paribas Multi Cap Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 119400 | Baroda BNP Paribas Short Term Fund (the scheme has 2 segregated portfolios) | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 119414 | BARODA BNP PARIBAS LIQUID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119415 | BARODA BNP PARIBAS LIQUID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 119416 | BARODA BNP PARIBAS LIQUID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 139344 | BARODA BNP PARIBAS LIQUID FUND | Source NAV is stale; verify whether option still publishes NAV; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 142245 | BARODA BNP PARIBAS LIQUID FUND | Source NAV is stale; verify whether option still publishes NAV; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 142246 | BARODA BNP PARIBAS LIQUID FUND | Source NAV is stale; verify whether option still publishes NAV; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -116,6 +125,12 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 143508 | Baroda BNP Paribas Ultra Short Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 145387 | Baroda BNP Paribas Balanced Advantage Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 145396 | Baroda BNP Paribas Balanced Advantage Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
+| 147193 | Baroda BNP Paribas Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 147194 | Baroda BNP Paribas Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147195 | Baroda BNP Paribas Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147196 | Baroda BNP Paribas Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 147197 | Baroda BNP Paribas Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147198 | Baroda BNP Paribas Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 147377 | Baroda BNP Paribas Money Market Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 147382 | Baroda BNP Paribas Money Market Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 147494 | Baroda BNP Paribas Equity Savings Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 10 comparable peers; Score component not available: consistency; Score component not available: downside_risk; Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
@@ -124,6 +139,10 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 148474 | Baroda BNP Paribas Large and Mid Cap fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 149140 | Baroda BNP Paribas Business Cycle Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 149141 | Baroda BNP Paribas Business Cycle Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
+| 149988 | Baroda BNP Paribas Overnight Fund | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149989 | Baroda BNP Paribas Overnight Fund | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149990 | Baroda BNP Paribas Overnight Fund | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149991 | Baroda BNP Paribas Overnight Fund | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 150156 | Baroda BNP Paribas ELSS Tax Saver Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 150159 | Baroda BNP Paribas ELSS Tax Saver Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 150160 | BARODA BNP PARIBAS ULTRA SHORT TO SHORT TERM FUND | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |

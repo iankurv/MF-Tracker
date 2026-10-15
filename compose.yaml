@@ -57,15 +57,6 @@ services:
     restart: "no"
     depends_on:
       migrate: {condition: service_completed_successfully}
-  audit:
-    <<: *backend
-    profiles: [audit]
-    command: python -u -m app.sync_jobs audit --all --sync --queue --resume --months 12 --nav-limit 5 --output-dir /reports
-    environment: *env
-    volumes: [./AMC_AUDITS:/reports]
-    restart: on-failure
-    depends_on:
-      migrate: {condition: service_completed_successfully}
   web:
     build: ./frontend
     restart: unless-stopped

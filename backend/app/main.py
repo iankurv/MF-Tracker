@@ -10,7 +10,7 @@ from app.score_sync import VERSION as SCORE_VERSION, shortlist_evidence
 from app.active_equity import canonical_category, canonical_plan, category_label, is_growth
 from app.portfolio_engine import base_scheme_name, portfolio_history, portfolio_overlap
 from app.queries import latest_scores
-from app.sync_jobs import JOBS
+from app.sync_jobs import JOBS, job_mode
 app=FastAPI(title="MF Tracker",version="1.0")
 from app.benchmark_api import router as benchmark_router, mapped_benchmark
 app.include_router(benchmark_router)
@@ -127,6 +127,7 @@ def sync_progress():
         sources=[]
         for name in JOBS:
             job=db.get(Job,name); state=db.get(SyncState,name)
+            mode=job_mode(name)
             next_run=state.next_request if state else None
             if name=="current" and job and job.last_success and job.last_success>=daily_slot(now):
                 scheduled=daily_slot(now)+timedelta(days=1)
@@ -135,6 +136,7 @@ def sync_progress():
                 retry=db.scalar(select(func.min(Fund.retry_after)).where(Fund.active.is_(True),or_(Fund.history_checked.is_(None),Fund.history_checked<now-timedelta(days=30)),Fund.retry_after>now))
                 if retry: next_run=max(next_run,retry) if next_run else retry
             sources.append({"name":name,"label":JOBS[name][1],"running":JOBS[name][0] in locks,
+                "mode":mode,"setup_complete":bool(mode=="setup" and job and job.last_success),
                 "started_at":utc(job.started_at) if job else None,"finished_at":utc(job.finished_at) if job else None,
                 "last_success":utc(job.last_success) if job else None,
                 "error":job.last_error if job else None,"failures":state.failures if state else 0,
@@ -157,7 +159,8 @@ def detail(code:str):
         portfolios=list(db.scalars(select(Disclosure).where(Disclosure.code==code,Disclosure.kind=='portfolio').order_by(Disclosure.day.desc()).limit(13)))
         portfolio=dict(portfolios[0].data) if portfolios else None
         if portfolio: portfolio['history']=portfolio_history([row.data for row in portfolios])
-        return {**serial(fund,latest_score(db,code)),"nav":[{"date":str(d),"value":v} for d,v in rows],"benchmark":benchmark,"research":research,"portfolio":portfolio}
+        ter=db.scalar(select(Disclosure).where(Disclosure.code==code,Disclosure.kind=='ter').order_by(Disclosure.day.desc(),Disclosure.id.desc()).limit(1))
+        return {**serial(fund,latest_score(db,code)),"nav":[{"date":str(d),"value":v} for d,v in rows],"benchmark":benchmark,"research":research,"portfolio":portfolio,"expense_ratio":{"value":ter.data.get("ter"),"as_of":str(ter.day)} if ter else None}
 
 @app.get('/api/portfolio-overlap/{left}/{right}')
 def overlap(left:str,right:str):

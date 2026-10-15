@@ -25,6 +25,15 @@ JOBS = {
     'amc_audits': (582919, 'Queued AMC maintenance'),
     'audit': (582920, 'Selected AMC audit'),
 }
+BOOTSTRAP_JOBS = ('bootstrap_1m', 'bootstrap_5y')
+DAILY_RESEARCH_JOBS = ('benchmarks_5y', 'portfolios', 'ter', 'active_equity_scores', 'amc_audits')
+AUTOMATIC_JOBS = ('current', 'history', *DAILY_RESEARCH_JOBS)
+
+
+def job_mode(name):
+    return 'setup' if name in BOOTSTRAP_JOBS else 'automatic' if name in AUTOMATIC_JOBS else 'manual'
+
+
 RESEARCH_JOBS = {'benchmarks_5y', 'portfolios', 'ter', 'active_equity_scores', 'amc_audits', 'audit'}
 
 @contextmanager
@@ -120,6 +129,9 @@ def _execute(name, options):
 
 def run_sync_job(name, due_only=False, **options):
     if name not in JOBS: raise ValueError('Unknown sync job: ' + name)
+    if name == 'ter' and due_only:
+        # A daily refresh must see within-month changes, including IDCW plans.
+        options.update(refresh=True, all_options=True)
     scheduled = due_only or name in ('current', 'history', 'bootstrap_1m', 'bootstrap_5y')
     if scheduled:
         with Session() as db:

@@ -1,15 +1,16 @@
 # Aditya Birla Sun Life Mutual Fund — data audit
 
-Checked 2026-10-03T18:13:16.105024Z. Counts include plan and option variants.
+Checked 2026-10-14T16:32:17.919875Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 195 | 195 |
-| nav present | 195 | 195 |
-| nav recent | 187 | 187 |
+| active | 212 | 212 |
+| nav present | 212 | 212 |
+| nav recent | 204 | 204 |
 | portfolio present | 0 | 0 |
 | portfolio valid | 0 | 0 |
-| ter present | 169 | 169 |
+| factsheet present | 0 | 0 |
+| ter present | 185 | 185 |
 | scored | 77 | 77 |
 
 ## Sync results
@@ -18,35 +19,35 @@ Checked 2026-10-03T18:13:16.105024Z. Counts include plan and option variants.
 {
   "metadata_corrected": 0,
   "nav_deferred": [
-    "149017",
-    "149018",
-    "149062"
+    "149065",
+    "149015",
+    "149016"
   ],
   "nav_rechecks": [
     {
+      "code": "149017",
+      "observations": 1153,
+      "source_end": "2026-07-09"
+    },
+    {
+      "code": "149018",
+      "observations": 1153,
+      "source_end": "2026-07-09"
+    },
+    {
+      "code": "149062",
+      "observations": 1165,
+      "source_end": "2026-07-27"
+    },
+    {
       "code": "149063",
-      "observations": 1172,
+      "observations": 1165,
       "source_end": "2026-07-27"
     },
     {
       "code": "149064",
-      "observations": 1172,
+      "observations": 1165,
       "source_end": "2026-07-27"
-    },
-    {
-      "code": "149065",
-      "observations": 1172,
-      "source_end": "2026-07-27"
-    },
-    {
-      "code": "149015",
-      "observations": 1160,
-      "source_end": "2026-07-09"
-    },
-    {
-      "code": "149016",
-      "observations": 1160,
-      "source_end": "2026-07-09"
     }
   ],
   "portfolios": {
@@ -66,8 +67,8 @@ Checked 2026-10-03T18:13:16.105024Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 169,
-    "loaded": 169,
+    "eligible": 185,
+    "loaded": 185,
     "missing": 0
   },
   "factsheets": {
@@ -75,8 +76,8 @@ Checked 2026-10-03T18:13:16.105024Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 139,
+    "as_of": "2026-10-13",
+    "candidates": 143,
     "scored": 77
   }
 }
@@ -98,6 +99,9 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 |---|---|---|---|
 | 100033 | Aditya Birla Sun Life Large & Mid Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 100038 | Aditya Birla Sun Life Medium to Long Term Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 100046 | Aditya Birla Sun Life Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 100047 | Aditya Birla Sun Life Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 100051 | Aditya Birla Sun Life Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 100058 | Aditya Birla Sun Life Gilt Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 100064 | Aditya Birla Sun Life MNC Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 101314 | Aditya Birla Sun Life Nifty 50 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
@@ -117,6 +121,7 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 103192 | Aditya Birla Sun Life Ultra short to short term Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 103309 | Aditya Birla Sun Life Focused Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 103476 | Aditya Birla Sun Life Infrastructure Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
+| 103885 | Aditya Birla Sun Life Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 105804 | Aditya Birla Sun Life Small Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 106873 | Aditya Birla Sun Life International Equity Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 107745 | Aditya Birla Sun Life ELSS Tax Saver Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
@@ -144,6 +149,10 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 119550 | Aditya Birla Sun Life Banking & PSU Debt Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119556 | Aditya Birla Sun Life Small Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 119564 | Aditya Birla Sun Life Focused Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
+| 119568 | Aditya Birla Sun Life Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 119569 | Aditya Birla Sun Life Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119570 | Aditya Birla Sun Life Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119571 | Aditya Birla Sun Life Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 119591 | Aditya Birla Sun Life Consumption Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 119605 | Aditya Birla Sun Life Gilt Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119620 | Aditya Birla Sun Life Midcap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
@@ -182,6 +191,14 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 134383 | Aditya Birla Sun Life Credit Risk Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 134387 | Aditya Birla Sun Life Credit Risk Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 139581 | Aditya Birla Sun Life BSE Sensex ETF | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145481 | ADITYA BIRLA SUN LIFE OVERNIGHT FUND | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 145482 | ADITYA BIRLA SUN LIFE OVERNIGHT FUND | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145483 | ADITYA BIRLA SUN LIFE OVERNIGHT FUND | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145485 | ADITYA BIRLA SUN LIFE OVERNIGHT FUND | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145486 | ADITYA BIRLA SUN LIFE OVERNIGHT FUND | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 145487 | ADITYA BIRLA SUN LIFE OVERNIGHT FUND | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145488 | ADITYA BIRLA SUN LIFE OVERNIGHT FUND | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145489 | ADITYA BIRLA SUN LIFE OVERNIGHT FUND | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 145881 | Aditya Birla Sun Life Nifty Next 50 ETF | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 146407 | ADITYA BIRLA SUN LIFE BAL BHAVISHYA YOJNA | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 146409 | ADITYA BIRLA SUN LIFE BAL BHAVISHYA YOJNA | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
@@ -252,6 +269,7 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 151309 | Aditya Birla Sun Life Multi Asset Allocation Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 10 comparable peers; Score component not available: consistency; Score component not available: downside_risk; Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 151427 | Aditya Birla Sun Life CRISIL IBX SDL Jun 2032 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
 | 151428 | Aditya Birla Sun Life CRISIL IBX SDL Jun 2032 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
+| 151533 | Aditya Birla Sun Life CRISIL Liquid Overnight ETF | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 151560 | Aditya Birla Sun Life Nifty SDL SEP 2027 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
 | 151562 | Aditya Birla Sun Life Nifty SDL SEP 2027 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
 | 151577 | Aditya Birla Sun Life Crisil IBX Gilt Apr 2028 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |

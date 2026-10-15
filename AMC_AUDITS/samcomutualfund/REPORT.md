@@ -1,15 +1,16 @@
 # Samco Mutual Fund — data audit
 
-Checked 2026-10-03T20:08:39.763686Z. Counts include plan and option variants.
+Checked 2026-10-14T18:28:39.526044Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 24 | 24 |
-| nav present | 24 | 24 |
-| nav recent | 24 | 24 |
+| active | 27 | 27 |
+| nav present | 27 | 27 |
+| nav recent | 27 | 27 |
 | portfolio present | 0 | 0 |
 | portfolio valid | 0 | 0 |
-| ter present | 24 | 24 |
+| factsheet present | 0 | 0 |
+| ter present | 26 | 26 |
 | scored | 6 | 6 |
 
 ## Sync results
@@ -35,8 +36,8 @@ Checked 2026-10-03T20:08:39.763686Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 24,
-    "loaded": 24,
+    "eligible": 26,
+    "loaded": 26,
     "missing": 0
   },
   "factsheets": {
@@ -44,8 +45,8 @@ Checked 2026-10-03T20:08:39.763686Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 24,
+    "as_of": "2026-10-14",
+    "candidates": 26,
     "scored": 6
   }
 }
@@ -66,6 +67,8 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 |---|---|---|---|
 | 149449 | Samco Flexi Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 149450 | Samco Flexi Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
+| 150631 | Samco Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 150632 | Samco Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
 | 150838 | Samco ELSS Tax Saver Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 150839 | Samco ELSS Tax Saver Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 151752 | Samco Active Momentum Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
@@ -76,6 +79,7 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 152587 | Samco Special Opportunities Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 152847 | Samco Multi Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 152848 | Samco Multi Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
+| 153021 | Samco Overnight Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 153090 | Samco Arbitrage Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 153091 | Samco Arbitrage Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 153092 | Samco Multi Asset Allocation Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: consistency; Score component not available: downside_risk; Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |

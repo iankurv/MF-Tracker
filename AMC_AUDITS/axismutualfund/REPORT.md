@@ -1,15 +1,16 @@
 # Axis Mutual Fund — data audit
 
-Checked 2026-10-03T18:53:27.128092Z. Counts include plan and option variants.
+Checked 2026-10-14T16:45:04.544087Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 173 | 173 |
-| nav present | 173 | 173 |
-| nav recent | 162 | 162 |
+| active | 191 | 191 |
+| nav present | 191 | 191 |
+| nav recent | 184 | 184 |
 | portfolio present | 0 | 0 |
 | portfolio valid | 0 | 0 |
-| ter present | 157 | 157 |
+| factsheet present | 187 | 187 |
+| ter present | 175 | 175 |
 | scored | 54 | 54 |
 
 ## Sync results
@@ -18,14 +19,15 @@ Checked 2026-10-03T18:53:27.128092Z. Counts include plan and option variants.
 {
   "metadata_corrected": 0,
   "nav_deferred": [
-    "154290",
-    "154292",
-    "151586",
     "151588",
-    "153050",
-    "153051"
+    "153050"
   ],
   "nav_rechecks": [
+    {
+      "code": "153051",
+      "observations": 444,
+      "source_end": "2026-09-11"
+    },
     {
       "code": "153172",
       "observations": 430,
@@ -37,14 +39,9 @@ Checked 2026-10-03T18:53:27.128092Z. Counts include plan and option variants.
       "source_end": "2026-09-11"
     },
     {
-      "code": "154240",
-      "observations": 69,
-      "source_end": "2026-06-11"
-    },
-    {
-      "code": "154241",
-      "observations": 69,
-      "source_end": "2026-06-11"
+      "code": "151586",
+      "observations": 815,
+      "source_end": "2026-07-30"
     }
   ],
   "nav_unavailable": [
@@ -70,16 +67,15 @@ Checked 2026-10-03T18:53:27.128092Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 163,
-    "loaded": 157,
-    "missing": 6
+    "eligible": 177,
+    "loaded": 175,
+    "missing": 2
   },
   "factsheets": {
-    "funds": 167,
+    "funds": 187,
     "source": "https://www.axismf.com/efactsheet/Aug-2026/index.html",
     "unmatched": [
       "AXIS SPECIAL SITUATIONS FUND",
-      "AXIS OVERNIGHT FUND",
       "AXIS CRISIL IBX 70:30 CPSE PLUS SDL AUGUST 2026 INDEX FUND",
       "AXIS CRISIL IBX SDL JUNE 2034 DEBT INDEX FUND",
       "AXIS NIFTY AAA BOND PLUS SDL APR 2026 50:50 ETF",
@@ -91,8 +87,8 @@ Checked 2026-10-03T18:53:27.128092Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 122,
+    "as_of": "2026-10-13",
+    "candidates": 128,
     "scored": 54
   }
 }
@@ -100,7 +96,7 @@ Checked 2026-10-03T18:53:27.128092Z. Counts include plan and option variants.
 
 ## Outstanding source and calculation gaps
 
-- NAV source checks queued: 6 records; daily retry rotates oldest checked first
+- NAV source checks queued: 2 records; daily retry rotates oldest checked first
 - portfolios: 1 source errors (see portfolio source job)
 - Category references remain provisional; official scheme benchmark verification is not inferred from data presence.
 - Debt credit quality, duration and liquidity; passive AUM/liquidity; hybrid allocation stability still have unimplemented score components.
@@ -112,10 +108,18 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 
 | Code | Fund | Data gaps | Score reasons |
 |---|---|---|---|
+| 112210 | Axis Liquid Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 112211 | Axis Liquid Fund | Portfolio not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 112212 | Axis Liquid Fund | Portfolio not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 112213 | Axis Liquid Fund | Portfolio not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 112214 | Axis Ultra Short to Short Term Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 112277 | Axis Large Cap Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 112323 | Axis ELSS- Tax Saver Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 112354 | Axis Short Term Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 112712 | Axis Liquid Fund | Portfolio not loaded; TER not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 112713 | Axis Liquid Fund | Portfolio not loaded; TER not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 112714 | Axis Liquid Fund | Portfolio not loaded; TER not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 112715 | Axis Liquid Fund | Portfolio not loaded; TER not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 112717 | Axis Ultra Short to Short Term Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 112721 | Axis Short Term Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 112924 | Axis Conservative Hybrid Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
@@ -128,6 +132,10 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 116894 | Axis Medium Term Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 117446 | Axis Banking and PSU Debt Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 117560 | Axis Focused Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
+| 120388 | Axis Liquid Fund | Portfolio not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 120389 | Axis Liquid Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 120390 | Axis Liquid Fund | Portfolio not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 120391 | Axis Liquid Fund | Portfolio not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 120438 | Axis Banking and PSU Debt Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 120447 | Axis Gilt Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 120451 | Axis Dynamic Term Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
@@ -167,6 +175,14 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 144759 | Axis Ultra Short Term Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 145110 | Axis Large & Mid Cap Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 145112 | Axis Large & Mid Cap Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
+| 146675 | Axis Overnight Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 146676 | Axis Overnight Fund | Portfolio not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 146677 | Axis Overnight Fund | Portfolio not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 146678 | Axis Overnight Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 146679 | Axis Overnight Fund | Portfolio not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 146680 | Axis Overnight Fund | Portfolio not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 146681 | Axis Overnight Fund | Portfolio not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 146682 | Axis Overnight Fund | Portfolio not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 147567 | Axis Money Market Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 147568 | Axis Money Market Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 147665 | Axis Nifty 100 Index Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
@@ -272,10 +288,6 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 154078 | Axis Gold and Silver Passive FOF | Portfolio not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 154170 | Axis BSE India Sector Leaders Index Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 154171 | Axis BSE India Sector Leaders Index Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
-| 154240 | Axis Fixed Maturity Plan - Series 129 (108 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 154241 | Axis Fixed Maturity Plan - Series 129 (108 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 154290 | Axis Fixed Maturity Plan - Series 130 (92 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 154292 | Axis Fixed Maturity Plan - Series 130 (92 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 154326 | Axis Nifty India Defence Index Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 154327 | Axis Nifty India Defence Index Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 154348 | Axis Nifty Capital Markets Index Fund | Portfolio not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
@@ -285,3 +297,5 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 154594 | Axis Nifty Energy Index Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 154597 | Axis Nifty Energy Index Fund | Portfolio not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 154627 | Axis Nifty Energy ETF | Portfolio not loaded; TER not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 154738 | Axis Nifty500 Low Volatility 50 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
+| 154739 | Axis Nifty500 Low Volatility 50 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |

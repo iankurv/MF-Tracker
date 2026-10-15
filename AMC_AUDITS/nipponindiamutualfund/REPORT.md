@@ -1,16 +1,17 @@
 # Nippon India Mutual Fund — data audit
 
-Checked 2026-10-03T19:51:01.363053Z. Counts include plan and option variants.
+Checked 2026-10-14T17:50:33.406340Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 1442 | 1442 |
-| nav present | 1442 | 1442 |
-| nav recent | 185 | 185 |
-| portfolio present | 202 | 783 |
-| portfolio valid | 202 | 783 |
-| ter present | 191 | 191 |
-| scored | 99 | 93 |
+| active | 1469 | 1469 |
+| nav present | 1469 | 1469 |
+| nav recent | 212 | 212 |
+| portfolio present | 812 | 812 |
+| portfolio valid | 812 | 812 |
+| factsheet present | 0 | 0 |
+| ter present | 218 | 218 |
+| scored | 94 | 89 |
 
 ## Sync results
 
@@ -18,51 +19,6 @@ Checked 2026-10-03T19:51:01.363053Z. Counts include plan and option variants.
 {
   "metadata_corrected": 0,
   "nav_deferred": [
-    "107900",
-    "107901",
-    "114251",
-    "114252",
-    "116670",
-    "116671",
-    "116932",
-    "116933",
-    "117222",
-    "117223",
-    "117339",
-    "117340",
-    "117561",
-    "117562",
-    "117600",
-    "117601",
-    "117704",
-    "117705",
-    "117778",
-    "117779",
-    "117794",
-    "117795",
-    "117796",
-    "117797",
-    "117813",
-    "117814",
-    "117848",
-    "117849",
-    "117966",
-    "117967",
-    "117975",
-    "117976",
-    "118024",
-    "118025",
-    "118222",
-    "118223",
-    "118804",
-    "120798",
-    "120799",
-    "120800",
-    "120802",
-    "121095",
-    "121096",
-    "121097",
-    "121098",
     "121177",
     "121178",
     "121180",
@@ -1269,31 +1225,73 @@ Checked 2026-10-03T19:51:01.363053Z. Counts include plan and option variants.
     "150752",
     "150754",
     "105660",
-    "105661"
+    "105661",
+    "100845",
+    "100848",
+    "100849",
+    "105662",
+    "105663",
+    "107900",
+    "107901",
+    "114251",
+    "114252",
+    "116670",
+    "116671",
+    "116932",
+    "116933",
+    "117222",
+    "117223",
+    "117339",
+    "117340",
+    "117561",
+    "117562",
+    "117600",
+    "117601",
+    "117704",
+    "117705",
+    "117778",
+    "117779",
+    "117794",
+    "117795",
+    "117796",
+    "117797",
+    "117813",
+    "117814",
+    "117848",
+    "117849",
+    "117966",
+    "117967",
+    "117975",
+    "117976",
+    "118024",
+    "118025",
+    "118222",
+    "118223",
+    "118804",
+    "120798",
+    "120799",
+    "120800"
   ],
-  "nav_rechecks": [
-    {
-      "code": "105662",
-      "observations": 1106,
-      "source_end": "2026-04-22"
-    },
-    {
-      "code": "105663",
-      "observations": 1106,
-      "source_end": "2026-04-22"
-    }
-  ],
+  "nav_rechecks": [],
   "nav_unavailable": [
     {
-      "code": "100845",
+      "code": "120802",
       "reason": "No historical NAVs in requested date range"
     },
     {
-      "code": "100848",
+      "code": "121095",
       "reason": "No historical NAVs in requested date range"
     },
     {
-      "code": "100849",
+      "code": "121096",
+      "reason": "No historical NAVs in requested date range"
+    },
+    {
+      "code": "121097",
+      "reason": "No historical NAVs in requested date range"
+    },
+    {
+      "code": "121098",
       "reason": "No historical NAVs in requested date range"
     }
   ],
@@ -1303,8 +1301,8 @@ Checked 2026-10-03T19:51:01.363053Z. Counts include plan and option variants.
     "sources_checked": 1,
     "sources_discovered": 1,
     "documents": 17,
-    "funds_loaded": 776,
-    "unmatched": 207,
+    "funds_loaded": 805,
+    "unmatched": 198,
     "errors": 0,
     "market_caps": 5427
   },
@@ -1314,8 +1312,8 @@ Checked 2026-10-03T19:51:01.363053Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 292,
-    "loaded": 191,
+    "eligible": 319,
+    "loaded": 218,
     "missing": 101
   },
   "factsheets": {
@@ -1323,9 +1321,9 @@ Checked 2026-10-03T19:51:01.363053Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 172,
-    "scored": 93
+    "as_of": "2026-10-13",
+    "candidates": 179,
+    "scored": 89
   }
 }
 ```
@@ -1346,9 +1344,18 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 100377 | Nippon India Growth Mid Cap Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 100380 | Nippon India Vision Large & Mid Cap Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 100387 | Nippon India Medium to Long Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
-| 100845 | Nippon India Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 100837 | Nippon India Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 100838 | Nippon India Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 100842 | Nippon India Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 100843 | Nippon India Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 100844 | Nippon India Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 100845 | Nippon India Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
 | 100848 | Nippon India Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 100849 | Nippon India Liquid Fund | Source NAV is stale; verify whether option still publishes NAV; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 100851 | Nippon India Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 100852 | Nippon India Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 100853 | Nippon India Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 100855 | Nippon India Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 100856 | Nippon India Corporate Bond Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 101161 | Nippon India Multi Cap Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 101262 | Nippon India Power & Infra Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
@@ -1377,6 +1384,7 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 109720 | Nippon India Gilt Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 111748 | Nippon India Ultra Short to Short Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 111753 | Nippon India Ultra Short to Short Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 112340 | Nippon India Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 112936 | Nippon India Aggressive Hybrid Fund (Existing Number of Segregated Portfolios - 2) | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability |
 | 112938 | Nippon India Credit Risk Fund (Existing Number of Segregated Portfolios - 1) | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 112939 | Nippon India Credit Risk Fund (Existing Number of Segregated Portfolios - 1) | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
@@ -1431,6 +1439,11 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 118687 | Nippon India Medium to Long Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 118691 | Nippon India Interval Fund-Quarterly Interval Fund Serie-II | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 118692 | Nippon India Focused Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
+| 118695 | Nippon India Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 118696 | Nippon India Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 118698 | Nippon India Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 118700 | Nippon India Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 118701 | Nippon India Liquid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 118709 | Nippon India Ultra Short to Short Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 118719 | Nippon India Money Market Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 118724 | Nippon India Consumption Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
@@ -1864,8 +1877,8 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 130651 | Reliance Capital Builder Fund- Series A | Source NAV is stale; verify whether option still publishes NAV; Portfolio older than 60 days; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 130652 | Reliance Capital Builder Fund- Series A | Source NAV is stale; verify whether option still publishes NAV; Portfolio older than 60 days; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 130653 | Reliance Capital Builder Fund- Series A | Source NAV is stale; verify whether option still publishes NAV; Portfolio older than 60 days; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
-| 130860 | Nippon India Japan Equity Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
-| 130863 | Nippon India Japan Equity Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
+| 130860 | Nippon India Japan Equity Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
+| 130863 | Nippon India Japan Equity Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 130874 | Reliance Fixed Horizon Fund XXVII- Series 3 | Source NAV is stale; verify whether option still publishes NAV; Portfolio older than 60 days; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 130875 | Reliance Fixed Horizon Fund XXVII- Series 3 | Source NAV is stale; verify whether option still publishes NAV; Portfolio older than 60 days; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 130876 | Reliance Fixed Horizon Fund XXVII- Series 3 | Source NAV is stale; verify whether option still publishes NAV; Portfolio older than 60 days; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -2207,11 +2220,12 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 140056 | Nippon India Dual Advantage Fixed Tenure Fund X- Plan A | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 140084 | Nippon India ETF Nifty 50 BeES | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
 | 140085 | Nippon India ETF Nifty Next 50 Junior BeES | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
+| 140086 | Nippon India ETF Nifty 1D Rate Liquid BeES | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
 | 140087 | Nippon India ETF Nifty Bank BeES | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
 | 140088 | Nippon India ETF Gold BeES | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 140089 | Nippon India ETF Nifty PSU Bank BeES | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
 | 140094 | Nippon India ETF Nifty 50 Shariah BeES | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
-| 140095 | Nippon India ETF Hang Seng BeES | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
+| 140095 | Nippon India ETF Hang Seng BeES | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 140102 | Nippon India ETF Nifty Infrastructure BeES | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
 | 140107 | CPSE ETF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
 | 140148 | Nippon India Dual Advantage Fixed Tenure Fund X- Plan B | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
@@ -2634,6 +2648,16 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 145788 | Nippon India Fixed Horizon Fund - XXXX - Series 6 | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 145789 | Nippon India Fixed Horizon Fund - XXXX - Series 6 | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 145790 | Nippon India Fixed Horizon Fund - XXXX - Series 6 | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145810 | Nippon India Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 145811 | Nippon India Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 145812 | Nippon India Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145823 | Nippon India Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145824 | Nippon India Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145825 | Nippon India Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145826 | Nippon India Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145827 | Nippon India Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145830 | Nippon India Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145833 | Nippon India Overnight Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 145879 | Nippon India Fixed Horizon Fund - XXXX - Series 7 | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 145880 | Nippon India Fixed Horizon Fund - XXXX - Series 7 | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 145914 | Nippon India Fixed Horizon Fund - XXXX - Series 8 | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -2717,8 +2741,8 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 149129 | Nippon India Fixed Maturity Plan - XLIII - Series 1 | Source NAV is stale; verify whether option still publishes NAV; Portfolio older than 60 days; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 149130 | Nippon India Fixed Maturity Plan - XLIII - Series 1 | Source NAV is stale; verify whether option still publishes NAV; Portfolio older than 60 days; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 149131 | Nippon India Fixed Maturity Plan - XLIII - Series 1 | Source NAV is stale; verify whether option still publishes NAV; Portfolio older than 60 days; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
-| 149328 | Nippon India Taiwan Equity Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
-| 149329 | Nippon India Taiwan Equity Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
+| 149328 | Nippon India Taiwan Equity Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
+| 149329 | Nippon India Taiwan Equity Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 149465 | Nippon India Nifty Auto ETF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
 | 149758 | Nippon India Silver ETF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
 | 149759 | Nippon India Silver ETF FOF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
@@ -2776,6 +2800,7 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 153601 | Nippon India Income Plus Arbitrage Active Fund of Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 153691 | Nippon India MNC Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 153693 | Nippon India MNC Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
+| 153725 | Nippon India Nifty 1D Rate Liquid ETF- Growth | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 153806 | Nippon India Nifty India Manufacturing Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 153809 | Nippon India Nifty India Manufacturing Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 153810 | Nippon India Nifty India Manufacturing ETF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
@@ -2783,5 +2808,5 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 154255 | Nippon India CRISIL-IBX Financial Services 9-12 Months Debt Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 154271 | Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 154274 | Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
-| 154646 | Nippon India Income Plus Arbitrage Omni Fund of Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 154649 | Nippon India Income Plus Arbitrage Omni Fund of Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 154646 | Nippon India Income Plus Arbitrage Omni Fund of Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 154649 | Nippon India Income Plus Arbitrage Omni Fund of Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |

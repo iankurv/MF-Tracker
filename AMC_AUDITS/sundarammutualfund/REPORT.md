@@ -1,16 +1,17 @@
 # Sundaram Mutual Fund — data audit
 
-Checked 2026-10-03T20:18:41.849193Z. Counts include plan and option variants.
+Checked 2026-10-14T18:03:32.391257Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 117 | 117 |
-| nav present | 117 | 117 |
-| nav recent | 89 | 89 |
+| active | 127 | 127 |
+| nav present | 127 | 127 |
+| nav recent | 99 | 99 |
 | portfolio present | 0 | 0 |
 | portfolio valid | 0 | 0 |
-| ter present | 59 | 81 |
-| scored | 37 | 39 |
+| factsheet present | 0 | 0 |
+| ter present | 91 | 91 |
+| scored | 39 | 39 |
 
 ## Sync results
 
@@ -18,6 +19,17 @@ Checked 2026-10-03T20:18:41.849193Z. Counts include plan and option variants.
 {
   "metadata_corrected": 0,
   "nav_deferred": [
+    "149745",
+    "100608",
+    "100781",
+    "109061",
+    "133322",
+    "133323",
+    "133324",
+    "133325",
+    "135681",
+    "135682",
+    "135683",
     "135684",
     "146953",
     "146954",
@@ -29,44 +41,33 @@ Checked 2026-10-03T20:18:41.849193Z. Counts include plan and option variants.
     "149659",
     "149663",
     "149665",
-    "149737",
-    "149738",
-    "149739",
-    "149740",
-    "149742",
-    "149744",
-    "149745",
-    "100608",
-    "100781",
-    "109061",
-    "133322",
-    "133323"
+    "149737"
   ],
   "nav_rechecks": [
     {
-      "code": "133324",
-      "observations": 864,
-      "source_end": "2025-03-26"
+      "code": "149738",
+      "observations": 856,
+      "source_end": "2024-09-13"
     },
     {
-      "code": "133325",
-      "observations": 864,
-      "source_end": "2025-03-26"
+      "code": "149739",
+      "observations": 856,
+      "source_end": "2024-09-13"
     },
     {
-      "code": "135681",
-      "observations": 1107,
-      "source_end": "2026-03-23"
+      "code": "149740",
+      "observations": 1102,
+      "source_end": "2025-06-27"
     },
     {
-      "code": "135682",
-      "observations": 1107,
-      "source_end": "2026-03-23"
+      "code": "149742",
+      "observations": 1102,
+      "source_end": "2025-06-27"
     },
     {
-      "code": "135683",
-      "observations": 1107,
-      "source_end": "2026-03-23"
+      "code": "149744",
+      "observations": 1102,
+      "source_end": "2025-06-27"
     }
   ],
   "portfolios": {
@@ -86,8 +87,8 @@ Checked 2026-10-03T20:18:41.849193Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 81,
-    "loaded": 81,
+    "eligible": 91,
+    "loaded": 91,
     "missing": 0
   },
   "factsheets": {
@@ -95,8 +96,8 @@ Checked 2026-10-03T20:18:41.849193Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 61,
+    "as_of": "2026-10-14",
+    "candidates": 65,
     "scored": 39
   }
 }
@@ -184,7 +185,13 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 146954 | Sundaram Overnight Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 146955 | Sundaram Overnight Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 146956 | Sundaram Overnight Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 146957 | Sundaram Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 146958 | Sundaram Overnight Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 146959 | Sundaram Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 146960 | Sundaram Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 146961 | Sundaram Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 146962 | Sundaram Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 146963 | Sundaram Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 146964 | Sundaram Overnight Fund | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 148504 | Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 148507 | Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
@@ -206,7 +213,11 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 149601 | Sundaram Aggressive Hybrid Fund (Formerly Known as Principal Hybrid Equity Fund) | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 149658 | Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 149659 | Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149660 | Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund) | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149661 | Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund) | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 149662 | Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund) | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 149663 | Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149664 | Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund) | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 149665 | Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 149667 | Sundaram Multi Cap Fund (Formerly Known as Principal Multi Cap Growth Fund) | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 149669 | Sundaram Multi Cap Fund (Formerly Known as Principal Multi Cap Growth Fund) | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |

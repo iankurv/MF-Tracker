@@ -1,15 +1,16 @@
 # Choice Mutual Fund — data audit
 
-Checked 2026-10-03T18:40:13.690313Z. Counts include plan and option variants.
+Checked 2026-10-14T16:45:38.064294Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 5 | 5 |
-| nav present | 5 | 5 |
-| nav recent | 5 | 5 |
+| active | 10 | 10 |
+| nav present | 10 | 10 |
+| nav recent | 10 | 10 |
 | portfolio present | 0 | 0 |
 | portfolio valid | 0 | 0 |
-| ter present | 5 | 5 |
+| factsheet present | 0 | 0 |
+| ter present | 10 | 10 |
 | scored | 0 | 0 |
 
 ## Sync results
@@ -35,8 +36,8 @@ Checked 2026-10-03T18:40:13.690313Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 5,
-    "loaded": 5,
+    "eligible": 10,
+    "loaded": 10,
     "missing": 0
   },
   "factsheets": {
@@ -44,8 +45,8 @@ Checked 2026-10-03T18:40:13.690313Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 5,
+    "as_of": "2026-10-13",
+    "candidates": 7,
     "scored": 0
   }
 }
@@ -69,3 +70,8 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 154302 | Choice Nifty 50 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 154303 | Choice Nifty Next 50 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 154304 | Choice Nifty Next 50 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
+| 154413 | Choice Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 154414 | Choice Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 154415 | Choice Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 154416 | Choice Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 154624 | Choice Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |

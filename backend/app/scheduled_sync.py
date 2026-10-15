@@ -4,10 +4,10 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from threading import Event
 import httpx
-from sqlalchemy import text
+from sqlalchemy import select, text
 from app.db import Session, engine
 from app.models import Job
-from app.sync_jobs import run_sync_job
+from app.sync_jobs import run_sync_job, BOOTSTRAP_JOBS, DAILY_RESEARCH_JOBS
 
 stopping = Event()
 research_due = Event()
@@ -43,19 +43,35 @@ def source_loop(source):
 
 def bootstrap_loop():
     while not stopping.is_set():
-        for name in ('bootstrap_1m', 'bootstrap_5y'):
+        try:
+            with Session() as db:
+                completed = set(db.scalars(select(Job.name).where(Job.name.in_(BOOTSTRAP_JOBS), Job.last_success.is_not(None))))
+        except Exception as exc:
+            print(f'Bootstrap checkpoint read: {exc}; retry scheduled', flush=True)
+            stopping.wait(30)
+            continue
+        pending = [name for name in BOOTSTRAP_JOBS if name not in completed]
+        if not pending:
+            bootstrap_attempted.set()
+            return
+        finished = True
+        for name in pending:
             if stopping.is_set(): return
             try:
                 result = run_sync_job(name, due_only=True)
                 if result['status'] == 'completed': research_due.set()
-            except Exception as exc: print(f'{name}: {exc}; retry from checkpoint', flush=True)
+                else: finished = False
+            except Exception as exc:
+                finished = False
+                print(f'{name}: {exc}; retry from checkpoint', flush=True)
         bootstrap_attempted.set()
+        if finished: continue
         stopping.wait(3600)
 
 
 def run_daily_research():
     # Expensive queued audits come last so they cannot postpone daily calculations.
-    for name in ('benchmarks_5y', 'portfolios', 'ter', 'active_equity_scores', 'amc_audits'):
+    for name in DAILY_RESEARCH_JOBS:
         if stopping.is_set(): return
         try:
             result = run_sync_job(name, due_only=True)

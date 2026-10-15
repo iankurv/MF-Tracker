@@ -1,14 +1,15 @@
 # Taurus Mutual Fund — data audit
 
-Checked 2026-10-03T20:27:18.964510Z. Counts include plan and option variants.
+Checked 2026-10-14T18:12:17.355163Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 20 | 20 |
-| nav present | 20 | 20 |
-| nav recent | 18 | 18 |
+| active | 18 | 18 |
+| nav present | 18 | 18 |
+| nav recent | 16 | 16 |
 | portfolio present | 0 | 0 |
 | portfolio valid | 0 | 0 |
+| factsheet present | 0 | 0 |
 | ter present | 16 | 16 |
 | scored | 16 | 16 |
 
@@ -55,7 +56,7 @@ Checked 2026-10-03T20:27:18.964510Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
+    "as_of": "2026-10-14",
     "candidates": 16,
     "scored": 16
   }
@@ -93,5 +94,3 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 118879 | Taurus Infrastructure Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 118881 | Taurus Nifty 50 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
 | 118883 | Taurus Flexi Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
-| 139617 | Taurus Unclaimed Dividend & Redemption Liability (Less than 3 yrs) | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 139618 | Taurus Investor Education Pool (Greater than 3 yrs) | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |

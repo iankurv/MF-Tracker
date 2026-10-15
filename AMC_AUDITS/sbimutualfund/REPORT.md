@@ -1,16 +1,17 @@
 # SBI Mutual Fund — data audit
 
-Checked 2026-10-03T20:05:55.255428Z. Counts include plan and option variants.
+Checked 2026-10-14T18:26:14.201638Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 231 | 231 |
-| nav present | 231 | 231 |
-| nav recent | 217 | 217 |
-| portfolio present | 173 | 185 |
-| portfolio valid | 121 | 185 |
-| ter present | 163 | 163 |
-| scored | 73 | 73 |
+| active | 253 | 253 |
+| nav present | 253 | 253 |
+| nav recent | 237 | 237 |
+| portfolio present | 203 | 203 |
+| portfolio valid | 203 | 203 |
+| factsheet present | 0 | 0 |
+| ter present | 207 | 207 |
+| scored | 75 | 75 |
 
 ## Sync results
 
@@ -18,20 +19,27 @@ Checked 2026-10-03T20:05:55.255428Z. Counts include plan and option variants.
 {
   "metadata_corrected": 0,
   "nav_deferred": [
+    "149825",
     "150458",
+    "149172",
+    "149174",
     "150459",
     "150460",
     "150461",
     "149042",
     "149043",
     "149044",
-    "149045",
-    "149145"
+    "149045"
   ],
   "nav_rechecks": [
     {
+      "code": "149145",
+      "observations": 1546,
+      "source_end": "2026-08-20"
+    },
+    {
       "code": "149147",
-      "observations": 1555,
+      "observations": 1546,
       "source_end": "2026-08-20"
     },
     {
@@ -48,11 +56,6 @@ Checked 2026-10-03T20:05:55.255428Z. Counts include plan and option variants.
       "code": "149824",
       "observations": 1404,
       "source_end": "2026-07-06"
-    },
-    {
-      "code": "149825",
-      "observations": 1404,
-      "source_end": "2026-07-06"
     }
   ],
   "portfolios": {
@@ -61,27 +64,36 @@ Checked 2026-10-03T20:05:55.255428Z. Counts include plan and option variants.
     "sources_checked": 1,
     "sources_discovered": 1,
     "documents": 2,
-    "funds_loaded": 185,
-    "unmatched": 36,
+    "funds_loaded": 203,
+    "unmatched": 17,
     "errors": 0,
     "market_caps": 5427
+  },
+  "ter": {
+    "month": "10-2026",
+    "requested_months": [
+      "10-2026",
+      "09-2026"
+    ],
+    "eligible": 241,
+    "loaded": 207,
+    "missing": 34
   },
   "factsheets": {
     "status": "adapter_required"
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 165,
-    "scored": 73
+    "as_of": "2026-10-14",
+    "candidates": 176,
+    "scored": 75
   }
 }
 ```
 
 ## Outstanding source and calculation gaps
 
-- NAV source checks queued: 9 records; daily retry rotates oldest checked first
-- ter: Server disconnected without sending a response.
+- NAV source checks queued: 11 records; daily retry rotates oldest checked first
 - Category references remain provisional; official scheme benchmark verification is not inferred from data presence.
 - Debt credit quality, duration and liquidity; passive AUM/liquidity; hybrid allocation stability still have unimplemented score components.
 - Short inception histories and small peer groups cannot be fixed by fabricating observations.
@@ -97,7 +109,8 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 100968 | SBI CONSERVATIVE HYBRID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 101001 | SBI GILT FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 101002 | SBI 10 YEAR CONSTANT MATURITY GILT FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 10 comparable peers; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
-| 101169 | SBI CHILDREN'S FUND - SAVINGS PLAN | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 101169 | SBI CHILDREN'S FUND - SAVINGS PLAN | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 101206 | SBI OVERNIGHT FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 101932 | SBI GILT FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 101934 | SBI GILT FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 102053 | SBI MEDIUM TERM FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
@@ -112,12 +125,19 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 102941 | SBI MIDCAP FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 103024 | SBI LARGE & MIDCAP FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 103034 | SBI MNC FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
+| 103140 | SBI OVERNIGHT FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 103145 | SBI COMMA FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 103215 | SBI FLEXICAP FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 103408 | SBI MULTI ASSET ALLOCATION FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 10 comparable peers; Score component not available: consistency; Score component not available: downside_risk; Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 103504 | SBI Large Cap Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 104457 | SBI Arbitrage Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability |
 | 104523 | SBI ESG Exclusionary Strategy Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
+| 105274 | SBI LIQUID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 105275 | SBI LIQUID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 105280 | SBI LIQUID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 105281 | SBI LIQUID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 105282 | SBI LIQUID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 105283 | SBI LIQUID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 105628 | SBI ELSS Tax Saver Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 106096 | SBI INFRASTRUCTURE FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 106212 | SBI Ultra Short to Short Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
@@ -126,7 +146,8 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 106231 | SBI SHORT TERM FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 111954 | SBI Gold ETF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 113099 | SBI PSU FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
-| 115676 | SBI GOLD FUND | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 114297 | SBI OVERNIGHT FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 115676 | SBI GOLD FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 119574 | SBI Arbitrage Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability |
 | 119598 | SBI Large Cap Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 119609 | SBI AGGRESSIVE HYBRID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability |
@@ -139,20 +160,27 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 119714 | SBI MEDIUM TO LONG TERM FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119716 | SBI MIDCAP FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 119718 | SBI FLEXICAP FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
-| 119719 | SBI CHILDREN'S FUND - SAVINGS PLAN | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 119719 | SBI CHILDREN'S FUND - SAVINGS PLAN | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 119721 | SBI LARGE & MIDCAP FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 119723 | SBI ELSS Tax Saver Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 119727 | SBI FOCUSED FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 119732 | SBI PSU FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
 | 119783 | SBI HEALTHCARE OPPORTUNITIES FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified |  |
-| 119788 | SBI GOLD FUND | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 119788 | SBI GOLD FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 119798 | SBI CREDIT RISK FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 119799 | SBI LIQUID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119800 | SBI LIQUID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 119804 | SBI LIQUID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119805 | SBI LIQUID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 119812 | SBI Ultra Short to Short Term Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119816 | SBI SHORT TERM FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119821 | SBI Money Market Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119824 | SBI MEDIUM TERM FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119827 | SBI NIFTY INDEX FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
 | 119828 | SBI ULTRA SHORT TERM FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 119831 | SBI OVERNIGHT FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119832 | SBI OVERNIGHT FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 119833 | SBI OVERNIGHT FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 119835 | SBI CONTRA FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 10 comparable peers; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 119839 | SBI CONSERVATIVE HYBRID FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 119843 | SBI MULTI ASSET ALLOCATION FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 10 comparable peers; Score component not available: consistency; Score component not available: downside_risk; Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
@@ -171,8 +199,8 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 134008 | SBI Nifty Bank ETF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
 | 134013 | SBI Nifty Next 50 ETF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
 | 134014 | SBI BSE 100 ETF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
-| 134643 | SBI EQUITY SAVINGS FUND | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
-| 134644 | SBI EQUITY SAVINGS FUND | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
+| 134643 | SBI EQUITY SAVINGS FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
+| 134644 | SBI EQUITY SAVINGS FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 135106 | SBI Nifty 50 ETF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
 | 139430 | SBI Nifty 10 yr Benchmark G-Sec ETF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
 | 140487 | SBI Long Term Advantage Fund - Series IV | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
@@ -193,22 +221,22 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 147248 | SBI Fixed Maturity Plan (FMP) - Series 6 (3668 Days) | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 148387 | SBI Fixed Maturity Plan (FMP) - Series 34 (3682 Days) | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 148389 | SBI Fixed Maturity Plan (FMP) - Series 34 (3682 Days) | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 148489 | SBI Children's Fund - Investment Plan | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 148490 | SBI Children's Fund - Investment Plan | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 148489 | SBI Children's Fund - Investment Plan | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 148490 | SBI Children's Fund - Investment Plan | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 148541 | SBI Nifty Private Bank ETF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
 | 148542 | SBI Nifty IT ETF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
 | 148543 | SBI Floating Interest Rates Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 148550 | SBI Floating Interest Rates Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
-| 148683 | SBI Retirement Benefit Fund - Aggressive Plan | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 148685 | SBI Retirement Benefit Fund - Aggressive Hybrid Plan | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 148688 | SBI Retirement Benefit Fund - Conservative Plan | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 148690 | SBI Retirement Benefit Fund - Conservative Hybrid Plan | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 148692 | SBI Retirement Benefit Fund - Conservative Hybrid Plan | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 148695 | SBI Retirement Benefit Fund - Aggressive Hybrid Plan | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 148696 | SBI Retirement Benefit Fund - Conservative Plan | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 148698 | SBI Retirement Benefit Fund - Aggressive Plan | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 148760 | SBI US Specific Equity Active FoF | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 148762 | SBI US Specific Equity Active FoF | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 148683 | SBI Retirement Benefit Fund - Aggressive Plan | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 148685 | SBI Retirement Benefit Fund - Aggressive Hybrid Plan | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 148688 | SBI Retirement Benefit Fund - Conservative Plan | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 148690 | SBI Retirement Benefit Fund - Conservative Hybrid Plan | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 148692 | SBI Retirement Benefit Fund - Conservative Hybrid Plan | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 148695 | SBI Retirement Benefit Fund - Aggressive Hybrid Plan | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 148696 | SBI Retirement Benefit Fund - Conservative Plan | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 148698 | SBI Retirement Benefit Fund - Aggressive Plan | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 148760 | SBI US Specific Equity Active FoF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 148762 | SBI US Specific Equity Active FoF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 148943 | SBI Nifty Next 50 Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
 | 148945 | SBI Nifty Next 50 Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
 | 149041 | SBI Nifty Consumption ETF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Score component not available: aum_liquidity |
@@ -220,8 +248,8 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 149134 | SBI Balanced Advantage Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 149145 | SBI Fixed Maturity Plan (FMP) - Series 49 (1823 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 149147 | SBI Fixed Maturity Plan (FMP) - Series 49 (1823 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 149172 | SBI Fixed Maturity Plan (FMP) - Series 50 (1843 Days) | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 149174 | SBI Fixed Maturity Plan (FMP) - Series 50 (1843 Days) | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 149172 | SBI Fixed Maturity Plan (FMP) - Series 50 (1843 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 149174 | SBI Fixed Maturity Plan (FMP) - Series 50 (1843 Days) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 149195 | SBI Fixed Maturity Plan (FMP) - Series 51 (1846 Days) | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 149197 | SBI Fixed Maturity Plan (FMP) - Series 51 (1846 Days) | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 149232 | SBI Fixed Maturity Plan (FMP) - Series 52 (1848 Days) | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
@@ -268,6 +296,7 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 151478 | SBI Dividend Yield Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 10 comparable peers; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 151765 | SBI BSE Sensex Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
 | 151769 | SBI BSE Sensex Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
+| 152168 | SBI NIFTY 1D Rate Liquid ETF - IDCW | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 152370 | SBI Nifty50 Equal Weight Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 152372 | SBI Nifty50 Equal Weight Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 152417 | SBI Energy Opportunities Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
@@ -293,16 +322,17 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 153432 | SBI BSE PSU BANK INDEX FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 153434 | SBI BSE PSU BANK INDEX FUND | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 153435 | SBI BSE PSU BANK ETF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
-| 153498 | SBI Income Plus Arbitrage Active FOF | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 153500 | SBI Income Plus Arbitrage Active FOF | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 153498 | SBI Income Plus Arbitrage Active FOF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 153500 | SBI Income Plus Arbitrage Active FOF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 153554 | SBI Nifty200 Quality 30 Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 153555 | SBI Nifty200 Quality 30 Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 153662 | SBI Nifty200 Momentum 30 Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 153663 | SBI Nifty200 Momentum 30 Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 153716 | SBI Nifty100 Low Volatility 30 Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 153718 | SBI Nifty100 Low Volatility 30 Index Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
-| 153831 | SBI Dynamic Asset Allocation Active FoF | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 153832 | SBI Dynamic Asset Allocation Active FoF | TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 153796 | SBI NIFTY 1D Rate Liquid ETF - Growth | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
+| 153831 | SBI Dynamic Asset Allocation Active FoF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 153832 | SBI Dynamic Asset Allocation Active FoF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 154175 | SBI Quality Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 154177 | SBI Quality Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 154237 | SBI Nifty Midcap 150 Momentum 50 ETF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Fewer than 36 aligned monthly returns; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
@@ -323,3 +353,7 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 154526 | SBI Nifty Midcap 150 Momentum 50 ETF FOF | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
 | 154615 | SBI Balanced Hybrid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: consistency; Score component not available: downside_risk; Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 154618 | SBI Balanced Hybrid Fund | Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: consistency; Score component not available: downside_risk; Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
+| 154758 | SBI Nifty200 Value 30 ETF FOF | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
+| 154759 | SBI Nifty200 Value 30 ETF FOF | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
+| 154760 | SBI Nifty200 Value 30 ETF FOF | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |
+| 154761 | SBI Nifty200 Value 30 ETF FOF | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: tracking; Score component not available: cost; Score component not available: aum_liquidity; Score component not available: operational_benchmark_fit |

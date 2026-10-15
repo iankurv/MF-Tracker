@@ -1,6 +1,6 @@
 # AlphaGrep Mutual Fund — data audit
 
-Checked 2026-10-03T18:13:50.683985Z. Counts include plan and option variants.
+Checked 2026-10-14T16:26:06.226672Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
@@ -9,6 +9,7 @@ Checked 2026-10-03T18:13:50.683985Z. Counts include plan and option variants.
 | nav recent | 6 | 6 |
 | portfolio present | 0 | 0 |
 | portfolio valid | 0 | 0 |
+| factsheet present | 0 | 0 |
 | ter present | 6 | 6 |
 | scored | 0 | 0 |
 
@@ -44,7 +45,7 @@ Checked 2026-10-03T18:13:50.683985Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
+    "as_of": "2026-10-13",
     "candidates": 4,
     "scored": 0
   }

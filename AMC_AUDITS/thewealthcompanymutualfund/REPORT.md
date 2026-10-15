@@ -1,15 +1,16 @@
 # The Wealth Company Mutual Fund — data audit
 
-Checked 2026-10-03T20:28:26.157043Z. Counts include plan and option variants.
+Checked 2026-10-14T18:13:10.355132Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 23 | 23 |
-| nav present | 23 | 23 |
-| nav recent | 23 | 23 |
+| active | 31 | 31 |
+| nav present | 31 | 31 |
+| nav recent | 31 | 31 |
 | portfolio present | 0 | 0 |
 | portfolio valid | 0 | 0 |
-| ter present | 23 | 23 |
+| factsheet present | 0 | 0 |
+| ter present | 31 | 31 |
 | scored | 0 | 0 |
 
 ## Sync results
@@ -25,7 +26,7 @@ Checked 2026-10-03T20:28:26.157043Z. Counts include plan and option variants.
     "sources_discovered": 1,
     "documents": 25,
     "funds_loaded": 0,
-    "unmatched": 11,
+    "unmatched": 23,
     "errors": 1,
     "market_caps": 5427
   },
@@ -35,8 +36,8 @@ Checked 2026-10-03T20:28:26.157043Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 23,
-    "loaded": 23,
+    "eligible": 31,
+    "loaded": 31,
     "missing": 0
   },
   "factsheets": {
@@ -44,8 +45,8 @@ Checked 2026-10-03T20:28:26.157043Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 21,
+    "as_of": "2026-10-14",
+    "candidates": 23,
     "scored": 0
   }
 }
@@ -66,6 +67,14 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 |---|---|---|---|
 | 153870 | The Wealth Company Flexi Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 153872 | The Wealth Company Flexi Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |
+| 153883 | The Wealth Company Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 153884 | The Wealth Company Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 153885 | The Wealth Company Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 153886 | The Wealth Company Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 153887 | The Wealth Company Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 153888 | The Wealth Company Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 153889 | The Wealth Company Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 153890 | The Wealth Company Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 153891 | The Wealth Company Arbitrage Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 153892 | The Wealth Company Arbitrage Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: allocation_stability; Score component not available: cost; Score component not available: portfolio_stewardship |
 | 153895 | THE WEALTH COMPANY ETHICAL FUND | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |

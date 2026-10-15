@@ -1,24 +1,26 @@
 {
   "amc": "Choice Mutual Fund",
-  "as_of": "2026-10-03T18:40:13.690313Z",
+  "as_of": "2026-10-14T16:45:38.064294Z",
   "summary": {
     "records": 10,
-    "active": 5,
-    "inactive": 5,
+    "active": 10,
+    "inactive": 0,
     "segments": {
-      "Others": 5
+      "Others": 5,
+      "Debt": 5
     },
-    "nav_present": 5,
-    "nav_recent": 5,
+    "nav_present": 10,
+    "nav_recent": 10,
     "portfolio_present": 0,
     "portfolio_valid": 0,
     "factsheet_present": 0,
-    "ter_present": 5,
+    "ter_present": 10,
     "scored": 0,
     "gap_counts": {
-      "Portfolio not loaded": 5,
-      "Official factsheet metadata not loaded": 5,
-      "Official scheme benchmark return series not verified": 5
+      "Portfolio not loaded": 10,
+      "Official factsheet metadata not loaded": 10,
+      "Official scheme benchmark return series not verified": 10,
+      "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns": 3
     }
   },
   "funds": [
@@ -30,14 +32,14 @@
       "segment": "Others",
       "plan": "Direct Plan",
       "option": "Growth",
-      "nav_count": 223,
+      "nav_count": 230,
       "nav_start": "2025-11-07",
-      "nav_end": "2026-10-01",
+      "nav_end": "2026-10-13",
       "portfolio_months": 0,
       "portfolio_date": null,
       "portfolio_total": null,
       "portfolio_source": null,
-      "ter_date": "2026-10-04",
+      "ter_date": "2026-10-14",
       "ter": 0.0051,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -62,7 +64,7 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 3,
+        "ter_observations": 9,
         "portfolio_dates": [],
         "invalid_portfolio_dates": []
       }
@@ -75,14 +77,14 @@
       "segment": "Others",
       "plan": "Direct Plan",
       "option": "Growth",
-      "nav_count": 119,
+      "nav_count": 126,
       "nav_start": "2026-04-09",
-      "nav_end": "2026-10-01",
+      "nav_end": "2026-10-13",
       "portfolio_months": 0,
       "portfolio_date": null,
       "portfolio_total": null,
       "portfolio_source": null,
-      "ter_date": "2026-10-04",
+      "ter_date": "2026-10-14",
       "ter": 0.0068000000000000005,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -106,7 +108,7 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 3,
+        "ter_observations": 9,
         "portfolio_dates": [],
         "invalid_portfolio_dates": []
       }
@@ -119,14 +121,14 @@
       "segment": "Others",
       "plan": "Regular Plan",
       "option": "Growth",
-      "nav_count": 119,
+      "nav_count": 126,
       "nav_start": "2026-04-09",
-      "nav_end": "2026-10-01",
+      "nav_end": "2026-10-13",
       "portfolio_months": 0,
       "portfolio_date": null,
       "portfolio_total": null,
       "portfolio_source": null,
-      "ter_date": "2026-10-04",
+      "ter_date": "2026-10-14",
       "ter": 0.0098,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -150,7 +152,7 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 3,
+        "ter_observations": 9,
         "portfolio_dates": [],
         "invalid_portfolio_dates": []
       }
@@ -163,14 +165,14 @@
       "segment": "Others",
       "plan": "Regular Plan",
       "option": "Growth",
-      "nav_count": 119,
+      "nav_count": 126,
       "nav_start": "2026-04-09",
-      "nav_end": "2026-10-01",
+      "nav_end": "2026-10-13",
       "portfolio_months": 0,
       "portfolio_date": null,
       "portfolio_total": null,
       "portfolio_source": null,
-      "ter_date": "2026-10-04",
+      "ter_date": "2026-10-14",
       "ter": 0.011200000000000002,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -194,7 +196,7 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 3,
+        "ter_observations": 9,
         "portfolio_dates": [],
         "invalid_portfolio_dates": []
       }
@@ -207,14 +209,14 @@
       "segment": "Others",
       "plan": "Direct Plan",
       "option": "Growth",
-      "nav_count": 119,
+      "nav_count": 126,
       "nav_start": "2026-04-09",
-      "nav_end": "2026-10-01",
+      "nav_end": "2026-10-13",
       "portfolio_months": 0,
       "portfolio_date": null,
       "portfolio_total": null,
       "portfolio_source": null,
-      "ter_date": "2026-10-04",
+      "ter_date": "2026-10-14",
       "ter": 0.0072,
       "reference": "NIFTY 500 TRI",
       "reference_verified": false,
@@ -238,7 +240,7 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 3,
+        "ter_observations": 9,
         "portfolio_dates": [],
         "invalid_portfolio_dates": []
       }
@@ -246,19 +248,19 @@
     {
       "code": "154413",
       "name": "Choice Overnight Fund",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Growth",
-      "nav_count": 77,
+      "nav_count": 85,
       "nav_start": "2026-07-06",
-      "nav_end": "2026-10-02",
+      "nav_end": "2026-10-13",
       "portfolio_months": 0,
       "portfolio_date": null,
       "portfolio_total": null,
       "portfolio_source": null,
-      "ter_date": "2026-10-02",
+      "ter_date": "2026-10-14",
       "ter": 0.0011,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -283,7 +285,7 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 2,
+        "ter_observations": 9,
         "portfolio_dates": [],
         "invalid_portfolio_dates": []
       }
@@ -291,19 +293,19 @@
     {
       "code": "154414",
       "name": "Choice Overnight Fund",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
       "segment": "Debt",
       "plan": "Regular Plan",
       "option": "Daily IDCW",
-      "nav_count": 77,
+      "nav_count": 85,
       "nav_start": "2026-07-06",
-      "nav_end": "2026-10-02",
+      "nav_end": "2026-10-13",
       "portfolio_months": 0,
       "portfolio_date": null,
       "portfolio_total": null,
       "portfolio_source": null,
-      "ter_date": "2026-10-02",
+      "ter_date": "2026-10-14",
       "ter": 0.0022,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -324,7 +326,7 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 1,
+        "ter_observations": 8,
         "portfolio_dates": [],
         "invalid_portfolio_dates": []
       }
@@ -332,19 +334,19 @@
     {
       "code": "154415",
       "name": "Choice Overnight Fund",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
       "segment": "Debt",
       "plan": "Regular Plan",
       "option": "Growth",
-      "nav_count": 77,
+      "nav_count": 85,
       "nav_start": "2026-07-06",
-      "nav_end": "2026-10-02",
+      "nav_end": "2026-10-13",
       "portfolio_months": 0,
       "portfolio_date": null,
       "portfolio_total": null,
       "portfolio_source": null,
-      "ter_date": "2026-10-02",
+      "ter_date": "2026-10-14",
       "ter": 0.0022,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -369,7 +371,7 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 2,
+        "ter_observations": 9,
         "portfolio_dates": [],
         "invalid_portfolio_dates": []
       }
@@ -377,19 +379,19 @@
     {
       "code": "154416",
       "name": "Choice Overnight Fund",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Daily IDCW",
-      "nav_count": 77,
+      "nav_count": 85,
       "nav_start": "2026-07-06",
-      "nav_end": "2026-10-02",
+      "nav_end": "2026-10-13",
       "portfolio_months": 0,
       "portfolio_date": null,
       "portfolio_total": null,
       "portfolio_source": null,
-      "ter_date": "2026-10-02",
+      "ter_date": "2026-10-14",
       "ter": 0.0011,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -410,7 +412,7 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 1,
+        "ter_observations": 8,
         "portfolio_dates": [],
         "invalid_portfolio_dates": []
       }
@@ -418,19 +420,19 @@
     {
       "code": "154624",
       "name": "Choice Overnight Fund",
-      "active": false,
+      "active": true,
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)",
       "segment": "Debt",
       "plan": "Direct Plan",
       "option": "Unclaimed Less than 3 years Redemption",
-      "nav_count": 44,
+      "nav_count": 52,
       "nav_start": "2026-08-13",
-      "nav_end": "2026-10-02",
+      "nav_end": "2026-10-13",
       "portfolio_months": 0,
       "portfolio_date": null,
       "portfolio_total": null,
       "portfolio_source": null,
-      "ter_date": "2026-10-02",
+      "ter_date": "2026-10-14",
       "ter": 0.0011,
       "reference": "NIFTY Composite G-sec Index",
       "reference_verified": false,
@@ -451,7 +453,7 @@
         "aum_present": false,
         "duration_present": false,
         "holdings_with_rating": 0,
-        "ter_observations": 1,
+        "ter_observations": 8,
         "portfolio_dates": [],
         "invalid_portfolio_dates": []
       }
@@ -466,22 +468,24 @@
   ],
   "before": {
     "records": 10,
-    "active": 5,
-    "inactive": 5,
+    "active": 10,
+    "inactive": 0,
     "segments": {
-      "Others": 5
+      "Others": 5,
+      "Debt": 5
     },
-    "nav_present": 5,
-    "nav_recent": 5,
+    "nav_present": 10,
+    "nav_recent": 10,
     "portfolio_present": 0,
     "portfolio_valid": 0,
     "factsheet_present": 0,
-    "ter_present": 5,
+    "ter_present": 10,
     "scored": 0,
     "gap_counts": {
-      "Portfolio not loaded": 5,
-      "Official factsheet metadata not loaded": 5,
-      "Official scheme benchmark return series not verified": 5
+      "Portfolio not loaded": 10,
+      "Official factsheet metadata not loaded": 10,
+      "Official scheme benchmark return series not verified": 10,
+      "IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns": 3
     }
   },
   "operations": {
@@ -504,8 +508,8 @@
         "10-2026",
         "09-2026"
       ],
-      "eligible": 5,
-      "loaded": 5,
+      "eligible": 10,
+      "loaded": 10,
       "missing": 0
     },
     "factsheets": {
@@ -513,12 +517,13 @@
     },
     "scores": {
       "version": "fund-universe-1.0-category-reference",
-      "as_of": "2026-10-02",
-      "candidates": 5,
+      "as_of": "2026-10-13",
+      "candidates": 7,
       "scored": 0
     }
   },
   "sync_errors": [
     "portfolios: 1 source errors (see portfolio source job)"
-  ]
+  ],
+  "raw_id": 10960
 }

@@ -1,15 +1,16 @@
 # WhiteOak Capital Mutual Fund — data audit
 
-Checked 2026-10-03T20:45:29.947714Z. Counts include plan and option variants.
+Checked 2026-10-14T18:19:46.070371Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 42 | 42 |
-| nav present | 42 | 42 |
-| nav recent | 42 | 42 |
+| active | 52 | 52 |
+| nav present | 52 | 52 |
+| nav recent | 52 | 52 |
 | portfolio present | 0 | 0 |
 | portfolio valid | 0 | 0 |
-| ter present | 42 | 42 |
+| factsheet present | 0 | 0 |
+| ter present | 52 | 52 |
 | scored | 12 | 12 |
 
 ## Sync results
@@ -35,8 +36,8 @@ Checked 2026-10-03T20:45:29.947714Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 42,
-    "loaded": 42,
+    "eligible": 52,
+    "loaded": 52,
     "missing": 0
   },
   "factsheets": {
@@ -44,8 +45,8 @@ Checked 2026-10-03T20:45:29.947714Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 42,
+    "as_of": "2026-10-14",
+    "candidates": 44,
     "scored": 12
   }
 }
@@ -64,6 +65,16 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 
 | Code | Fund | Data gaps | Score reasons |
 |---|---|---|---|
+| 145963 | WhiteOak Capital Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145964 | WhiteOak Capital Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145965 | WhiteOak Capital Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145966 | WhiteOak Capital Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145967 | WhiteOak Capital Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145968 | WhiteOak Capital Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 145969 | WhiteOak Capital Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145970 | WhiteOak Capital Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 145971 | WhiteOak Capital Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 145972 | WhiteOak Capital Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 147307 | WhiteOak Capital Ultra Short Term Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 147311 | WhiteOak Capital Ultra Short Term Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 150346 | WhiteOak Capital Flexi Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |

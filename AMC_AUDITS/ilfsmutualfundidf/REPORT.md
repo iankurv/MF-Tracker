@@ -1,6 +1,6 @@
 # IL&FS Mutual Fund (IDF) — data audit
 
-Checked 2026-10-03T19:14:38.962316Z. Counts include plan and option variants.
+Checked 2026-10-14T17:27:42.862883Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
@@ -9,6 +9,7 @@ Checked 2026-10-03T19:14:38.962316Z. Counts include plan and option variants.
 | nav recent | 3 | 3 |
 | portfolio present | 5 | 5 |
 | portfolio valid | 0 | 0 |
+| factsheet present | 0 | 0 |
 | ter present | 0 | 0 |
 | scored | 0 | 0 |
 
@@ -26,7 +27,7 @@ Checked 2026-10-03T19:14:38.962316Z. Counts include plan and option variants.
   "nav_rechecks": [
     {
       "code": "130567",
-      "observations": 11,
+      "observations": 10,
       "source_end": "2024-03-31"
     }
   ],
@@ -74,7 +75,7 @@ Checked 2026-10-03T19:14:38.962316Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
+    "as_of": "2026-10-13",
     "candidates": 0,
     "scored": 0
   }

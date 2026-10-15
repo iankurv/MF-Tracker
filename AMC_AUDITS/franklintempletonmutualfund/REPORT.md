@@ -1,15 +1,16 @@
 # Franklin Templeton Mutual Fund — data audit
 
-Checked 2026-10-03T18:06:20.599662Z. Counts include plan and option variants.
+Checked 2026-10-14T18:19:05.706456Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 196 | 196 |
-| nav present | 137 | 137 |
-| nav recent | 72 | 72 |
+| active | 221 | 221 |
+| nav present | 162 | 162 |
+| nav recent | 97 | 97 |
 | portfolio present | 0 | 0 |
 | portfolio valid | 0 | 0 |
-| ter present | 72 | 72 |
+| factsheet present | 0 | 0 |
+| ter present | 95 | 95 |
 | scored | 34 | 34 |
 
 ## Sync results
@@ -18,51 +19,6 @@ Checked 2026-10-03T18:06:20.599662Z. Counts include plan and option variants.
 {
   "metadata_corrected": 0,
   "nav_deferred": [
-    "101246",
-    "102441",
-    "107247",
-    "107248",
-    "107249",
-    "107250",
-    "107251",
-    "107252",
-    "109574",
-    "109575",
-    "109576",
-    "112304",
-    "112305",
-    "113135",
-    "116153",
-    "116154",
-    "118495",
-    "118496",
-    "118528",
-    "118529",
-    "118530",
-    "118552",
-    "118553",
-    "118554",
-    "118555",
-    "118560",
-    "118561",
-    "118562",
-    "118565",
-    "118566",
-    "118567",
-    "118568",
-    "147954",
-    "147955",
-    "147956",
-    "147957",
-    "147958",
-    "147959",
-    "147960",
-    "147961",
-    "147962",
-    "147963",
-    "147964",
-    "147965",
-    "147966",
     "147967",
     "147968",
     "147969",
@@ -136,33 +92,69 @@ Checked 2026-10-03T18:06:20.599662Z. Counts include plan and option variants.
     "100499",
     "100503",
     "100504",
-    "101232"
+    "101232",
+    "101236",
+    "101237",
+    "101238",
+    "101242",
+    "101244",
+    "101246",
+    "102441",
+    "107247",
+    "107248",
+    "107249",
+    "107250",
+    "107251",
+    "107252",
+    "109574",
+    "109575",
+    "109576",
+    "112304",
+    "112305",
+    "113135",
+    "116153",
+    "116154",
+    "118495",
+    "118496",
+    "118528",
+    "118529",
+    "118530",
+    "118552",
+    "118553",
+    "118554",
+    "118555",
+    "118560",
+    "118561",
+    "118562",
+    "118565",
+    "118566",
+    "118567",
+    "118568",
+    "147954",
+    "147955",
+    "147956",
+    "147957",
+    "147958",
+    "147959",
+    "147960",
+    "147961"
   ],
-  "nav_rechecks": [
-    {
-      "code": "101236",
-      "observations": 872,
-      "source_end": "2025-05-02"
-    },
-    {
-      "code": "101238",
-      "observations": 872,
-      "source_end": "2025-05-02"
-    },
-    {
-      "code": "101242",
-      "observations": 872,
-      "source_end": "2025-05-02"
-    },
-    {
-      "code": "101244",
-      "observations": 872,
-      "source_end": "2025-05-02"
-    }
-  ],
+  "nav_rechecks": [],
   "nav_unavailable": [
     {
-      "code": "101237",
+      "code": "147962",
+      "reason": "No historical NAVs in requested date range"
+    },
+    {
+      "code": "147963",
+      "reason": "No historical NAVs in requested date range"
+    },
+    {
+      "code": "147964",
+      "reason": "No historical NAVs in requested date range"
+    },
+    {
+      "code": "147965",
       "reason": "No historical NAVs in requested date range"
     }
   ],
@@ -183,17 +175,17 @@ Checked 2026-10-03T18:06:20.599662Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 123,
-    "loaded": 72,
-    "missing": 51
+    "eligible": 148,
+    "loaded": 95,
+    "missing": 53
   },
   "factsheets": {
     "status": "adapter_required"
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 72,
+    "as_of": "2026-10-14",
+    "candidates": 79,
     "scored": 34
   }
 }
@@ -202,6 +194,7 @@ Checked 2026-10-03T18:06:20.599662Z. Counts include plan and option variants.
 ## Outstanding source and calculation gaps
 
 - NAV source checks queued: 119 records; daily retry rotates oldest checked first
+- NAV 147966: Historical row 1: NAV must be finite and positive; date cannot be in the future
 - portfolios: 1 source errors (see portfolio source job)
 - Category references remain provisional; official scheme benchmark verification is not inferred from data presence.
 - Debt credit quality, duration and liquidity; passive AUM/liquidity; hybrid allocation stability still have unimplemented score components.
@@ -227,6 +220,12 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 100526 | Franklin India ELSS Tax Saver Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 100528 | Franklin India Corporate Bond Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 100536 | Franklin India Retirement Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 100537 | Franklin India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 100538 | Franklin India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 100541 | Franklin India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 100546 | Franklin India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 100547 | Franklin India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 100548 | Franklin India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 100550 | Franklin India Aggressive Hybrid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 100948 | Franklin India Conservative Hybrid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 101048 | Franklin India Floating Interest Rates Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
@@ -239,7 +238,9 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 101246 | Franklin India Short-Term Income Plan (no. of segregated portfolios- 3) | NAV history missing; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 101357 | Franklin India Money Market Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 101656 | Franklin India Dynamic Asset Allocation Active Fund of Funds | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
-| 102441 | Franklin India Liquid Fund- Institution | NAV history missing; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 102441 | Franklin India Liquid Fund- Institution | NAV history missing; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
+| 102442 | Franklin India Liquid Fund- Institution | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 102443 | Franklin India Liquid Fund- Institution | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 102883 | Franklin India Large & Mid Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 103151 | Franklin India Opportunities Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 103360 | Franklin India Small Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
@@ -300,13 +301,26 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 118568 | Franklin India Short-Term Income Plan (no. of segregated portfolios- 3) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 118569 | Franklin India Corporate Bond Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 118574 | Franklin India Conservative Hybrid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
+| 118577 | Franklin India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 118578 | Franklin India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 118579 | Franklin India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 118581 | Franklin India NSE Nifty 50 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
 | 129006 | Franklin India Banking & PSU Debt Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 10 comparable peers; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
 | 129008 | Franklin India Banking & PSU Debt Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 10 comparable peers; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
 | 132987 | Franklin India Income Plus Arbitrage Active Fund of Funds | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 132989 | Franklin India Income Plus Arbitrage Active Fund of Funds | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 139889 | Franklin India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 139890 | Franklin India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 139891 | Franklin India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 139892 | Franklin India Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 144461 | Franklin India Equity Savings Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 144466 | Franklin India Equity Savings Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
+| 147211 | Franklin India Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147212 | Franklin India Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147213 | Franklin India Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 147214 | Franklin India Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 147215 | Franklin India Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147216 | Franklin India Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 147954 | Franklin India Credit Risk Fund (No. of segregated portfolios-3) | NAV history missing; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 147955 | Franklin India Credit Risk Fund (No. of segregated portfolios-3) | NAV history missing; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 147956 | Franklin India Credit Risk Fund (No. of segregated portfolios-3) | NAV history missing; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -389,6 +403,10 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 148317 | Franklin India Short-Term Income Plan (no. of segregated portfolios- 3) | NAV history missing; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 148318 | Franklin India Short-Term Income Plan (no. of segregated portfolios- 3) | NAV history missing; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Fewer than 10 comparable peers; Score component not available: downside_stability; Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: cost; Score component not available: liquidity_stewardship |
 | 148319 | Franklin India Short-Term Income Plan (no. of segregated portfolios- 3) | NAV history missing; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149443 | Franklin India Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149444 | Franklin India Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149445 | Franklin India Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 149446 | Franklin India Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 150480 | Franklin India Balanced Advantage Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 150481 | Franklin India Balanced Advantage Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 152738 | Franklin India Multi Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Fewer than 36 aligned monthly returns; Score component not available: consistency; Score component not available: downside_risk; Score component not available: benchmark_adjusted; Score component not available: cost; Score component not available: portfolio_stewardship |

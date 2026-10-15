@@ -1,15 +1,16 @@
 # HSBC Mutual Fund — data audit
 
-Checked 2026-10-03T19:00:56.758840Z. Counts include plan and option variants.
+Checked 2026-10-14T17:04:34.768079Z. Counts include plan and option variants.
 
 | Data | Before | After |
 |---|---:|---:|
-| active | 151 | 151 |
-| nav present | 151 | 151 |
-| nav recent | 101 | 101 |
+| active | 175 | 175 |
+| nav present | 175 | 175 |
+| nav recent | 125 | 125 |
 | portfolio present | 0 | 0 |
 | portfolio valid | 0 | 0 |
-| ter present | 80 | 80 |
+| factsheet present | 0 | 0 |
+| ter present | 101 | 101 |
 | scored | 39 | 39 |
 
 ## Sync results
@@ -18,6 +19,11 @@ Checked 2026-10-03T19:00:56.758840Z. Counts include plan and option variants.
 {
   "metadata_corrected": 0,
   "nav_deferred": [
+    "139091",
+    "139092",
+    "139093",
+    "139363",
+    "139365",
     "139366",
     "141204",
     "141205",
@@ -57,34 +63,33 @@ Checked 2026-10-03T19:00:56.758840Z. Counts include plan and option variants.
     "146104",
     "146485",
     "146486",
-    "146487",
-    "146488",
-    "147149",
-    "147150",
-    "147151",
-    "147152"
+    "146487"
   ],
-  "nav_rechecks": [],
-  "nav_unavailable": [
+  "nav_rechecks": [
     {
-      "code": "139091",
-      "reason": "No historical NAVs in requested date range"
+      "code": "146488",
+      "observations": 140,
+      "source_end": "2022-05-04"
     },
     {
-      "code": "139092",
-      "reason": "No historical NAVs in requested date range"
+      "code": "147149",
+      "observations": 169,
+      "source_end": "2022-06-15"
     },
     {
-      "code": "139093",
-      "reason": "No historical NAVs in requested date range"
+      "code": "147150",
+      "observations": 169,
+      "source_end": "2022-06-15"
     },
     {
-      "code": "139363",
-      "reason": "No historical NAVs in requested date range"
+      "code": "147151",
+      "observations": 169,
+      "source_end": "2022-06-15"
     },
     {
-      "code": "139365",
-      "reason": "No historical NAVs in requested date range"
+      "code": "147152",
+      "observations": 169,
+      "source_end": "2022-06-15"
     }
   ],
   "portfolios": {
@@ -104,8 +109,8 @@ Checked 2026-10-03T19:00:56.758840Z. Counts include plan and option variants.
       "10-2026",
       "09-2026"
     ],
-    "eligible": 80,
-    "loaded": 80,
+    "eligible": 101,
+    "loaded": 101,
     "missing": 0
   },
   "factsheets": {
@@ -113,8 +118,8 @@ Checked 2026-10-03T19:00:56.758840Z. Counts include plan and option variants.
   },
   "scores": {
     "version": "fund-universe-1.0-category-reference",
-    "as_of": "2026-10-02",
-    "candidates": 68,
+    "as_of": "2026-10-13",
+    "candidates": 72,
     "scored": 39
   }
 }
@@ -140,8 +145,20 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 102262 | HSBC Conservative Hybrid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: allocation_stability; Score component not available: portfolio_stewardship |
 | 107988 | HSBC Global Emerging Markets Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 115116 | HSBC Brazil Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 118901 | HSBC Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 118902 | HSBC Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 118903 | HSBC Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 118904 | HSBC Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 118906 | HSBC Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 118907 | HSBC Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 118908 | HSBC Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 118909 | HSBC Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 120030 | HSBC Large Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 120035 | HSBC Brazil Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
+| 120037 | HSBC Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 120038 | HSBC Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 120039 | HSBC Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 120040 | HSBC Liquid Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 120043 | HSBC Global Emerging Markets Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Current score model does not support this plan/option/category |
 | 120046 | HSBC Flexi Cap Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 120059 | HSBC Medium to Long Term Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
@@ -206,6 +223,14 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 147150 | HSBC Fixed Term Series 140 (1147 days plan) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 147151 | HSBC Fixed Term Series 140 (1147 days plan) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 147152 | HSBC Fixed Term Series 140 (1147 days plan) | Source NAV is stale; verify whether option still publishes NAV; Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147287 | HSBC Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 147288 | HSBC Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147289 | HSBC Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147290 | HSBC Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
+| 147291 | HSBC Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147296 | HSBC Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147300 | HSBC Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 147301 | HSBC Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 147907 | HSBC Ultra Short Term Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 147908 | HSBC Ultra Short Term Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 147909 | HSBC Ultra Short Term Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
@@ -218,6 +243,10 @@ Full per-fund evidence, source URLs, dates and score reasons are in `audit.json`
 | 148411 | HSBC Focused Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: portfolio_stewardship |
 | 149963 | HSBC CRISIL IBX 50:50 Gilt Plus SDL Apr 2028 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
 | 149966 | HSBC CRISIL IBX 50:50 Gilt Plus SDL Apr 2028 Index Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: aum_liquidity |
+| 150499 | HSBC Overnight Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 150500 | HSBC Overnight Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 150501 | HSBC Overnight Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
+| 150502 | HSBC Overnight Fund | Portfolio not loaded; TER not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified; IDCW distribution-adjusted returns unavailable; NAV-only returns are not total returns | Current score model does not support this plan/option/category |
 | 150992 | HSBC Corporate Bond Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 150996 | HSBC Corporate Bond Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
 | 151013 | HSBC Gilt Fund | Portfolio not loaded; Official factsheet metadata not loaded; Official scheme benchmark return series not verified | Score component not available: credit_quality_concentration; Score component not available: duration_alignment; Score component not available: liquidity_stewardship |
