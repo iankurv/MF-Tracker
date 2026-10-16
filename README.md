@@ -13,6 +13,7 @@ The deployment contains PostgreSQL, a one-off migration service, FastAPI, a pers
 ## Current workflows
 
 - Fund explorer: fund-house/category/universe filters, return horizons, sortable research scores, watchlist and comparison.
+- Comparison reports: structured data-only analysis and optional AI commentary with per-fund pros/cons, score attribution and cited web context. Setup: [COMPARISON_REPORT.md](COMPARISON_REPORT.md).
 - Fund details: shared percentage-return charts, category references, rolling returns and risk metrics, dated holdings and portfolio quality.
 - Category shortlist: comparable Direct Growth funds with explicit evidence gates.
 - What-If portfolios: allocation analysis, same-month overlap, peer alternatives, historical scenarios and immutable saved revisions.

@@ -7,3 +7,5 @@ test('does not invent returns for no overlap',()=>assert.ok(compareSeries([fund(
 test('rejects IDCW NAV-only performance',()=>{const a=fund('a',[]);a.option='IDCW';assert.match(compareSeries([a,fund('b',[])]).error,/Growth/)});
 test('Cumulative follows Growth performance while mixed IDCW stays excluded',()=>{const a=fund('a',[['2021-01-01',100],['2022-01-01',120]]);a.option='Cumulative';const b={...a,code:'b',option:'Growth'};assert.ok(Math.abs(compareSeries([a,b]).rows[0].total-.2)<1e-10);a.option='Cumulative IDCW';assert.match(compareSeries([a,b]).error,/distribution/)});
 test('short periods have total return but no CAGR',()=>{const a=fund('a',[['2022-01-01',100],['2022-02-01',110]]);assert.equal(compareSeries([a,{...a,code:'b'}]).rows[0].cagr,null)});
+
+test('equivalent source category spellings use the canonical display category',()=>{const a=fund('a',[['2021-01-01',100],['2022-01-01',120]]);a.category='Equity Scheme - Small Cap Fund';a.category_display='Small Cap Fund';const b={...a,code:'b',category:'Equity Schemes - Small Cap Fund'};assert.equal(compareSeries([a,b]).mixed,false)});

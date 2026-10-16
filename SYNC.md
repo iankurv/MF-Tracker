@@ -158,3 +158,22 @@ The inactive `AMC_AUDITS/research_foundations/` archive is Git-ignored and remai
 on disk, alongside ignored local rollback backups. Keep Docker and its host awake
 for scheduled work; `restart: unless-stopped` restores running services after a
 Docker restart but does not turn on a sleeping or powered-off host.
+
+## Source-failure safeguards — 15 October 2026
+
+Queued AMC maintenance catches unexpected errors per house, preserves the previous
+checkpoint, records the failed attempt and continues to later houses. A failed
+house waits one day before retrying, even if it has never completed successfully.
+The scheduler and batch runner use the same per-house eligibility check.
+
+Workbook portfolio imports reject invalid weights, subtotal rows and totals
+outside the existing 95–105% validation range before replacing a disclosure.
+The downloaded evidence remains archived; valid previous snapshots remain in use.
+A fund is counted as loaded only after its workbook transaction commits.
+
+Verified 93 backend tests, including failure isolation, cooldown recovery, invalid
+portfolio preservation, valid corrections and rollback accounting. Three opt-in
+PostgreSQL tests were skipped in this pass (they passed on 14 October). No scoring
+formula, live financial record or source URL was changed by this hardening.
+HTTP access failures and unsupported AMC workbook layouts still need provider or
+adapter fixes; a retry schedule cannot guarantee every source will respond.

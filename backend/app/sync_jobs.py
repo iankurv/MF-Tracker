@@ -56,6 +56,12 @@ def job_lock(name):
             connection.commit()
 
 
+def amc_audit_due(job, now=None):
+    now = now or datetime.utcnow()
+    attempted = (job.finished_at or job.last_success) if job.last_error else job.last_success
+    return not attempted or attempted < now - timedelta(days=1 if job.last_error else 25)
+
+
 def is_due(db, name, now=None):
     now = now or datetime.utcnow()
     job = db.get(Job, name)
@@ -72,7 +78,7 @@ def is_due(db, name, now=None):
         current = db.get(Job, 'current')
         return bool(current and current.last_success and (not job or not job.last_success))
     if name == 'amc_audits':
-        return any(not j.last_success or j.last_success < now - timedelta(days=1 if j.last_error else 25)
+        return any(amc_audit_due(j, now)
                    for j in db.scalars(select(Job).where(Job.name.like('amc_audit_requested:%'))))
     if not job or not job.last_success or job.last_error:
         return True

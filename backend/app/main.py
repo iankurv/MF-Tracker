@@ -16,6 +16,19 @@ from app.benchmark_api import router as benchmark_router, mapped_benchmark
 app.include_router(benchmark_router)
 from app.whatif_api import router as whatif_router
 app.include_router(whatif_router)
+from app.comparison_report import ReportRequest, evidence as comparison_evidence, ai_report, config as report_config
+
+@app.get('/api/comparison/config')
+def comparison_config():
+    return report_config()
+
+@app.post('/api/comparison/report')
+def comparison_report(request: ReportRequest):
+    # Load trusted database records; the browser supplies only scheme IDs/options.
+    data=comparison_evidence([detail(code) for code in request.codes],request.period)
+    result=ai_report(data,request.web_search) if request.use_ai else {'status':'disabled','message':'Database analysis only. No AI or web request was made.'}
+    return {'evidence':data,'ai':result}
+
 Universe=Literal["","equity","debt","hybrid","index","etf","elss","international","gold_silver","multi_asset","cap"]
 SHORTLIST_CATEGORIES=('Large Cap Fund','Flexi Cap Fund','Large & Mid Cap Fund','Mid Cap Fund','Small Cap Fund')
 @app.get("/health")

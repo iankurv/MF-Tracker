@@ -342,6 +342,7 @@ def ingest_workbooks(db,client,links,funds,caps,cap_url,fallback_day=None):
     for fund in funds: by_name.setdefault(scheme_key(fund.name),[]).append(fund)
     loaded=set();documents=0;unmatched=[];errors=[]
     for index,url in enumerate(links,1):
+        document_loaded=set()
         try:
             headers={'User-Agent':'Mozilla/5.0','Referer':'https://www.invescomutualfund.com/'} if 'invescomutualfund.com' in url else {}
             response=client.get(url,headers=headers);response.raise_for_status()
@@ -354,6 +355,10 @@ def ingest_workbooks(db,client,links,funds,caps,cap_url,fallback_day=None):
                 if not matches: unmatched.append(parsed['scheme_name']);continue
                 day=parsed['as_of'] or fallback_day
                 if not day: unmatched.append(parsed['scheme_name']+' (missing date)');continue
+                issues=portfolio_issues({'holdings':parsed['holdings']})
+                if issues:
+                    errors.append(f"{url}: {parsed['scheme_name']}: {'; '.join(issues)}; existing snapshot retained")
+                    continue
                 for fund in matches:
                     data=calculate_portfolio(parsed['holdings'],caps,fund.category)
                     data['derivative_exposures']=parsed.get('derivative_exposures',[])
@@ -362,8 +367,9 @@ def ingest_workbooks(db,client,links,funds,caps,cap_url,fallback_day=None):
                     disclosure=db.scalar(select(Disclosure).where(Disclosure.code==fund.code,Disclosure.kind=='portfolio',Disclosure.day==day))
                     if disclosure: disclosure.source=url;disclosure.data=data
                     else: db.add(Disclosure(code=fund.code,day=day,source=url,kind='portfolio',data=data))
-                    loaded.add(fund.code)
+                    document_loaded.add(fund.code)
             db.commit()  # One complete workbook is a checkpoint; later source failures preserve it.
+            loaded.update(document_loaded)
         except Exception as exc:
             db.rollback();errors.append(f'{url}: {exc}')
         if index%10==0 or index==len(links): print(f'Portfolio files {index}/{len(links)}; {len(loaded)} fund records loaded; {len(errors)} source errors',flush=True)

@@ -27,5 +27,5 @@ export function compareSeries(funds, period='all') {
     const total=values.at(-1)/values[0]-1;
     return {code:f.code,name:f.name,plan:f.plan,option:f.option,growth,total,cagr:days>=365?Math.pow(1+total,365.25/days)-1:null,drawdown};
   });
-  return {dates,start,end,days,rows,mixed:new Set(funds.map(f=>f.category)).size>1||new Set(funds.map(f=>f.plan)).size>1};
+  return {dates,start,end,days,rows,mixed:new Set(funds.map(f=>f.category_display||f.category)).size>1||new Set(funds.map(f=>f.plan)).size>1};
 }

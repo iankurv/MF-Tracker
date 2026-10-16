@@ -170,7 +170,7 @@ def run_audit(amc,sync=False,months=12,queue=False,nav_limit=20):
         report=audit(db,amc);report['before']=before['summary'];report['operations']=results;report['sync_errors']=errors
         raw=archive(db,'AMC-AUDIT:'+amc,json.dumps(report),errors)
         if queue or db.get(Job,name):
-            job=db.get(Job,name) or Job(name=name);job.last_success=datetime.utcnow();job.last_error='; '.join(errors) or None;db.add(job)
+            job=db.get(Job,name) or Job(name=name);job.finished_at=datetime.utcnow();job.last_success=job.finished_at;job.last_error='; '.join(errors) or None;db.add(job)
         db.commit();report['raw_id']=raw.id
     print(json.dumps({k:v for k,v in report.items() if k!='funds'},indent=2),flush=True)
     return report
@@ -194,13 +194,22 @@ def write_report(report,directory):
 
 
 def retry_requested_audits():
+    from app.sync_jobs import amc_audit_due
     with Session() as db:
-        requested=[j.name for j in db.scalars(select(Job).where(Job.name.like('amc_audit_requested:%'))) if not j.last_success or j.last_success<datetime.utcnow()-timedelta(days=1 if j.last_error else 25)]
+        requested=[j.name for j in db.scalars(select(Job).where(Job.name.like('amc_audit_requested:%')).order_by(Job.name)) if amc_audit_due(j)]
     errors=[]
     for name in requested:
-        report=run_audit(name.split(':',1)[1],sync=True,months=2,nav_limit=5)
-        errors.extend(report.get('sync_errors',[]))
-        if directory:=os.getenv('AMC_AUDIT_REPORT_DIR'): write_report(report,directory)
+        amc=name.split(':',1)[1]
+        try:
+            report=run_audit(amc,sync=True,months=2,nav_limit=5)
+            errors.extend(report.get('sync_errors',[]))
+            if directory:=os.getenv('AMC_AUDIT_REPORT_DIR'): write_report(report,directory)
+        except Exception as exc:
+            message=f'{amc}: {exc}'
+            errors.append(message)
+            with Session() as db:
+                job=db.get(Job,name);job.last_error=message;job.finished_at=datetime.utcnow();db.commit()
+            print(message+'; continuing to next house',flush=True)
     return {'houses':len(requested),'errors':errors}
 
 
