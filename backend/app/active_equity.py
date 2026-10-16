@@ -26,7 +26,10 @@ def canonical_plan(plan,name=''):
     if 'regular' in text: return 'Regular'
     return None
 
-def is_growth(option): return 'growth' in (option or '').lower()
+def is_growth(option):
+    # AMCs also label the reinvestment option Cumulative; IDCW still needs distributions.
+    text=(option or '').lower()
+    return bool(re.search(r'\b(?:growth|cumulative)\b',text) and not re.search(r'\b(?:idcw|dividend)\b',text))
 
 def is_active_equity(fund):
     return fund.segment=='Equity' and canonical_category(fund.category) is not None and canonical_plan(fund.plan,fund.name) is not None and is_growth(fund.option)

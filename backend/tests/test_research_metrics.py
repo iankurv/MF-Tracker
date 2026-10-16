@@ -23,4 +23,19 @@ class ResearchMetricsTests(unittest.TestCase):
         self.assertIsNone(result['sharpe'])
         self.assertAlmostEqual(result['max_drawdown'],-.1)
 
+    def test_rolling_multi_year_distributions(self):
+        fund=[]; benchmark=[]; fv=bv=100
+        for index in range(73):
+            year,month=2020+index//12,index%12+1
+            fund.append((date(year,month,28),fv)); benchmark.append((date(year,month,28),bv))
+            fv*=1.02; bv*=1.01
+        result=calculate_research(fund,benchmark)
+        for horizon in ('rolling_3y','rolling_5y'):
+            rolling=result[horizon]
+            self.assertIsNotNone(rolling)
+            self.assertGreater(rolling['observations'],0)
+            self.assertGreater(rolling['excess']['average'],0)
+            self.assertEqual(rolling['consistency'],1)
+            self.assertEqual(rolling['beat_rate'],1)
+
 if __name__=='__main__': unittest.main()

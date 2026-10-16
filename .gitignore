@@ -3,3 +3,12 @@ __pycache__/
 .env
 *.db
 
+# Local downloads, backups, and verification artifacts are not application source.
+tmp/
+AMC_AUDITS/research_foundations/
+# Worker-generated reports and progress; source evidence lives in the database.
+/AMC_AUDITS/*/audit.json
+/AMC_AUDITS/*/REPORT.md
+/AMC_AUDITS/**/batch_status.json
+/AMC_AUDITS/**/*.tmp
+.DS_Store

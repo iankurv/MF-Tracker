@@ -1,9 +1,13 @@
-import hashlib, math
+import hashlib, math, re
 from datetime import datetime, date
 from sqlalchemy import select, update
 from sqlalchemy.dialects.postgresql import insert
 from app.models import Fund, Nav, Raw, ExcludedFund
 from app.analytics import calculate
+from app.active_equity import is_growth
+def category_segment(category):
+    match=re.search(r'\b(Equity|Debt|Hybrid)\s+Schemes?\b',category or '',re.I)
+    return match.group(1).title() if match else next((s for s in ('Hybrid','Debt','Equity') if s.lower() in (category or '').lower()),'Others')
 def parse_amfi(text):
     records, errors = [], []
     header, amc, category = None, None, None
@@ -25,8 +29,8 @@ def parse_amfi(text):
             if (value is not None and (not math.isfinite(value) or value<0)) or day>date.today(): raise ValueError("Invalid NAV/date")
             name=fields[header.get("scheme name",header.get("nav name"))]
             plan=fields[header["plan"]] if "plan" in header else ("Direct" if "direct" in name.lower() else "Regular" if "regular" in name.lower() else "")
-            option=fields[header["option"]] if "option" in header else ("Growth" if "growth" in name.lower() else "IDCW" if "idcw" in name.lower() else "")
-            segment=next((s for s in ("Equity","Debt","Hybrid") if s.lower() in (category or "").lower()), "Others")
+            option=fields[header["option"]] if "option" in header else ("Growth" if "growth" in name.lower() else "Cumulative" if "cumulative" in name.lower() else "IDCW" if "idcw" in name.lower() else "")
+            segment=category_segment(category)
             records.append(dict(code=fields[0],name=name,plan=plan,option=option,category=category,amc=amc,segment=segment,day=day,value=value or None))
         except (ValueError, KeyError, IndexError) as exc: errors.append(str(exc))
     if not records: errors.append("No valid NAV records")
@@ -58,9 +62,14 @@ def import_amfi(db, text, source="AMFI", require_clean=False, existing_only=Fals
         records=[r for r in records if r["code"] not in excluded]
         for fund in funds.values(): fund["active"]=True
         funds={code:fund for code,fund in funds.items() if code not in excluded}
+        # A partial feed cannot establish that an omitted scheme is inactive.
+        # Validate the feed before changing the current universe.
+        if not errors:
+            db.execute(update(Fund).where(Fund.active.is_(True)).values(active=False))
     if not existing_only:
+        fund_values=list(funds.values())
         for offset in range(0,len(funds),500):
-            batch=list(funds.values())[offset:offset+500]
+            batch=fund_values[offset:offset+500]
             stmt=insert(Fund).values(batch)
             fields=["name","plan","option","category","amc","segment"]+(["active"] if mark_active else [])
             changes={k:getattr(stmt.excluded,k) for k in fields}
@@ -73,8 +82,7 @@ def import_amfi(db, text, source="AMFI", require_clean=False, existing_only=Fals
     return len(records)
 
 def import_current(db, text):
-    db.execute(update(Fund).values(active=False))
     return import_amfi(db,text,mark_active=True)
 def refresh_metrics(db, fund):
     rows=db.execute(select(Nav.day, Nav.value).where(Nav.code==fund.code).order_by(Nav.day)).all()
-    fund.metrics=calculate(rows) if "growth" in (fund.option or "").lower() else {"score_status":"Distribution-adjusted history required for this option"}
+    fund.metrics=calculate(rows) if is_growth(fund.option) else {"score_status":"Distribution-adjusted history required for this option"}

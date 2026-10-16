@@ -14,6 +14,30 @@ def annualized_capture(fund, benchmark):
     benchmark_return = prod(1 + value for value in benchmark) ** (12 / len(benchmark)) - 1
     return fund_return / benchmark_return if benchmark_return else None
 
+def rolling_returns(fund_months, benchmark_months, common, years):
+    rolling = []
+    for end_month in common:
+        start_month = (end_month[0] - years, end_month[1])
+        if start_month not in fund_months or start_month not in benchmark_months: continue
+        start_day = max(fund_months[start_month][0], benchmark_months[start_month][0])
+        end_day = min(fund_months[end_month][0], benchmark_months[end_month][0])
+        days = (end_day - start_day).days
+        if days < 330 * years: continue
+        fund = (fund_months[end_month][1] / fund_months[start_month][1]) ** (365.25 / days) - 1
+        benchmark = (benchmark_months[end_month][1] / benchmark_months[start_month][1]) ** (365.25 / days) - 1
+        rolling.append({'end':str(end_day),'fund':fund,'benchmark':benchmark,'excess':fund-benchmark})
+    if not rolling: return None
+    def distribution(values): return {'average':mean(values),'minimum':min(values),'maximum':max(values)}
+    fund_values = [row['fund'] for row in rolling]
+    benchmark_values = [row['benchmark'] for row in rolling]
+    return {
+        'observations':len(rolling), 'latest':rolling[-1],
+        'fund':distribution(fund_values), 'benchmark':distribution(benchmark_values),
+        'excess':distribution([row['excess'] for row in rolling]),
+        'consistency':sum(value > 0 for value in fund_values) / len(rolling),
+        'beat_rate':sum(row['excess'] > 0 for row in rolling) / len(rolling),
+    }
+
 def calculate_research(fund_rows, benchmark_rows=(), risk_free_rate=RISK_FREE_RATE):
     fund_rows = sorted(fund_rows)
     if len(fund_rows) < 2: return {}
@@ -49,17 +73,5 @@ def calculate_research(fund_rows, benchmark_rows=(), risk_free_rate=RISK_FREE_RA
         down = [index for index, value in enumerate(benchmark_returns) if value < 0]
         result['upside_capture'] = annualized_capture([fund_returns[i] for i in up],[benchmark_returns[i] for i in up])
         result['downside_capture'] = annualized_capture([fund_returns[i] for i in down],[benchmark_returns[i] for i in down])
-    rolling = []
-    for end_index, end_month in enumerate(common):
-        start_month = (end_month[0] - 1, end_month[1])
-        if start_month not in fund_months or start_month not in benchmark_months: continue
-        start_day = max(fund_months[start_month][0], benchmark_months[start_month][0])
-        end_day = min(fund_months[end_month][0], benchmark_months[end_month][0])
-        days = (end_day - start_day).days
-        if days < 330: continue
-        rolling.append({'end':str(end_day),'fund':(fund_months[end_month][1]/fund_months[start_month][1])**(365.25/days)-1,'benchmark':(benchmark_months[end_month][1]/benchmark_months[start_month][1])**(365.25/days)-1})
-    if rolling:
-        fund_values=[row['fund'] for row in rolling]; benchmark_values=[row['benchmark'] for row in rolling]
-        result['rolling_1y']={'observations':len(rolling),'latest':rolling[-1],'fund':{'average':mean(fund_values),'minimum':min(fund_values),'maximum':max(fund_values)},'benchmark':{'average':mean(benchmark_values),'minimum':min(benchmark_values),'maximum':max(benchmark_values)},'beat_rate':sum(row['fund']>row['benchmark'] for row in rolling)/len(rolling)}
-    else: result['rolling_1y']=None
+    for years in (1, 3, 5): result[f'rolling_{years}y'] = rolling_returns(fund_months, benchmark_months, common, years)
     return result
