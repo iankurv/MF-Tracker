@@ -183,3 +183,21 @@ def overlap(left:str,right:str):
         disclosures=[db.scalar(select(Disclosure).where(Disclosure.code==code,Disclosure.kind=='portfolio').order_by(Disclosure.day.desc()).limit(1)) for code in (left,right)]
         if any(row is None for row in disclosures): raise HTTPException(404,'Portfolio holdings are unavailable')
         return {'funds':[{'code':fund.code,'name':fund.name,'as_of':str(row.day)} for fund,row in zip(funds,disclosures)],'overlap':portfolio_overlap(disclosures[0].data.get('holdings'),disclosures[1].data.get('holdings'))}
+
+
+@app.get("/api/funds/{code}/stock-returns")
+def stock_returns(code: str, snapshot: date | None = None):
+    from app.stock_returns import ranked
+    with Session() as db:
+        filters = (Disclosure.code == code, Disclosure.kind == 'portfolio')
+        days = list(db.scalars(select(Disclosure.day).where(*filters)
+                               .distinct().order_by(Disclosure.day.desc())))
+        dates = list({d.strftime('%Y-%m'): d for d in reversed(days)}.values())[::-1]
+        if not dates or (snapshot and snapshot not in dates):
+            raise HTTPException(404, 'Snapshot unavailable')
+        day = snapshot or dates[0]
+        data = db.scalar(select(Disclosure.data).where(*filters, Disclosure.day == day))
+    try:
+        return dict(dates=dates, snapshot=day, **ranked(data.get('holdings', []), day))
+    except OSError:
+        return dict(dates=dates, snapshot=day, unavailable=True)
